@@ -1,0 +1,184 @@
+- document:
+  - banner:
+    - navigation:
+      - img
+      - img
+      - img
+      - list:
+        - listitem:
+          - img
+          - paragraph: Search for |
+      - list:
+        - listitem:
+          - link:
+            - /url: /page/track-your-order
+            - img
+        - listitem:
+          - img
+        - listitem:
+          - img
+        - listitem:
+          - link "Shop All":
+            - /url: /collection/parents-favourite/314
+      - list:
+        - listitem:
+          - list:
+            - listitem:
+              - link "B2G2 Live🎉":
+                - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy
+        - listitem:
+          - list:
+            - listitem:
+              - link "Parent Favourites":
+                - /url: https://www.plixkids.com/collection/parents-favourite/314
+        - listitem:
+          - list:
+            - listitem:
+              - link "Nutrition":
+                - /url: https://www.plixkids.com/collection/kids-nutra/312
+        - listitem:
+          - list:
+            - listitem:
+              - link "Personal Care":
+                - /url: https://www.plixkids.com/collection/kids-personal-care/313/
+        - listitem:
+          - list:
+            - listitem:
+              - link "Shop All":
+                - /url: /collection/kids-shop-all/317
+        - listitem:
+          - list:
+            - listitem:
+              - link "Build Your Box":
+                - /url: https://plixkids.com/page/build-your-box-kids-gallery
+        - listitem:
+          - list:
+            - listitem:
+              - link "💝 Gifting":
+                - /url: /page/kids-gifting
+        - listitem:
+          - list:
+            - listitem:
+              - link "Blogs":
+                - /url: https://www.plixkids.com/blog/
+  - main:
+    - text: 404 We couldn't find the page you were looking for!
+    - link "Continue Shopping":
+      - /url: /
+      - button "Continue Shopping"
+  - heading "About Plix Kids" [level=2]:
+    - link "About Plix Kids":
+      - /url: https://www.plixlife.com/page/our-story
+  - text: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kids growing body & curious mind.
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: Collections
+  - list:
+    - listitem:
+      - link "Nutrition":
+        - /url: https://plixkids.com/collection/kids-nutra/312
+    - listitem:
+      - link "Personal Care":
+        - /url: https://plixkids.com/collection/personal-care/313
+    - listitem:
+      - link "Parent’s Favourite":
+        - /url: https://plixkids.com/collection/parents-favourite/314
+    - listitem:
+      - link "Shop All":
+        - /url: /collection/kids-shop-all/317
+  - text: Learn
+  - list:
+    - listitem:
+      - link "Blogs":
+        - /url: https://www.plixkids.com/blog/
+    - listitem:
+      - link "Our Story":
+        - /url: https://plixkids.com/page/plix-kids-our-story
+    - listitem:
+      - link "Cashback":
+        - /url: https://plixkids.com/page/terms-and-conditions-cashaback
+    - listitem:
+      - link "Pledge a Tree":
+        - /url: https://plixkids.com/page/pledge-a-tree
+    - listitem:
+      - link "Sitemap":
+        - /url: https://plixkids.com/sitemap
+  - text: Connect
+  - list:
+    - listitem:
+      - link "Customer Care Details":
+        - /url: https://plixkids.com/page/contact-us
+    - listitem:
+      - link "Chat with us on Whatsapp":
+        - /url: https://api.whatsapp.com/send?phone=918108564885%20&text=Hi%2C%20I%20have%20a%20query.
+    - listitem:
+      - link "Bugs & Suggestions":
+        - /url: https://plixkids.com/page/bugs-and-suggestions
+    - listitem:
+      - link "Track your Order":
+        - /url: https://plixkids.com/page/track-your-order
+    - listitem:
+      - link "Career":
+        - /url: https://docs.google.com/forms/d/e/1FAIpQLSfuMJZpCMOeHciCvMgwI4PC72imFb5VYUrIyu33Qy1vQVR3vA/viewform
+  - text: Legal
+  - list:
+    - listitem:
+      - link "Refund & Cancellation":
+        - /url: https://plixkids.com/page/refund-and-cancellation
+    - listitem:
+      - link "Privacy Policy":
+        - /url: https://plixkids.com/page/privacy-policy
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: https://plixkids.com/page/terms-conditions
+    - listitem: hello@plixlife.com
+    - listitem: +91 93218 60981
+    - listitem: Monday to Friday -
+    - listitem: 10:00 am to 7:00 pm
+    - listitem: Saturday & Sunday -
+    - listitem: Closed
+  - text: My Account
+  - list:
+    - listitem:
+      - text: Login
+      - img
+  - link "Plixlife":
+    - /url: /
+    - img "Plixlife"
+  - text: Stalk our socials
+  - link "Instagram Icon":
+    - /url: https://www.instagram.com/plixkids/?igsh=MTJ5azY3eTJkM2F2eQ%3D%3D#
+    - img "Instagram Icon"
+  - link "Youtube Icon":
+    - /url: https://www.youtube.com/@plixtv5283
+    - img "Youtube Icon"
+  - paragraph:
+    - text: Sign up for the
+    - strong: Plix Pocket
+    - text: rewards program and unlock cool benefits instantly!
+  - text: Sign up
+  - paragraph: By signing up, you agree to our Privacy Policy
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED
+  - paragraph: © Plix The Plant Fix
+  - paragraph: Affiliated Certificates
+  - img
+  - img
+  - paragraph: Safe & Secure Payment Processing
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - alert

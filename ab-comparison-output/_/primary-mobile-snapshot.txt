@@ -1,0 +1,350 @@
+- document:
+  - link "Skip to content":
+    - /url: "#MainContent"
+  - banner:
+    - link:
+      - /url: /
+      - img
+    - link "Nintara Baby India":
+      - /url: /
+      - img "Nintara Baby India"
+    - img
+    - link "0":
+      - /url: /cart
+      - img
+      - text: "0"
+  - main:
+    - link:
+      - /url: /collections/best-baby-gift-set-box
+    - link:
+      - /url: https://nintarababy.in/collections/baby-bedding-sets
+    - link:
+      - /url: /collections/baby-sleeping-mats-waterproof
+    - link:
+      - /url: /collections/all-products
+    - link:
+      - /url: /collections/best-baby-gift-set-box
+    - link:
+      - /url: https://nintarababy.in/collections/baby-bedding-sets
+    - button "Slide 1"
+    - button "Slide 2"
+    - button "Slide 3"
+    - button "Slide 4"
+    - heading "Welcome to" [level=3]
+    - img "nintara-logo"
+    - paragraph: Parenthood is a beautiful journey, filled with moments that deserve comfort and joy. Guided by parents, we craft thoughtful baby essentials, designed to be luxuriously soft, safe, and made to last for your little one.
+    - img "GOTS Certified"
+    - paragraph: GOTS Certified
+    - img "EU & US Certified Safe"
+    - paragraph: EU & US Certified Safe
+    - img "Created For Comfort"
+    - paragraph: Created For Comfort
+    - img "Organic Cotton"
+    - paragraph: Organic Cotton
+    - heading "Shop by Category" [level=3]
+    - paragraph: Find your perfect baby must-haves.
+    - link "The Landing Mat":
+      - /url: /collections/baby-sleeping-mats-waterproof
+      - img
+      - text: The Landing Mat
+    - link "Wake Me Not SwaddlesTM":
+      - /url: /collections/wake-me-not-swaddle-blankets
+      - text: Wake Me Not Swaddles
+      - superscript: TM
+    - link "Swaddles":
+      - /url: /collections/muslin-baby-swaddles-wraps
+    - link "Hooded Towels":
+      - /url: /collections/baby-hooded-towels
+    - link "Blankets":
+      - /url: /collections/baby-blankets
+      - img
+      - text: Blankets
+    - link "Gift Boxes":
+      - /url: /collections/best-baby-gift-set-box
+    - heading "Featured Products" [level=3]
+    - heading "Our top picks, trusted by parents." [level=4]
+    - link "Wake Me Not Swaddle™ | Butter Blossoms Wake Me Not Swaddle™ | Butter Blossoms":
+      - /url: /products/wake-me-not-swaddle-butter-blossoms
+      - img "Wake Me Not Swaddle™ | Butter Blossoms"
+      - img "Wake Me Not Swaddle™ | Butter Blossoms"
+    - button:
+      - img
+    - link "Wake Me Not Swaddle™ | Butter Blossoms 4.80 stars 334 reviews ₹1,405 ₹1,335":
+      - /url: /products/wake-me-not-swaddle-butter-blossoms
+      - heading "Wake Me Not Swaddle™ | Butter Blossoms" [level=2]
+      - paragraph
+      - button "4.80 stars": 
+      - text: 334 reviews ₹1,405 ₹1,335
+    - link "Add to cart":
+      - /url: ""
+      - img
+      - text: Add to cart
+    - link "Soft Cotton Baby Booties | Pretty Pink Soft Cotton Baby Booties | Pretty Pink":
+      - /url: /products/soft-cotton-baby-booties-pretty-pink
+      - img "Soft Cotton Baby Booties | Pretty Pink"
+      - img "Soft Cotton Baby Booties | Pretty Pink"
+    - button:
+      - img
+    - link "Soft Cotton Baby Booties | Pretty Pink 4.89 stars 19 reviews ₹999 ₹949":
+      - /url: /products/soft-cotton-baby-booties-pretty-pink
+      - heading "Soft Cotton Baby Booties | Pretty Pink" [level=2]
+      - paragraph
+      - button "4.89 stars": 
+      - text: 19 reviews ₹999 ₹949
+    - link "ADD TO CART":
+      - /url: /products/soft-cotton-baby-booties-pretty-pink
+      - img
+      - text: ADD TO CART
+    - link "Muslin Nursing Cover | Classic Green Muslin Nursing Cover | Classic Green":
+      - /url: /products/classic-green-muslin-nursing-cover-40-x-30
+      - img "Muslin Nursing Cover | Classic Green"
+      - img "Muslin Nursing Cover | Classic Green"
+    - button:
+      - img
+    - link "Muslin Nursing Cover | Classic Green 4.85 stars 13 reviews ₹1,199 ₹1,139":
+      - /url: /products/classic-green-muslin-nursing-cover-40-x-30
+      - heading "Muslin Nursing Cover | Classic Green" [level=2]
+      - paragraph
+      - button "4.85 stars": 
+      - text: 13 reviews ₹1,199 ₹1,139
+    - link "Add to cart":
+      - /url: ""
+      - img
+      - text: Add to cart
+    - link "The Breezy Blanket | Light Baby Blanket - Vroom, Vroom! The Breezy Blanket | Light Baby Blanket - Vroom, Vroom!":
+      - /url: /products/baby-blankets-the-breezy-blanket-vroom-vroom
+      - img "The Breezy Blanket | Light Baby Blanket - Vroom, Vroom!"
+      - img "The Breezy Blanket | Light Baby Blanket - Vroom, Vroom!"
+    - button:
+      - img
+    - link "The Breezy Blanket | Light Baby Blanket - Vroom, Vroom! 4.79 stars 14 reviews ₹799 ₹759":
+      - /url: /products/baby-blankets-the-breezy-blanket-vroom-vroom
+      - heading "The Breezy Blanket | Light Baby Blanket - Vroom, Vroom!" [level=2]
+      - paragraph
+      - button "4.79 stars": 
+      - text: 14 reviews ₹799 ₹759
+    - link "Add to cart":
+      - /url: ""
+      - img
+      - text: Add to cart
+    - link "View all":
+      - /url: /collections/all-products
+    - heading "Testimonials" [level=3]
+    - heading "Hear it from our Nintara parents" [level=5]
+    - paragraph: Very cute and they don’t slip off with the constant kicks of my baby❤️🌼
+    - heading "- Shivani" [level=3]
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - link "Soft Cotton Baby Booties | Warm White Soft Cotton Baby Booties | Warm White":
+      - /url: /products/soft-cotton-baby-booties-warm-white
+      - img "Soft Cotton Baby Booties | Warm White"
+      - paragraph: Soft Cotton Baby Booties | Warm White
+      - img
+    - paragraph: The quality is really good and my baby is comfortable while sleeping
+    - heading "- Nivi Gova" [level=3]
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - link "Wake Me Not Swaddle™ | Butter Blossoms Wake Me Not Swaddle™ | Butter Blossoms":
+      - /url: /products/wake-me-not-swaddle-butter-blossoms
+      - img "Wake Me Not Swaddle™ | Butter Blossoms"
+      - paragraph: Wake Me Not Swaddle™ | Butter Blossoms
+      - img
+    - paragraph: Amazing muslin towel
+    - heading "- Prarthana" [level=3]
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "half star review"
+    - link "Muslin Baby Hooded Towel | Butterscotch Stars Muslin Baby Hooded Towel | Butterscotch ...":
+      - /url: /products/organic-cotton-butterscotch-stars-baby-hooded-towel
+      - img "Muslin Baby Hooded Towel | Butterscotch Stars"
+      - paragraph: Muslin Baby Hooded Towel | Butterscotch ...
+      - img
+    - paragraph: Perfect for my toddler's sensitive skin. It absorbs water so quickly, dries fast, and stays fresh even after daily use.
+    - heading "- Jayani" [level=3]
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "half star review"
+    - link "Bamboo Baby Hooded Towel | Giraffe Bamboo Baby Hooded Towel | Giraffe":
+      - /url: /products/baby-bamboo-hooded-towel-giraffe
+      - img "Bamboo Baby Hooded Towel | Giraffe"
+      - paragraph: Bamboo Baby Hooded Towel | Giraffe
+      - img
+    - paragraph: These sleep sacks are a lifesaver! The inverted zipper makes nighttime diaper changes so easy, and I love knowing my baby is safe and cozy.
+    - heading "- Divya" [level=3]
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "half star review"
+    - link "Baby Sleep Sack 0.5 TOG - Citrus Stripes Baby Sleep Sack 0.5 TOG - Citrus Stripes":
+      - /url: /products/organic-cotton-citrus-stripes-baby-sleep-sack-0-5-tog
+      - img "Baby Sleep Sack 0.5 TOG - Citrus Stripes"
+      - paragraph: Baby Sleep Sack 0.5 TOG - Citrus Stripes
+      - img
+    - paragraph: So soft and absorbent, absolutely love these for feeding time!
+    - heading "- Manisha" [level=3]
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - link "Baby Burp Cloths - Set of 6 | Playful Mix Mega Pack Baby Burp Cloths - Set of 6 | Playful Mi...":
+      - /url: /products/baby-burp-cloths-set-of-6-mega-pack
+      - img "Baby Burp Cloths - Set of 6 | Playful Mix Mega Pack"
+      - paragraph: Baby Burp Cloths - Set of 6 | Playful Mi...
+      - img
+    - paragraph: These washcloths are soft on my baby’s skin. They soak up dribbles quickly, and dry fast. I keep one in my bag and by the changing mat.
+    - heading "- Swati P" [level=3]
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - link "Muslin So-Softs™ | Multipurpose Baby Washcloth - Set of 3 | Butterscotch Muslin So-Softs™ | Multipurpose Baby Was...":
+      - /url: /products/so-softs-muslin-washcloths-butterscotch-set-of-3
+      - img "Muslin So-Softs™ | Multipurpose Baby Washcloth - Set of 3 | Butterscotch"
+      - paragraph: Muslin So-Softs™ | Multipurpose Baby Was...
+      - img
+    - paragraph: These cloths are amazing! My daughter has extremely sensitive skin, and these ones don't cause any irritation.
+    - heading "- Maya S" [level=3]
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - link "Bamboo So-Softs™ | Multipurpose Baby Washcloth - Set of 3 | White Bamboo So-Softs™ | Multipurpose Baby Was...":
+      - /url: /products/so-softs-bamboo-washcloths-white-pack-set-of-3
+      - img "Bamboo So-Softs™ | Multipurpose Baby Washcloth - Set of 3 | White"
+      - paragraph: Bamboo So-Softs™ | Multipurpose Baby Was...
+      - img
+    - paragraph: The swaddles are super soft, and the size is perfect. We love the variety of prints in the pack!
+    - heading "- Riddhi" [level=3]
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - link "Muslin Baby Swaddle - Large | Happy Waves Muslin Baby Swaddle - Large | Happy Waves":
+      - /url: /products/organic-cotton-happy-waves-swaddle-wrap-39x39
+      - img "Muslin Baby Swaddle - Large | Happy Waves"
+      - paragraph: Muslin Baby Swaddle - Large | Happy Waves
+      - img
+    - paragraph: I’ve tried so many bibs, but these are by far the best! They’re soft and the waterproof layer actually works!
+    - heading "- Akshaya" [level=3]
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - img "Star review"
+    - link "Baby Bandana Bibs - Set of 6 | Mega Pack Baby Bandana Bibs - Set of 6 | Mega Pack":
+      - /url: /products/organic-cotton-mega-pack-baby-bandana-bibs-set-of-6
+      - img "Baby Bandana Bibs - Set of 6 | Mega Pack"
+      - paragraph: Baby Bandana Bibs - Set of 6 | Mega Pack
+      - img
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - button
+    - heading "We're Here For You!" [level=4]
+    - link "The Ultimate Go-To Baby Essentials List":
+      - /url: /blogs/blog/the-ultimate-go-to-baby-essentials-list
+      - img "The Ultimate Go-To Baby Essentials List"
+    - text: Newborn Essentials
+    - paragraph: 19 Feb 2026
+    - paragraph: 6 min read
+    - heading "The Ultimate Go-To Baby Essentials List" [level=4]:
+      - link "The Ultimate Go-To Baby Essentials List":
+        - /url: /blogs/blog/the-ultimate-go-to-baby-essentials-list
+    - paragraph: Getting ready for your little one is exciting, a bit chaotic, and full of tiny decisions. A handy baby essentials list keeps the guesswork low and the snuggles high. From diapers...
+    - link "Read more":
+      - /url: /blogs/blog/the-ultimate-go-to-baby-essentials-list
+    - 'link "Baby Bath Time: Tips for Bathing Baby from Newborn to Toddler"':
+      - /url: /blogs/blog/baby-bath-time-tips-for-bathing-baby-from-newborn-to-toddler
+      - 'img "Baby Bath Time: Tips for Bathing Baby from Newborn to Toddler"'
+    - text: Baby Bathing
+    - paragraph: 23 Jan 2026
+    - paragraph: 6 mins read
+    - 'heading "Baby Bath Time: Tips for Bathing Baby from Newborn to Toddler" [level=4]':
+      - 'link "Baby Bath Time: Tips for Bathing Baby from Newborn to Toddler"':
+        - /url: /blogs/blog/baby-bath-time-tips-for-bathing-baby-from-newborn-to-toddler
+    - paragraph: Baby bath time can be one of the sweetest parts of the day – all those tiny toes, splashes, and that lovely “fresh baby” smell. But it can also feel...
+    - link "Read more":
+      - /url: /blogs/blog/baby-bath-time-tips-for-bathing-baby-from-newborn-to-toddler
+    - 'link "Baby Sleep from 2-12 months: What to expect"':
+      - /url: /blogs/blog/baby-sleep-from-2-12-months-what-to-expect
+      - 'img "Baby Sleep from 2-12 months: What to expect"'
+    - text: Baby Sleep
+    - paragraph: 22 Jan 2026
+    - paragraph: 8 mins read
+    - 'heading "Baby Sleep from 2-12 months: What to expect" [level=4]':
+      - 'link "Baby Sleep from 2-12 months: What to expect"':
+        - /url: /blogs/blog/baby-sleep-from-2-12-months-what-to-expect
+    - paragraph: Baby sleep between 2–12 months can feel like a rollercoaster. Just when you think you have understood your little one’s pattern, it changes again. If you are a parent trying...
+    - link "Read more":
+      - /url: /blogs/blog/baby-sleep-from-2-12-months-what-to-expect
+    - button "Slide 1"
+    - button "Slide 2"
+    - button "Slide 3"
+  - contentinfo:
+    - heading "Best Baby Care Products Online" [level=2]
+    - text: Welcome to Nintara Baby - Your Go-to Baby Essentials Online Store
+    - img "chevron-up"
+    - heading "Categories" [level=3]
+    - img "down arrow"
+    - heading "Help" [level=3]
+    - img "down arrow"
+    - heading "Other Links" [level=3]
+    - img "down arrow"
+    - heading "Contact Us" [level=3]
+    - paragraph:
+      - strong: "Registered Office Address:"
+      - text: Grasper Global Private Limited 2nd & 3rd Floor, Unit No. 414, Sahas Apartment, Plot Number 1216, Private Road, Off Veer Savarkar Marg, Prabhadevi, Mumbai- 400025.
+    - paragraph:
+      - strong: "Whatsapp Us:"
+      - link "+918422873121":
+        - /url: https://wa.me/+918422873121
+    - paragraph:
+      - strong: "Email Us:"
+      - link "hello@nintarababy.in":
+        - /url: mailto:hello@nintarababy.in
+    - paragraph: Subscribe to our newsletter
+    - textbox "Your email address"
+    - button "Sign Up"
+    - link "Follow on Facebook":
+      - /url: https://www.facebook.com/profile.php?id=61561442655559
+      - img
+    - link "Follow on Instagram":
+      - /url: https://www.instagram.com/nintarababyindia/
+    - paragraph
+    - text: © 2025 Grasper Global Private Limited. All rights reserved.
+  - button "Close menu, categories"
+  - link "Home":
+    - /url: /
+    - img
+    - text: Home
+  - link "Our Products":
+    - /url: /collections/all-products
+    - img
+    - text: Our Products
+  - link "About Us":
+    - /url: /pages/about-us
+    - img
+    - text: About Us
+  - link "Image description":
+    - /url: https://wa.me/8422873121
+    - img "Image description"

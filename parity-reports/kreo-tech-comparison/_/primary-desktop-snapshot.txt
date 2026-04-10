@@ -1,0 +1,614 @@
+- document:
+  - link "Skip to content":
+    - /url: "#MainContent"
+  - img
+  - paragraph:
+    - strong: Shark Tank Sale Live
+  - button "Previous":
+    - img
+  - button "Next":
+    - img
+  - button "Pause slideshow":
+    - img
+    - text: Pause slideshow
+  - banner:
+    - heading "Kreo Kreo" [level=1]:
+      - text: Kreo
+      - link "Kreo":
+        - /url: /
+    - navigation "Primary":
+      - list:
+        - listitem:
+          - link "Sharks Approved Sharks Approved":
+            - /url: /collections/shark-approved
+        - listitem:
+          - link "Monitor Monitor":
+            - /url: /collections/monitors-1
+        - listitem:
+          - link "Ergo Chairs Ergo Chairs":
+            - /url: /collections/ergo-wfh-chairs
+        - listitem:
+          - link "Keyboards Keyboards":
+            - /url: /collections/mechanical-keyboards
+        - listitem:
+          - link "Mouse and Mousepads Mouse and Mousepads":
+            - /url: /collections/gaming-mouse-and-mousepad
+        - listitem:
+          - link "Controllers Controllers":
+            - /url: /collections/controllers
+        - listitem:
+          - link "Audio Video and Lights Audio Video and Lights":
+            - /url: /collections/audio-video-and-lights
+        - listitem:
+          - link "Accessories Accessories":
+            - /url: /collections/accessories
+        - listitem:
+          - link "Downloads Downloads":
+            - /url: /pages/downloads-1
+        - listitem:
+          - link "Kontrol Kontrol":
+            - /url: /pages/kontrol
+        - listitem:
+          - link "Contact Us Contact Us":
+            - /url: /pages/contact
+    - link "Search":
+      - /url: /search
+      - text: Search
+      - img
+    - link "Wishlist":
+      - /url: /pages/wishlist
+    - link "Login":
+      - /url: https://kreo-tech.com/customer_authentication/redirect?locale=en&region_country=IN
+      - text: Login
+      - img
+    - link "Cart":
+      - /url: /cart
+      - text: Cart
+      - img
+  - main:
+    - button "Pause slideshow":
+      - img
+      - text: Pause slideshow
+    - img "Alt text"
+    - button "Previous":
+      - img
+    - button "Page 1"
+    - button "Page 2"
+    - button "Page 3"
+    - button "Next":
+      - img
+    - heading "Go Beyond Limits" [level=2]:
+      - text: Go Beyond
+      - emphasis: Limits
+    - link "Shark Approved":
+      - /url: /collections/shark-approved
+      - paragraph: Shark Approved
+      - img
+    - link "Keyboards":
+      - /url: /collections/mechanical-keyboards
+      - img "Keyboards and Keycaps"
+      - paragraph: Keyboards
+      - img
+    - link "Gaming Mouse":
+      - /url: /collections/gaming-mouse-and-mousepad
+      - img "Mouse and Mousepads"
+      - paragraph: Gaming Mouse
+      - img
+    - link "Ergonomic WFH Chairs":
+      - /url: /collections/ergo-wfh-chairs
+      - img "Alt text"
+      - paragraph: Ergonomic WFH Chairs
+      - img
+    - link "Audio & Video Devices":
+      - /url: /collections/audio-video-and-lights
+      - img "Audio Video and Lights"
+      - paragraph: Audio & Video Devices
+      - img
+    - link "Lighting":
+      - /url: /collections/ringlights
+      - img "Lighting"
+      - paragraph: Lighting
+      - img
+    - link "All products":
+      - /url: /collections/shop-all
+      - paragraph: All products
+      - paragraph: Check out all our products
+      - img
+    - button "Previous" [disabled]:
+      - img
+    - button "Next":
+      - img
+    - heading "Gaming Keyboards" [level=2]
+    - button "Previous" [disabled]:
+      - img
+    - button "Next":
+      - img
+    - button "View":
+      - img
+      - text: View
+    - img "4.8 out of 5.0 stars":
+      - img
+    - text: "4.8"
+    - button "Add to wishlist"
+    - text: Save 43%
+    - link "Hive75 HE Wired Hall Effect Gaming Keyboard":
+      - /url: /products/hive75-he-wired-magnetic-hall-effect-gaming-keyboard
+      - img "Hive75 HE Wired Hall Effect Gaming Keyboard"
+    - paragraph:
+      - link "Hive75 HE Wired Hall Effect Gaming Keyboard":
+        - /url: /products/hive75-he-wired-magnetic-hall-effect-gaming-keyboard
+    - text: Sale price ₹ 3,999 MRP ₹ 6,999
+    - button "Add to cart"
+    - button "View":
+      - img
+      - text: View
+    - img "4.8 out of 5.0 stars":
+      - img
+    - text: "4.8"
+    - button "Add to wishlist"
+    - text: Save 50%
+    - link "Swarm65 Black Purple Wireless Mechanical Gaming Keyboard":
+      - /url: /products/swarm65-black-purple-wireless-mechanical-gaming-keyboard
+      - img "Swarm65 Black Purple Wireless Mechanical Gaming Keyboard"
+    - paragraph:
+      - link "Swarm65 Black Purple Wireless Mechanical Gaming Keyboard":
+        - /url: /products/swarm65-black-purple-wireless-mechanical-gaming-keyboard
+    - text: Sale price ₹ 3,999 MRP ₹ 7,999
+    - button "Choose options"
+    - button "View":
+      - img
+      - text: View
+    - img "4.7 out of 5.0 stars":
+      - img
+    - text: "4.7"
+    - button "Add to wishlist"
+    - text: Save 50%
+    - link "Swarm White Purple Wireless Gaming Keyboard":
+      - /url: /products/swarm-white-purple-wireless-gaming-keyboard
+      - img "Swarm White Purple Wireless Gaming Keyboard"
+    - paragraph:
+      - link "Swarm White Purple Wireless Gaming Keyboard":
+        - /url: /products/swarm-white-purple-wireless-gaming-keyboard
+    - text: Sale price ₹ 4,999 MRP ₹ 10,000
+    - button "Choose options"
+    - button "View":
+      - img
+      - text: View
+    - img "4.8 out of 5.0 stars":
+      - img
+    - text: "4.8"
+    - button "Add to wishlist"
+    - text: Save 50%
+    - link "Swarm Black Purple Wireless Gaming Keyboard":
+      - /url: /products/swarm-black-purple-wireless-gaming-keyboard
+      - img "Swarm Black Purple Wireless Gaming Keyboard"
+    - paragraph:
+      - link "Swarm Black Purple Wireless Gaming Keyboard":
+        - /url: /products/swarm-black-purple-wireless-gaming-keyboard
+    - text: Sale price ₹ 4,999 MRP ₹ 10,000
+    - button "Choose options"
+    - button "View":
+      - img
+      - text: View
+    - img "4.8 out of 5.0 stars":
+      - img
+    - text: "4.8"
+    - button "Add to wishlist"
+    - text: Save 50%
+    - link "Hive65 Black Purple Wired Mechanical Gaming Keyboard":
+      - /url: /products/hive65-mechanical-gaming-keyboard-with-kreo-purple-switches
+      - img "Hive65 Black Purple Wired Mechanical Gaming Keyboard"
+    - paragraph:
+      - link "Hive65 Black Purple Wired Mechanical Gaming Keyboard":
+        - /url: /products/hive65-mechanical-gaming-keyboard-with-kreo-purple-switches
+    - text: Sale price ₹ 2,499 MRP ₹ 4,999
+    - button "Add to cart"
+    - heading "Gaming Mouse" [level=2]
+    - button "Previous" [disabled]:
+      - img
+    - button "Next":
+      - img
+    - button "View":
+      - img
+      - text: View
+    - img "4.5 out of 5.0 stars":
+      - img
+    - text: "4.5"
+    - button "Add to wishlist"
+    - text: Save 50%
+    - link "Chimera V2 White Wireless Gaming Mouse":
+      - /url: /products/chimera-white-wireless-gaming-mouse
+      - img "Chimera V2 White Wireless Gaming Mouse"
+    - paragraph:
+      - link "Chimera V2 White Wireless Gaming Mouse":
+        - /url: /products/chimera-white-wireless-gaming-mouse
+    - text: Sale price ₹ 1,999 MRP ₹ 4,000
+    - button "Add to cart"
+    - button "View":
+      - img
+      - text: View
+    - img "4.7 out of 5.0 stars":
+      - img
+    - text: "4.7"
+    - button "Add to wishlist"
+    - text: Save 60%
+    - link "Hawk Gaming Mouse - Black":
+      - /url: /products/hawk-gaming-mouse
+      - img "Hawk Gaming Mouse - Black"
+    - paragraph:
+      - link "Hawk Gaming Mouse - Black":
+        - /url: /products/hawk-gaming-mouse
+    - text: Sale price ₹ 999 MRP ₹ 2,499
+    - button "Add to cart"
+    - button "View":
+      - img
+      - text: View
+    - img "4.5 out of 5.0 stars":
+      - img
+    - text: "4.5"
+    - button "Add to wishlist"
+    - text: Save 50%
+    - link "Chimera V2 Wireless Gaming Mouse":
+      - /url: /products/chimera-wireless-gaming-mouse
+      - img "Chimera V2 Wireless Gaming Mouse"
+    - paragraph:
+      - link "Chimera V2 Wireless Gaming Mouse":
+        - /url: /products/chimera-wireless-gaming-mouse
+    - text: Sale price ₹ 1,999 MRP ₹ 4,000
+    - button "Add to cart"
+    - button "View":
+      - img
+      - text: View
+    - button "Add to wishlist"
+    - text: Save 56%
+    - link "Arma Black 49g Ultralight Wireless Performance Mouse":
+      - /url: /products/arma-black-ultralight-gaming-mouse
+      - img "Arma Black 49g Ultralight Wireless Performance Mouse"
+    - paragraph:
+      - link "Arma Black 49g Ultralight Wireless Performance Mouse":
+        - /url: /products/arma-black-ultralight-gaming-mouse
+    - text: Sale price ₹ 3,999 MRP ₹ 8,999
+    - button "Add to cart"
+    - button "View":
+      - img
+      - text: View
+    - img "4.3 out of 5.0 stars":
+      - img
+    - text: "4.3"
+    - button "Add to wishlist"
+    - text: Save 60%
+    - link "Hawk White Gaming Mouse":
+      - /url: /products/hawk-gaming-mouse-white
+      - img "Hawk White Gaming Mouse"
+    - paragraph:
+      - link "Hawk White Gaming Mouse":
+        - /url: /products/hawk-gaming-mouse-white
+    - text: Sale price ₹ 999 MRP ₹ 2,499
+    - button "Sold Out" [disabled]
+    - heading "Gaming Controllers" [level=2]
+    - button "View":
+      - img
+      - text: View
+    - img "4.5 out of 5.0 stars":
+      - img
+    - text: 4.5 Save 56%
+    - link "Mirage Wireless RGB Gaming Controller":
+      - /url: /products/mirage-wireless-rgb-gaming-controller-gamepad
+      - img "Mirage Wireless RGB Gaming Controller"
+    - text: "Vendor:"
+    - link "Kreo":
+      - /url: /collections/vendors?q=Kreo
+    - paragraph:
+      - link "Mirage Wireless RGB Gaming Controller":
+        - /url: /products/mirage-wireless-rgb-gaming-controller-gamepad
+    - text: Sale price ₹ 1,999 MRP ₹ 4,500
+    - button "Add to bundle"
+    - button "View":
+      - img
+      - text: View
+    - img "4.6 out of 5.0 stars":
+      - img
+    - text: 4.6 Save 56%
+    - link "SurgeXB Wireless PC Gaming Controller":
+      - /url: /products/surge-xb-wireless-gaming-controller
+      - img "SurgeXB Wireless PC Gaming Controller"
+    - text: "Vendor:"
+    - link "Kreo":
+      - /url: /collections/vendors?q=Kreo
+    - paragraph:
+      - link "SurgeXB Wireless PC Gaming Controller":
+        - /url: /products/surge-xb-wireless-gaming-controller
+    - text: Sale price ₹ 2,199 MRP ₹ 4,999
+    - button "Sold Out" [disabled]
+    - button "View":
+      - img
+      - text: View
+    - img "5.0 out of 5.0 stars":
+      - img
+    - text: 5.0 Save 56%
+    - link "Surge Ultra Wireless PC Gaming Controller":
+      - /url: /products/surge-ultra-wireless-gaming-controller
+      - img "Surge Ultra Wireless PC Gaming Controller"
+    - text: "Vendor:"
+    - link "Kreo":
+      - /url: /collections/vendors?q=Kreo
+    - paragraph:
+      - link "Surge Ultra Wireless PC Gaming Controller":
+        - /url: /products/surge-ultra-wireless-gaming-controller
+    - text: Sale price ₹ 3,999 MRP ₹ 8,999
+    - group "Style":
+      - text: "Style Style: Without dock"
+      - list:
+        - listitem:
+          - radio "Without dock" [checked]
+          - text: Without dock
+        - listitem:
+          - radio "With dock"
+          - text: With dock
+    - button "Add to bundle"
+    - heading "B2G10 Offer" [level=2]
+    - paragraph: Add 2 products to proceed and save 10%
+    - figure
+    - text: Quantity
+    - spinbutton "Quantity": "1"
+    - 'button "Increase quantity for {{ product }}"':
+      - img
+    - 'button "Decrease quantity for {{ product }}" [disabled]':
+      - img
+    - text: Remove
+    - figure
+    - text: Quantity
+    - spinbutton "Quantity": "1"
+    - 'button "Increase quantity for {{ product }}"':
+      - img
+    - 'button "Decrease quantity for {{ product }}" [disabled]':
+      - img
+    - text: Remove Total ₹ 0.00
+    - button "Add to cart" [disabled]
+    - heading "Shop the Setup" [level=2]
+    - img "Alt text"
+    - img "Noctus Ergonomic Chair"
+    - paragraph: Noctus Ergonomic Chair
+    - text: Sale price ₹ 13,499 MRP ₹ 30,000 55% OFF
+    - img
+    - img "Beluga V2 Gaming Wired Headphones"
+    - paragraph: Beluga V2 Gaming Wired Headphones
+    - text: Sale price ₹ 2,299 MRP ₹ 4,500 48% OFF
+    - img
+    - img "Obsidian 27-inch Gaming Monitor"
+    - paragraph: Obsidian 27-inch Gaming Monitor
+    - text: Sale price ₹ 15,499 MRP ₹ 30,000 48% OFF
+    - img
+    - img "Ikarus White 55g Wireless Gaming Mouse"
+    - paragraph: Ikarus White 55g Wireless Gaming Mouse
+    - text: Sale price ₹ 4,499 MRP ₹ 12,999 65% OFF
+    - img
+    - img "Swarm X All White Wireless Gaming Keyboard"
+    - paragraph: Swarm X All White Wireless Gaming Keyboard
+    - text: Sale price ₹ 3,999 MRP ₹ 10,000 60% OFF
+    - img
+    - button "View":
+      - img
+      - text: View
+    - img "5.0 out of 5.0 stars":
+      - img
+    - text: "5.0"
+    - button "Add to wishlist"
+    - text: Save 55%
+    - link "Noctus Ergonomic Chair":
+      - /url: /products/noctus-ergo-gaming-chair
+      - img "Noctus Ergonomic Chair"
+    - paragraph:
+      - link "Noctus Ergonomic Chair":
+        - /url: /products/noctus-ergo-gaming-chair
+    - text: Sale price ₹ 13,499 MRP ₹ 30,000 or₹4499/Month Buy on EMI >
+    - button "Sold Out" [disabled]
+    - button "View slide 1"
+    - button "View slide 2"
+    - button "View slide 3"
+    - button "View slide 4"
+    - button "View slide 5"
+    - heading "Audio and Video" [level=2]
+    - button "Previous" [disabled]:
+      - img
+    - button "Next":
+      - img
+    - button "View":
+      - img
+      - text: View
+    - img "4.9 out of 5.0 stars":
+      - img
+    - text: "4.9"
+    - button "Add to wishlist"
+    - text: Save 34%
+    - link "Owl Full HD Streaming Webcam":
+      - /url: /products/kreo-owl-ultra-hd-streaming-webcam
+      - img "Owl Full HD Streaming Webcam"
+    - paragraph:
+      - link "Owl Full HD Streaming Webcam":
+        - /url: /products/kreo-owl-ultra-hd-streaming-webcam
+    - text: Sale price ₹ 3,299 MRP ₹ 5,000
+    - button "Add to cart"
+    - button "View":
+      - img
+      - text: View
+    - img "4.4 out of 5.0 stars":
+      - img
+    - text: "4.4"
+    - button "Add to wishlist"
+    - text: Save 49%
+    - link "Beluga V2 Gaming Wired Headphones":
+      - /url: /products/beluga-gaming-headphone
+      - img "Beluga V2 Gaming Wired Headphones"
+    - paragraph:
+      - link "Beluga V2 Gaming Wired Headphones":
+        - /url: /products/beluga-gaming-headphone
+    - text: Sale price ₹ 2,299 MRP ₹ 4,500
+    - button "Add to cart"
+    - button "View":
+      - img
+      - text: View
+    - img "5.0 out of 5.0 stars":
+      - img
+    - text: "5.0"
+    - button "Add to wishlist"
+    - text: Save 50%
+    - link "Sonik Gaming Mic":
+      - /url: /products/sonic-gaming-mic
+      - img "Sonik Gaming Mic"
+    - paragraph:
+      - link "Sonik Gaming Mic":
+        - /url: /products/sonic-gaming-mic
+    - text: Sale price ₹ 3,999 MRP ₹ 8,000
+    - button "Add to cart"
+    - button "View":
+      - img
+      - text: View
+    - img "4.8 out of 5.0 stars":
+      - img
+    - text: "4.8"
+    - button "Add to wishlist"
+    - text: Save 33%
+    - link "Kast Black Dynamic Microphone":
+      - /url: /products/kast-black
+      - img "Kast Black Dynamic Microphone"
+    - paragraph:
+      - link "Kast Black Dynamic Microphone":
+        - /url: /products/kast-black
+    - text: Sale price ₹ 4,999 MRP ₹ 7,500
+    - button "Add to cart"
+    - button "View":
+      - img
+      - text: View
+    - img "3.7 out of 5.0 stars":
+      - img
+    - text: "3.7"
+    - button "Add to wishlist"
+    - text: Save 63%
+    - link "GoRec Professional Wireless Mic":
+      - /url: /products/gorec-professional-wireless-mic
+      - img "GoRec Professional Wireless Mic"
+    - paragraph:
+      - link "GoRec Professional Wireless Mic":
+        - /url: /products/gorec-professional-wireless-mic
+    - text: Sale price ₹ 1,499 MRP ₹ 4,000
+    - button "Choose options"
+    - heading "Big Deals:" [level=2]
+    - region "Real people. Real style.":
+      - heading "Real people. Real style." [level=2]
+      - paragraph: GO BEYOND LIMITS!
+      - img "@kreosphere profile picture"
+      - link "Visit @kreosphere on Instagram":
+        - /url: https://www.instagram.com/kreosphere
+        - text: "@kreosphere"
+      - link "View on Instagram":
+        - /url: https://www.instagram.com/kreosphere
+      - link "Follow":
+        - /url: https://www.instagram.com/kreosphere
+      - list "Instagram posts grid":
+        - 'listitem "Post 1 of 6: From a Bollywood Mom’s favorite brand to next-gen keyboards, tonight has everything. ⌨️🦈"':
+          - img "From a Bollywood Mom’s favorite brand to next-gen keyboards, tonight has everything. ⌨️🦈"
+        - 'listitem "Post 2 of 6: It’s more than you think"':
+          - img "It’s more than you think"
+        - 'listitem "Post 3 of 6: Naruto x Kreo 🌀 Gaming Keyboard Unboxing 🌀ASMR + Aesthetics = Pure Satisfaction 🎧Naruto fans, thi..."':
+          - img "Naruto x Kreo 🌀 Gaming Keyboard Unboxing 🌀ASMR + Aesthetics = Pure Satisfaction 🎧Naruto fans, thi..."
+        - 'listitem "Post 4 of 6: COME LET’s UNBOX MY TRIPOD!🌸..#tripod#kreo#vlog#viralvideos#reveiw"':
+          - img "COME LET’s UNBOX MY TRIPOD!🌸..#tripod#kreo#vlog#viralvideos#reveiw"
+        - 'listitem "Post 5 of 6: KREO CHIMERA V2 Unboxing & Review | Huge Upgrades Best buy link ~ https://kreo-tech.com/?ref=zvvf..."':
+          - img "KREO CHIMERA V2 Unboxing & Review | Huge Upgrades Best buy link ~ https://kreo-tech.com/?ref=zvvf..."
+        - 'listitem "Post 6 of 6: Meet the Kreo Swarm 65......#kreo#kreosphere#unboxing#keyboard#gamingkeyboard"':
+          - img "Meet the Kreo Swarm 65......#kreo#kreosphere#unboxing#keyboard#gamingkeyboard"
+    - emphasis:
+      - strong: Free shipping and returns
+  - contentinfo:
+    - group:
+      - text: Quick Links
+      - list:
+        - listitem:
+          - link "Downloads":
+            - /url: https://kreo-tech.com/pages/downloads-1
+        - listitem:
+          - link "FAQs":
+            - /url: /pages/faq
+        - listitem:
+          - link "Track Order":
+            - /url: https://kreo-tech.clickpost.in/en
+        - listitem:
+          - link "Returns & Exchanges":
+            - /url: https://kreo-tech.clickpost.in/en/returns
+        - listitem:
+          - link "Warranty":
+            - /url: /pages/warranty-guidelines
+        - listitem:
+          - link "Contact Us":
+            - /url: /pages/contact
+        - listitem:
+          - link "B2B Orders":
+            - /url: /pages/b2b-queries
+        - listitem:
+          - link "Kreator Program":
+            - /url: https://kreo-tech.com/pages/kreators-program
+        - listitem:
+          - link "Campus Ambassador Program":
+            - /url: /pages/kreo-campus-ambassador-program
+    - group:
+      - text: Socials
+      - list:
+        - listitem:
+          - link "X":
+            - /url: https://x.com/kreosphere
+        - listitem:
+          - link "Instagram":
+            - /url: https://www.instagram.com/kreosphere/
+        - listitem:
+          - link "Youtube":
+            - /url: https://www.youtube.com/@Kreosphere
+        - listitem:
+          - link "Discord":
+            - /url: https://discord.gg/uBn22bYTNB
+    - group:
+      - text: "Reach out to us:"
+      - paragraph:
+        - link "+91 9611507877":
+          - /url: tel:+91 9611507877
+      - paragraph:
+        - link "help@kreo-tech.com":
+          - /url: mailto:help@kreo-tech.com
+  - text: © 2026 Kreo / Lukus Brands Pvt Ltd.
+  - link:
+    - /url: https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore
+  - list:
+    - listitem:
+      - link "Refund policy":
+        - /url: /policies/refund-policy
+    - listitem:
+      - link "Privacy policy":
+        - /url: /policies/privacy-policy
+    - listitem:
+      - link "Terms of service":
+        - /url: /policies/terms-of-service
+    - listitem:
+      - link "Shipping policy":
+        - /url: /policies/shipping-policy
+    - listitem:
+      - link "Contact information":
+        - /url: /policies/contact-information
+  - button "Live Product Demo":
+    - img
+    - text: Live Product Demo
+  - heading "Get expert shopping help now" [level=3]
+  - button "×"
+  - text: "Mon - Sat : 10am - 7pm"
+  - link "Chat with Our Support Team":
+    - /url: https://wa.me/919611507877
+    - img
+    - text: Chat with Our Support Team
+  - button "Live Video Shopping":
+    - img
+    - text: Live Video Shopping
+  - text: Hey 👋 How can we help?
+  - button:
+    - img
+  - button "Ask Krea":
+    - img
+    - text: Ask Krea

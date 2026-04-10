@@ -182,18 +182,30 @@ export class DataComparator {
 
     // Multi-pass matching to ensure correct element pairing by content
 
-    // Replay Pass 1: exact text
+    // Replay Pass 1: exact text + same page region (prefer same-region matches)
     for (let i = 0; i < e1.length; i++) {
       const el1 = e1[i];
       const val1 = (el1.value || '').toLowerCase().trim();
       if (!val1) continue;
 
-      const index2 = e2.findIndex((el2, idx) => {
+      // First try same-region match
+      let index2 = e2.findIndex((el2, idx) => {
         if (usedE2Final.has(idx)) return false;
         if (el2.type !== el1.type) return false;
+        if (el1.pageRegion && el2.pageRegion && el1.pageRegion !== el2.pageRegion) return false;
         const val2 = (el2.value || '').toLowerCase().trim();
         return val1 === val2;
       });
+
+      // Fallback to cross-region match only if no same-region match found
+      if (index2 === -1) {
+        index2 = e2.findIndex((el2, idx) => {
+          if (usedE2Final.has(idx)) return false;
+          if (el2.type !== el1.type) return false;
+          const val2 = (el2.value || '').toLowerCase().trim();
+          return val1 === val2;
+        });
+      }
 
       if (index2 !== -1) {
         usedE1Final.add(i);
@@ -202,7 +214,7 @@ export class DataComparator {
       }
     }
 
-    // Replay Pass 2: similarity >= 0.6
+    // Replay Pass 2: similarity >= 0.6, with region-aware scoring
     for (let i = 0; i < e1.length; i++) {
       if (usedE1Final.has(i)) continue;
       const el1 = e1[i];
@@ -210,7 +222,7 @@ export class DataComparator {
       if (!val1) continue;
 
       let bestIdx = -1;
-      let bestSim = 0;
+      let bestScore = 0;
 
       for (let j = 0; j < e2.length; j++) {
         if (usedE2Final.has(j)) continue;
@@ -219,16 +231,23 @@ export class DataComparator {
         if (!val2) continue;
 
         const sim = this.calculateStringSimilarity(val1.toLowerCase(), val2.toLowerCase());
-        if (sim > bestSim) {
-          bestSim = sim;
+        // Boost score for same-region matches, penalize cross-region
+        const regionBonus = (el1.pageRegion && e2[j].pageRegion && el1.pageRegion === e2[j].pageRegion) ? 0.1 : 0;
+        const score = sim + regionBonus;
+        if (score > bestScore) {
+          bestScore = score;
           bestIdx = j;
         }
       }
 
-      if (bestIdx !== -1 && bestSim >= 0.6) {
-        usedE1Final.add(i);
-        usedE2Final.add(bestIdx);
-        e1ToE2.set(i, bestIdx);
+      // Use original similarity (without bonus) for threshold check
+      if (bestIdx !== -1) {
+        const actualSim = this.calculateStringSimilarity(val1.toLowerCase(), (e2[bestIdx].value || '').toLowerCase().trim());
+        if (actualSim >= 0.6) {
+          usedE1Final.add(i);
+          usedE2Final.add(bestIdx);
+          e1ToE2.set(i, bestIdx);
+        }
       }
     }
 
@@ -265,6 +284,7 @@ export class DataComparator {
           ...this.mapElementAsPrimary(el1),
           status: 'Missing',
           primarySelector: el1.cssStyles?.selector || '',
+          primaryRegion: el1.pageRegion,
           elementIndex
         });
         continue;
@@ -273,7 +293,9 @@ export class DataComparator {
       const index2 = e1ToE2.get(i)!;
       const el2 = e2[index2];
       const isValueMatch = el1.value === el2.value;
-      const isSubValueMatch = el1.subValue === el2.subValue;
+      // Domain-aware URL comparison: strip domain so same-path URLs on different domains match
+      const isSubValueMatch = this.compareUrls(el1.subValue, el2.subValue);
+      const isCrossRegion = !!(el1.pageRegion && el2.pageRegion && el1.pageRegion !== el2.pageRegion);
       const status = (isValueMatch && isSubValueMatch) ? 'Matched' : 'Mismatched';
 
       const cssResult = this.compareCSSStyles(el1.cssStyles, el2.cssStyles);
@@ -289,6 +311,9 @@ export class DataComparator {
         cssMatchPercentage: cssResult.matchPercentage,
         primarySelector: el1.cssStyles?.selector || '',
         secondarySelector: el2.cssStyles?.selector || '',
+        primaryRegion: el1.pageRegion,
+        secondaryRegion: el2.pageRegion,
+        crossRegionMatch: isCrossRegion,
         elementIndex
       });
     }
@@ -377,6 +402,16 @@ export class DataComparator {
       // Skip if both are empty
       if (!v1 && !v2) continue;
 
+      // Skip width/height when one is 'auto' — computed values differ by rendering context, not a real CSS issue
+      if ((key === 'width' || key === 'height') && (v1 === 'auto' || v2 === 'auto')) continue;
+
+      // Skip lineHeight comparison when it just mirrors fontSize (browser default behavior)
+      if (key === 'lineHeight') {
+        const fs1 = this.normalizeCSSValue(String(css1.fontSize || ''));
+        const fs2 = this.normalizeCSSValue(String(css2.fontSize || ''));
+        if (v1 === fs1 && v2 === fs2) continue;
+      }
+
       totalCount++;
       const match = v1 === v2;
       if (match) matchCount++;
@@ -403,7 +438,36 @@ export class DataComparator {
       (_, r, g, b, a) => a ? `rgba(${r},${g},${b}${a.trim()})` : `rgb(${r},${g},${b})`);
     // Normalize 'none' variants
     if (v === '0px' || v === '0' || v === 'none 0px' || v === '0px none') v = 'none';
+    // Normalize Next.js/Webpack font-family hashes (e.g., __Figtree_689e3f -> Figtree)
+    v = v.replace(/__([A-Za-z]+)_[a-f0-9]+/g, '$1');
+    // Normalize font-family fallback lists: strip fallback fonts after first, compare base font only
+    if (v.includes(',')) {
+      const fonts = v.split(',').map(f => f.trim().replace(/["']/g, ''));
+      v = fonts[0]; // Use primary font only for comparison
+    }
+    // Normalize zero borders: "0px solid rgb(...)" and "0px none rgb(...)" are visually identical
+    if (v.match(/^0px\s+(none|solid|dotted|dashed)\s+/)) {
+      v = v.replace(/^0px\s+(none|solid|dotted|dashed)\s+/, '0px none ');
+    }
     return v.toLowerCase();
+  }
+
+  /**
+   * Compare two URLs by stripping the domain, so same-path links on different domains match.
+   * Non-URL strings are compared directly.
+   */
+  private compareUrls(url1?: string, url2?: string): boolean {
+    if (url1 === url2) return true;
+    if (!url1 || !url2) return !url1 && !url2;
+    try {
+      const u1 = new URL(url1);
+      const u2 = new URL(url2);
+      // Compare pathname + search + hash only (ignore domain)
+      return u1.pathname === u2.pathname && u1.search === u2.search && u1.hash === u2.hash;
+    } catch {
+      // Not valid URLs, compare as strings
+      return url1 === url2;
+    }
   }
 
   private compareStringField(fieldName: string, val1: string, val2: string): FieldComparison {

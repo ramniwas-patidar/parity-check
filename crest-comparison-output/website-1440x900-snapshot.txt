@@ -1,0 +1,23 @@
+- document:
+  - alert
+  - img "Background Pattern"
+  - img "crest logo"
+  - heading "Welcome to Crest" [level=1]
+  - paragraph: Invest, grow, preserve, and enjoy your wealth with sophisticated tools and personalized insights.
+  - paragraph: SEBI Registration No. and Date
+  - paragraph: INA000020907
+  - paragraph: BSE Enlistment No.
+  - paragraph: "2302"
+  - paragraph: "Corporate Office Address:"
+  - paragraph: B Wing, 6th Floor, Supreme Business Park, Cliff Avenue, Unit No. B, 501/A, Hiranandani Gardens, Powai. Mumbai-400076.
+  - heading "Choose how you'd like to proceed" [level=2]
+  - heading "Existing User" [level=3]
+  - paragraph: Login with email or phone
+  - heading "Register as a User" [level=3]
+  - paragraph: 3 Easy Steps
+  - heading "Verify Phone" [level=4]
+  - paragraph: Enter your register phone number linked with PAN
+  - heading "Link PAN" [level=4]
+  - paragraph: Start with the linking pan
+  - heading "Sync Data" [level=4]
+  - paragraph: Here you go your data is all set.

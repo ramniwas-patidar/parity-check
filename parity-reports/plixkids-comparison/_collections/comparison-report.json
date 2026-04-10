@@ -1,0 +1,1721 @@
+[
+  {
+    "primaryUrl": "https://www.plixkids.com/collections",
+    "secondaryUrl": "https://store.plixkids.com/collections",
+    "timestamp": "2026-03-19T07:33:35.873Z",
+    "viewport": "desktop",
+    "snapshotDiff": {
+      "added": [
+        "+ - button \"Menu\":",
+        "+ - img \"Menu\"",
+        "+ - button \"Switch to PLIX\":",
+        "+ - img \"Plix Logo\"",
+        "+ - link \"Switch to PLIX Kids\":",
+        "+ - /url: /",
+        "+ - img \"PlixKids Logo\"",
+        "+ - img \"Search\"",
+        "+ - textbox \"Search for Nutri\"",
+        "+ - link \"Delivery\":",
+        "+ - img \"Delivery\"",
+        "+ - button \"Login options\":",
+        "+ - button \"Cart\":",
+        "+ - img \"Cart\"",
+        "+ - /url: /collection/parents-favourite",
+        "+ - /url: /collection/kids-nutra",
+        "+ - /url: /collection/kids-personal-care",
+        "+ - /url: /collection/kids-shop-all",
+        "+ - /url: /page/build-your-box-kids-gallery",
+        "+ - /url: https://blog.plixkids.com/blog/",
+        "+ - paragraph: \"404\"",
+        "+ - paragraph: We couldn't find the page you were looking for!",
+        "+ - link \"Continue Shopping\":",
+        "+ - heading \"About Plix Kids\" [level=2]",
+        "+ - paragraph: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kid's growing body & curious mind.",
+        "+ - img \"Plix Kids Mascot\"",
+        "+ - contentinfo:",
+        "+ - img \"star\"",
+        "+ - link \"PlixKids Logo\":",
+        "+ - text: Stalk Our Socials",
+        "+ - link \"instagram\":",
+        "+ - /url: https://instagram.com/plixkids",
+        "+ - img \"instagram\"",
+        "+ - link \"youtube\":",
+        "+ - /url: https://www.youtube.com/@plixtv5283",
+        "+ - img \"youtube\"",
+        "+ - heading \"Sign up for the Plix Pocket rewards program and unlock cool benefits instantly!\" [level=3]",
+        "+ - button \"SIGN UP\"",
+        "+ - paragraph: Collections",
+        "+ - link \"Parent's Favourite\":",
+        "+ - paragraph: Learn",
+        "+ - /url: https://www.plixkids.com/blog",
+        "+ - /url: /page/terms-and-conditions-cashaback",
+        "+ - /url: https://www.plixkids.com/sitemap",
+        "+ - paragraph: Connect",
+        "+ - /url: /page/contact-us",
+        "+ - /url: /page/bugs-and-suggestions",
+        "+ - paragraph: Legal",
+        "+ - /url: /page/refund-and-cancellation",
+        "+ - /url: /page/privacy-policy",
+        "+ - /url: /page/terms-conditions",
+        "+ - paragraph: My Account",
+        "+ - button \"Login\":",
+        "+ - text: CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED © Plix The Plant Fix Affiliated Certificates",
+        "+ - img \"Certificates\"",
+        "+ - img \"Security\"",
+        "+ - text: Safe & Secure Payment Processing",
+        "+ - img \"Visa\"",
+        "+ - img \"rupay\"",
+        "+ - img \"HDFC\"",
+        "+ - img \"Netbanking\"",
+        "+ - img \"Paytm\"",
+        "+ - img \"Mastercard\"",
+        "+ - img \"ICICI\"",
+        "+ - img \"Amex\"",
+        "+ - heading \"Shopping Cart\" [level=2]",
+        "+ - img \"Close cart\"",
+        "+ - heading \"Get Exciting Offers!! Party Popper\" [level=2]:",
+        "+ - text: Get Exciting Offers!!",
+        "+ - img \"Party Popper\"",
+        "+ - heading \"Buy & Get 3 Freebies on Rs. 1999+. Terms & Conditions apply.\" [level=3]",
+        "+ - text: KIDS2",
+        "+ - button \"COPY\"",
+        "+ - paragraph: This offer cannot be clubbed with any other offer.",
+        "+ - button \"+ SHOP NOW\"",
+        "+ - heading \"Buy & Get 2 Freebies on orders Rs.1499+. Terms & Conditions apply.\" [level=3]",
+        "+ - text: KIDS1",
+        "+ - heading \"Buy & Get 1 Freebie on orders Rs.999+. Terms & Conditions apply.\" [level=3]",
+        "+ - text: KIDS"
+      ],
+      "removed": [
+        "- - heading \"Get Our Exclusive Best Sellers !\" [level=2]",
+        "- - button \"Shop Now\":",
+        "- - link \"Shop Now\":",
+        "- - /url: https://www.plixkids.com/collection/parents-favourite/314",
+        "- - banner:",
+        "- - paragraph: Search for Nutrition|",
+        "- - link:",
+        "- - /url: /collection/parents-favourite/314",
+        "- - link \"B2G2 Live🎉\":",
+        "- - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy",
+        "- - /url: https://www.plixkids.com/collection/kids-nutra/312",
+        "- - /url: https://www.plixkids.com/collection/kids-personal-care/313/",
+        "- - /url: /collection/kids-shop-all/317",
+        "- - /url: https://plixkids.com/page/build-your-box-kids-gallery",
+        "- - /url: https://www.plixkids.com/blog/",
+        "- - button \"previous slide / item\"",
+        "- - /url: /collection/kids-nutra/312?redirectFromBanner=Nutrition",
+        "- - img \"Nutrition\"",
+        "- - link \"B2G2 Sale\":",
+        "- - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy&redirectFromBanner=B2G2%20Sale",
+        "- - img \"B2G2 Sale\"",
+        "- - link \"Growbuddy 7-12 Years\":",
+        "- - /url: https://www.plixkids.com/product/plix-kids-grow-strong-powermix-7-years-up/1578/4247?redirectFromBanner=Growbuddy%207-12%20Years",
+        "- - img \"Growbuddy 7-12 Years\"",
+        "- - link \"GrowBuddy & SuperTots Duo\":",
+        "- - /url: https://www.plixkids.com/product/plix-kids-grow-buddy-super-tots-duo/1361/3570?%20SuperTots%20Duo&redirectFromBanner=GrowBuddy%20",
+        "- - img \"GrowBuddy & SuperTots Duo\"",
+        "- - link \"Personal care\":",
+        "- - /url: /collection/kids-personal-care/313?redirectFromBanner=Personal%20care",
+        "- - img \"Personal care\"",
+        "- - button \"next slide / item\"",
+        "- - button \"slide item 1\"",
+        "- - button \"slide item 2\"",
+        "- - button \"slide item 3\"",
+        "- - button \"slide item 4\"",
+        "- - button \"slide item 5\"",
+        "- - heading \"Making Nutrition fun and enjoyable with Plix Kids\" [level=1]",
+        "- - img \"Clinically Tested\"",
+        "- - paragraph: Clinically Tested",
+        "- - img \"Plant Based\"",
+        "- - paragraph: Plant Based",
+        "- - img \"Cruelty Free\"",
+        "- - paragraph: Cruelty Free",
+        "- - heading \"Parent Favourites\" [level=2]",
+        "- - text: Shop All",
+        "- - text: Combos Nutrition Personal Care Gifting",
+        "- - button:",
+        "- - text: B2G2",
+        "- - link \"Product Image\":",
+        "- - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361",
+        "- - img \"Product Image\"",
+        "- - link \"Grow Buddy & SuperTots Gummies Duo\":",
+        "- - paragraph: Grow Buddy & SuperTots Gummies Duo",
+        "- - img \"Rating Star\"",
+        "- - text: 4.8 Combos ₹1,015",
+        "- - button \"ADD\":",
+        "- - text: ADD",
+        "- - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630",
+        "- - link \"Grow Buddy (7-12 years) & Supertots Duo\":",
+        "- - paragraph: Grow Buddy (7-12 years) & Supertots Duo",
+        "- - text: 4.6 Combos ₹1,300",
+        "- - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391",
+        "- - link \"SuperTots & ChyawanBoost Gummies Duo\":",
+        "- - paragraph: SuperTots & ChyawanBoost Gummies Duo",
+        "- - text: 4.7 Combos Pack of 1 ₹1,200",
+        "- - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346",
+        "- - link \"Happy Hair Shampoo & Bubble Body Wash\":",
+        "- - paragraph: Happy Hair Shampoo & Bubble Body Wash",
+        "- - text: 4.7 Combos ₹1,000",
+        "- - button \"• 1\"",
+        "- - button \"• 2\"",
+        "- - heading \"Take care, have fun!\" [level=2]",
+        "- - paragraph: We’re on a mission to make healthy habits fun, safe & exciting for kids! With clean nutrition & gentle personal care made just for kids, every routine becomes a moment to grow & giggle.",
+        "- - link \"Learn more\":",
+        "- - img \"Pediatrician Tested\"",
+        "- - text: Pediatrician Tested",
+        "- - img \"PETA Approved\"",
+        "- - text: PETA Approved",
+        "- - img \"No Added Refined Sugar\"",
+        "- - text: No Added Refined Sugar",
+        "- - img \"Skin Friendly pH\"",
+        "- - text: Skin Friendly pH PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE",
+        "- - img \"Pledge A Tree\"",
+        "- - heading \"Pledge A Tree!\" [level=2]",
+        "- - paragraph: For every order you place, we plant a tree! With your help, we’re growing a whole lot of green and working towards planting millions of trees in the next few years.",
+        "- - link \"Learn More\":",
+        "- - img \"Weight\"",
+        "- - /url: /product/plix-kids-grow-strong-powermix/780",
+        "- - link \"Grow Buddy Powermix\":",
+        "- - paragraph: Grow Buddy Powermix",
+        "- - text: 4.6 Nutrition ₹485",
+        "- - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249",
+        "- - link \"SuperTots Multivitamin Gummies\":",
+        "- - paragraph: SuperTots Multivitamin Gummies",
+        "- - text: 4.6 Nutrition Pack of 1 ₹530",
+        "- - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578",
+        "- - link \"Grow Buddy Powermix | 7-12 Years\":",
+        "- - paragraph: Grow Buddy Powermix | 7-12 Years",
+        "- - text: 4.7 Nutrition ₹700",
+        "- - button \"• 3\"",
+        "- - /url: https://www.plixkids.com/collection/kids-personal-care/313",
+        "- - /url: /product/kids-happier-hair-gentle-shampoo/1258",
+        "- - link \"Happy Hair Gentle Shampoo\":",
+        "- - paragraph: Happy Hair Gentle Shampoo",
+        "- - text: 4.6 Personal Care ₹485",
+        "- - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267",
+        "- - link \"Bubble Splash Nourishing Body Wash\":",
+        "- - paragraph: Bubble Splash Nourishing Body Wash",
+        "- - text: 4.7 Personal Care ₹450",
+        "- - /url: /product/plix-kids-happy-skin-bathing-bar/1268",
+        "- - link \"Happy Skin Bathing Bar\":",
+        "- - paragraph: Happy Skin Bathing Bar",
+        "- - text: 4.6 Personal Care ₹665",
+        "- - heading \"Parent Diaries\" [level=2]",
+        "- - img \"Priya Menon\"",
+        "- - text: Priya Menon",
+        "- - text: 22nd Mar 25",
+        "- - paragraph: Best by Plix, loving it!",
+        "- - paragraph:",
+        "- - paragraph: As a mom of three little whirlwinds, bath time has always been chaotic with different needs, different skin types, and honestly, just trying to get through it w...",
+        "- - text: Read more",
+        "- - text: 110 people found this helpful",
+        "- - img \"5 Stars\"",
+        "- - text: Mother's Score",
+        "- - img \"Neha Kapoor\"",
+        "- - text: Neha Kapoor",
+        "- - text: 9th Apr 25",
+        "- - paragraph: Honestly, so good",
+        "- - paragraph: My daughter has always had extra sensitive skin, and as a mom, I’m just the type who triple-checks every label before I use anything on her. With the Plix Kids ...",
+        "- - text: 105 people found this helpful",
+        "- - img \"Anjali Reddy\"",
+        "- - text: Anjali Reddy",
+        "- - text: 18th Mar 25",
+        "- - paragraph: Amazing products",
+        "- - paragraph: Bath time used to be a full-blown drama in our house as the moment I said “shampoo,” he’d just disappear. He’d always complain that shampoo stings his eyes & I ...",
+        "- - text: 100 people found this helpful",
+        "- - img \"4 Stars\"",
+        "- - text: 1 2",
+        "- - heading \"About Plix Kids\" [level=2]:",
+        "- - text: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kids growing body & curious mind.",
+        "- - text: Collections",
+        "- - /url: https://plixkids.com/collection/kids-nutra/312",
+        "- - /url: https://plixkids.com/collection/personal-care/313",
+        "- - link \"Parent’s Favourite\":",
+        "- - /url: https://plixkids.com/collection/parents-favourite/314",
+        "- - text: Learn",
+        "- - /url: https://plixkids.com/page/plix-kids-our-story",
+        "- - /url: https://plixkids.com/page/terms-and-conditions-cashaback",
+        "- - /url: https://plixkids.com/page/pledge-a-tree",
+        "- - /url: https://plixkids.com/sitemap",
+        "- - text: Connect",
+        "- - /url: https://plixkids.com/page/contact-us",
+        "- - /url: https://plixkids.com/page/bugs-and-suggestions",
+        "- - /url: https://plixkids.com/page/track-your-order",
+        "- - text: Legal",
+        "- - /url: https://plixkids.com/page/refund-and-cancellation",
+        "- - /url: https://plixkids.com/page/privacy-policy",
+        "- - /url: https://plixkids.com/page/terms-conditions",
+        "- - text: My Account",
+        "- - text: Stalk our socials",
+        "- - text: Sign up for the",
+        "- - strong: Plix Pocket",
+        "- - text: rewards program and unlock cool benefits instantly!",
+        "- - text: Sign up",
+        "- - paragraph: © Plix The Plant Fix",
+        "- - paragraph: Affiliated Certificates"
+      ],
+      "changed": [],
+      "unchanged": 0,
+      "raw": "- - heading \"Get Our Exclusive Best Sellers !\" [level=2]\n- - button \"Shop Now\":\n- - link \"Shop Now\":\n- - /url: https://www.plixkids.com/collection/parents-favourite/314\n- - banner:\n- - paragraph: Search for Nutrition|\n- - link:\n- - /url: /collection/parents-favourite/314\n- - link \"B2G2 Live🎉\":\n- - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy\n- - /url: https://www.plixkids.com/collection/kids-nutra/312\n- - /url: https://www.plixkids.com/collection/kids-personal-care/313/\n- - /url: /collection/kids-shop-all/317\n- - /url: https://plixkids.com/page/build-your-box-kids-gallery\n- - /url: https://www.plixkids.com/blog/\n- - button \"previous slide / item\"\n- - /url: /collection/kids-nutra/312?redirectFromBanner=Nutrition\n- - img \"Nutrition\"\n- - link \"B2G2 Sale\":\n- - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy&redirectFromBanner=B2G2%20Sale\n- - img \"B2G2 Sale\"\n- - link \"Growbuddy 7-12 Years\":\n- - /url: https://www.plixkids.com/product/plix-kids-grow-strong-powermix-7-years-up/1578/4247?redirectFromBanner=Growbuddy%207-12%20Years\n- - img \"Growbuddy 7-12 Years\"\n- - link \"GrowBuddy & SuperTots Duo\":\n- - /url: https://www.plixkids.com/product/plix-kids-grow-buddy-super-tots-duo/1361/3570?%20SuperTots%20Duo&redirectFromBanner=GrowBuddy%20\n- - img \"GrowBuddy & SuperTots Duo\"\n- - link \"Personal care\":\n- - /url: /collection/kids-personal-care/313?redirectFromBanner=Personal%20care\n- - img \"Personal care\"\n- - button \"next slide / item\"\n- - button \"slide item 1\"\n- - button \"slide item 2\"\n- - button \"slide item 3\"\n- - button \"slide item 4\"\n- - button \"slide item 5\"\n- - heading \"Making Nutrition fun and enjoyable with Plix Kids\" [level=1]\n- - img \"Clinically Tested\"\n- - paragraph: Clinically Tested\n- - img \"Plant Based\"\n- - paragraph: Plant Based\n- - img \"Cruelty Free\"\n- - paragraph: Cruelty Free\n- - heading \"Parent Favourites\" [level=2]\n- - text: Shop All\n- - text: Combos Nutrition Personal Care Gifting\n- - button:\n- - text: B2G2\n- - link \"Product Image\":\n- - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361\n- - img \"Product Image\"\n- - link \"Grow Buddy & SuperTots Gummies Duo\":\n- - paragraph: Grow Buddy & SuperTots Gummies Duo\n- - img \"Rating Star\"\n- - text: 4.8 Combos ₹1,015\n- - button \"ADD\":\n- - text: ADD\n- - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630\n- - link \"Grow Buddy (7-12 years) & Supertots Duo\":\n- - paragraph: Grow Buddy (7-12 years) & Supertots Duo\n- - text: 4.6 Combos ₹1,300\n- - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391\n- - link \"SuperTots & ChyawanBoost Gummies Duo\":\n- - paragraph: SuperTots & ChyawanBoost Gummies Duo\n- - text: 4.7 Combos Pack of 1 ₹1,200\n- - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346\n- - link \"Happy Hair Shampoo & Bubble Body Wash\":\n- - paragraph: Happy Hair Shampoo & Bubble Body Wash\n- - text: 4.7 Combos ₹1,000\n- - button \"• 1\"\n- - button \"• 2\"\n- - heading \"Take care, have fun!\" [level=2]\n- - paragraph: We’re on a mission to make healthy habits fun, safe & exciting for kids! With clean nutrition & gentle personal care made just for kids, every routine becomes a moment to grow & giggle.\n- - link \"Learn more\":\n- - img \"Pediatrician Tested\"\n- - text: Pediatrician Tested\n- - img \"PETA Approved\"\n- - text: PETA Approved\n- - img \"No Added Refined Sugar\"\n- - text: No Added Refined Sugar\n- - img \"Skin Friendly pH\"\n- - text: Skin Friendly pH PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE\n- - img \"Pledge A Tree\"\n- - heading \"Pledge A Tree!\" [level=2]\n- - paragraph: For every order you place, we plant a tree! With your help, we’re growing a whole lot of green and working towards planting millions of trees in the next few years.\n- - link \"Learn More\":\n- - img \"Weight\"\n- - /url: /product/plix-kids-grow-strong-powermix/780\n- - link \"Grow Buddy Powermix\":\n- - paragraph: Grow Buddy Powermix\n- - text: 4.6 Nutrition ₹485\n- - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249\n- - link \"SuperTots Multivitamin Gummies\":\n- - paragraph: SuperTots Multivitamin Gummies\n- - text: 4.6 Nutrition Pack of 1 ₹530\n- - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578\n- - link \"Grow Buddy Powermix | 7-12 Years\":\n- - paragraph: Grow Buddy Powermix | 7-12 Years\n- - text: 4.7 Nutrition ₹700\n- - button \"• 3\"\n- - /url: https://www.plixkids.com/collection/kids-personal-care/313\n- - /url: /product/kids-happier-hair-gentle-shampoo/1258\n- - link \"Happy Hair Gentle Shampoo\":\n- - paragraph: Happy Hair Gentle Shampoo\n- - text: 4.6 Personal Care ₹485\n- - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267\n- - link \"Bubble Splash Nourishing Body Wash\":\n- - paragraph: Bubble Splash Nourishing Body Wash\n- - text: 4.7 Personal Care ₹450\n- - /url: /product/plix-kids-happy-skin-bathing-bar/1268\n- - link \"Happy Skin Bathing Bar\":\n- - paragraph: Happy Skin Bathing Bar\n- - text: 4.6 Personal Care ₹665\n- - heading \"Parent Diaries\" [level=2]\n- - img \"Priya Menon\"\n- - text: Priya Menon\n- - text: 22nd Mar 25\n- - paragraph: Best by Plix, loving it!\n- - paragraph:\n- - paragraph: As a mom of three little whirlwinds, bath time has always been chaotic with different needs, different skin types, and honestly, just trying to get through it w...\n- - text: Read more\n- - text: 110 people found this helpful\n- - img \"5 Stars\"\n- - text: Mother's Score\n- - img \"Neha Kapoor\"\n- - text: Neha Kapoor\n- - text: 9th Apr 25\n- - paragraph: Honestly, so good\n- - paragraph: My daughter has always had extra sensitive skin, and as a mom, I’m just the type who triple-checks every label before I use anything on her. With the Plix Kids ...\n- - text: 105 people found this helpful\n- - img \"Anjali Reddy\"\n- - text: Anjali Reddy\n- - text: 18th Mar 25\n- - paragraph: Amazing products\n- - paragraph: Bath time used to be a full-blown drama in our house as the moment I said “shampoo,” he’d just disappear. He’d always complain that shampoo stings his eyes & I ...\n- - text: 100 people found this helpful\n- - img \"4 Stars\"\n- - text: 1 2\n- - heading \"About Plix Kids\" [level=2]:\n- - text: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kids growing body & curious mind.\n- - text: Collections\n- - /url: https://plixkids.com/collection/kids-nutra/312\n- - /url: https://plixkids.com/collection/personal-care/313\n- - link \"Parent’s Favourite\":\n- - /url: https://plixkids.com/collection/parents-favourite/314\n- - text: Learn\n- - /url: https://plixkids.com/page/plix-kids-our-story\n- - /url: https://plixkids.com/page/terms-and-conditions-cashaback\n- - /url: https://plixkids.com/page/pledge-a-tree\n- - /url: https://plixkids.com/sitemap\n- - text: Connect\n- - /url: https://plixkids.com/page/contact-us\n- - /url: https://plixkids.com/page/bugs-and-suggestions\n- - /url: https://plixkids.com/page/track-your-order\n- - text: Legal\n- - /url: https://plixkids.com/page/refund-and-cancellation\n- - /url: https://plixkids.com/page/privacy-policy\n- - /url: https://plixkids.com/page/terms-conditions\n- - text: My Account\n- - text: Stalk our socials\n- - text: Sign up for the\n- - strong: Plix Pocket\n- - text: rewards program and unlock cool benefits instantly!\n- - text: Sign up\n- - paragraph: © Plix The Plant Fix\n- - paragraph: Affiliated Certificates\n+ - button \"Menu\":\n+ - img \"Menu\"\n+ - button \"Switch to PLIX\":\n+ - img \"Plix Logo\"\n+ - link \"Switch to PLIX Kids\":\n+ - /url: /\n+ - img \"PlixKids Logo\"\n+ - img \"Search\"\n+ - textbox \"Search for Nutri\"\n+ - link \"Delivery\":\n+ - img \"Delivery\"\n+ - button \"Login options\":\n+ - button \"Cart\":\n+ - img \"Cart\"\n+ - /url: /collection/parents-favourite\n+ - /url: /collection/kids-nutra\n+ - /url: /collection/kids-personal-care\n+ - /url: /collection/kids-shop-all\n+ - /url: /page/build-your-box-kids-gallery\n+ - /url: https://blog.plixkids.com/blog/\n+ - paragraph: \"404\"\n+ - paragraph: We couldn't find the page you were looking for!\n+ - link \"Continue Shopping\":\n+ - heading \"About Plix Kids\" [level=2]\n+ - paragraph: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kid's growing body & curious mind.\n+ - img \"Plix Kids Mascot\"\n+ - contentinfo:\n+ - img \"star\"\n+ - link \"PlixKids Logo\":\n+ - text: Stalk Our Socials\n+ - link \"instagram\":\n+ - /url: https://instagram.com/plixkids\n+ - img \"instagram\"\n+ - link \"youtube\":\n+ - /url: https://www.youtube.com/@plixtv5283\n+ - img \"youtube\"\n+ - heading \"Sign up for the Plix Pocket rewards program and unlock cool benefits instantly!\" [level=3]\n+ - button \"SIGN UP\"\n+ - paragraph: Collections\n+ - link \"Parent's Favourite\":\n+ - paragraph: Learn\n+ - /url: https://www.plixkids.com/blog\n+ - /url: /page/terms-and-conditions-cashaback\n+ - /url: https://www.plixkids.com/sitemap\n+ - paragraph: Connect\n+ - /url: /page/contact-us\n+ - /url: /page/bugs-and-suggestions\n+ - paragraph: Legal\n+ - /url: /page/refund-and-cancellation\n+ - /url: /page/privacy-policy\n+ - /url: /page/terms-conditions\n+ - paragraph: My Account\n+ - button \"Login\":\n+ - text: CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED © Plix The Plant Fix Affiliated Certificates\n+ - img \"Certificates\"\n+ - img \"Security\"\n+ - text: Safe & Secure Payment Processing\n+ - img \"Visa\"\n+ - img \"rupay\"\n+ - img \"HDFC\"\n+ - img \"Netbanking\"\n+ - img \"Paytm\"\n+ - img \"Mastercard\"\n+ - img \"ICICI\"\n+ - img \"Amex\"\n+ - heading \"Shopping Cart\" [level=2]\n+ - img \"Close cart\"\n+ - heading \"Get Exciting Offers!! Party Popper\" [level=2]:\n+ - text: Get Exciting Offers!!\n+ - img \"Party Popper\"\n+ - heading \"Buy & Get 3 Freebies on Rs. 1999+. Terms & Conditions apply.\" [level=3]\n+ - text: KIDS2\n+ - button \"COPY\"\n+ - paragraph: This offer cannot be clubbed with any other offer.\n+ - button \"+ SHOP NOW\"\n+ - heading \"Buy & Get 2 Freebies on orders Rs.1499+. Terms & Conditions apply.\" [level=3]\n+ - text: KIDS1\n+ - heading \"Buy & Get 1 Freebie on orders Rs.999+. Terms & Conditions apply.\" [level=3]\n+ - text: KIDS"
+    },
+    "screenshotDiff": {
+      "diffPixels": 8238359,
+      "totalPixels": 15160150,
+      "diffPercentage": 54.34,
+      "diffImagePath": "/Users/ramniwaspatidar/Projects/Work/parity-check/parity-reports/plixkids-comparison/_collections/desktop-diff.png"
+    },
+    "styleDiffs": [
+      {
+        "ref": "link:Shop All",
+        "role": "link",
+        "name": "Shop All",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "800",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "flex",
+          "position": "static",
+          "width": "73.5312px",
+          "height": "14px",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "14px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "800",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "flex",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "73.5312px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "14px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "14px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Our Story",
+        "role": "link",
+        "name": "Our Story",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "67.3594px",
+          "height": "22.7969px",
+          "border": "0px none rgb(231, 231, 231)",
+          "text-align": "start",
+          "line-height": "22.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "0.9",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "block",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "67.3594px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "22.7969px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(231, 231, 231)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "22.8px",
+            "secondaryValue": "21px"
+          },
+          {
+            "property": "opacity",
+            "primaryValue": "1",
+            "secondaryValue": "0.9"
+          }
+        ]
+      },
+      {
+        "ref": "link:Cashback",
+        "role": "link",
+        "name": "Cashback",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "72.3594px",
+          "height": "22.7969px",
+          "border": "0px none rgb(231, 231, 231)",
+          "text-align": "start",
+          "line-height": "22.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "0.9",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "block",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "72.3594px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "22.7969px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(231, 231, 231)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "22.8px",
+            "secondaryValue": "21px"
+          },
+          {
+            "property": "opacity",
+            "primaryValue": "1",
+            "secondaryValue": "0.9"
+          }
+        ]
+      },
+      {
+        "ref": "link:Pledge a Tree",
+        "role": "link",
+        "name": "Pledge a Tree",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "97.125px",
+          "height": "22.7969px",
+          "border": "0px none rgb(231, 231, 231)",
+          "text-align": "start",
+          "line-height": "22.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "0.9",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "block",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "97.125px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "22.7969px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(231, 231, 231)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "22.8px",
+            "secondaryValue": "21px"
+          },
+          {
+            "property": "opacity",
+            "primaryValue": "1",
+            "secondaryValue": "0.9"
+          }
+        ]
+      },
+      {
+        "ref": "link:Sitemap",
+        "role": "link",
+        "name": "Sitemap",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "59px",
+          "height": "22.7969px",
+          "border": "0px none rgb(231, 231, 231)",
+          "text-align": "start",
+          "line-height": "22.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "0.9",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "block",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "59px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "22.7969px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(231, 231, 231)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "22.8px",
+            "secondaryValue": "21px"
+          },
+          {
+            "property": "opacity",
+            "primaryValue": "1",
+            "secondaryValue": "0.9"
+          }
+        ]
+      },
+      {
+        "ref": "link:Customer Care Details",
+        "role": "link",
+        "name": "Customer Care Details",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "140px",
+          "height": "45.5938px",
+          "border": "0px none rgb(231, 231, 231)",
+          "text-align": "start",
+          "line-height": "22.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "0.9",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "block",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "140px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "45.5938px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(231, 231, 231)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "22.8px",
+            "secondaryValue": "21px"
+          },
+          {
+            "property": "opacity",
+            "primaryValue": "1",
+            "secondaryValue": "0.9"
+          }
+        ]
+      },
+      {
+        "ref": "link:Chat with us on Whatsapp",
+        "role": "link",
+        "name": "Chat with us on Whatsapp",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "140px",
+          "height": "45.5938px",
+          "border": "0px none rgb(231, 231, 231)",
+          "text-align": "start",
+          "line-height": "22.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "0.9",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "block",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "140px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "45.5938px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(231, 231, 231)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "22.8px",
+            "secondaryValue": "21px"
+          },
+          {
+            "property": "opacity",
+            "primaryValue": "1",
+            "secondaryValue": "0.9"
+          }
+        ]
+      },
+      {
+        "ref": "link:Bugs & Suggestions",
+        "role": "link",
+        "name": "Bugs & Suggestions",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "140px",
+          "height": "45.5938px",
+          "border": "0px none rgb(231, 231, 231)",
+          "text-align": "start",
+          "line-height": "22.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "0.9",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "block",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "140px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "45.5938px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(231, 231, 231)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "22.8px",
+            "secondaryValue": "21px"
+          },
+          {
+            "property": "opacity",
+            "primaryValue": "1",
+            "secondaryValue": "0.9"
+          }
+        ]
+      },
+      {
+        "ref": "link:Track your Order",
+        "role": "link",
+        "name": "Track your Order",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "121.844px",
+          "height": "22.7969px",
+          "border": "0px none rgb(231, 231, 231)",
+          "text-align": "start",
+          "line-height": "22.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "0.9",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "block",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "121.844px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "22.7969px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(231, 231, 231)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "22.8px",
+            "secondaryValue": "21px"
+          },
+          {
+            "property": "opacity",
+            "primaryValue": "1",
+            "secondaryValue": "0.9"
+          }
+        ]
+      },
+      {
+        "ref": "link:Career",
+        "role": "link",
+        "name": "Career",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "48.9531px",
+          "height": "22.7969px",
+          "border": "0px none rgb(231, 231, 231)",
+          "text-align": "start",
+          "line-height": "22.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "0.9",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "block",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "48.9531px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "22.7969px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(231, 231, 231)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "22.8px",
+            "secondaryValue": "21px"
+          },
+          {
+            "property": "opacity",
+            "primaryValue": "1",
+            "secondaryValue": "0.9"
+          }
+        ]
+      },
+      {
+        "ref": "link:Refund & Cancellation",
+        "role": "link",
+        "name": "Refund & Cancellation",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "157.438px",
+          "height": "22.7969px",
+          "border": "0px none rgb(231, 231, 231)",
+          "text-align": "start",
+          "line-height": "22.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(231, 231, 231)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "0.9",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "block",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "157.438px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "22.7969px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(231, 231, 231)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "22.8px",
+            "secondaryValue": "21px"
+          },
+          {
+            "property": "opacity",
+            "primaryValue": "1",
+            "secondaryValue": "0.9"
+          }
+        ]
+      },
+      {
+        "ref": "link:Parent Favourites",
+        "role": "link",
+        "name": "Parent Favourites",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Nutrition",
+        "role": "link",
+        "name": "Nutrition",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Personal Care",
+        "role": "link",
+        "name": "Personal Care",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Build Your Box",
+        "role": "link",
+        "name": "Build Your Box",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:💝 Gifting",
+        "role": "link",
+        "name": "💝 Gifting",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Blogs",
+        "role": "link",
+        "name": "Blogs",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:About Plix Kids",
+        "role": "link",
+        "name": "About Plix Kids",
+        "primaryStyles": {
+          "font-size": "48px",
+          "font-weight": "400",
+          "font-family": "cocosharp_xlextrabold_italic",
+          "color": "rgb(126, 74, 157)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(126, 74, 157)",
+          "text-align": "start",
+          "line-height": "57.6px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "16px",
+          "font-weight": "400",
+          "font-family": "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(124, 77, 155)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "24px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-size",
+            "primaryValue": "48px",
+            "secondaryValue": "16px"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "cocosharp_xlextrabold_italic",
+            "secondaryValue": "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "color",
+            "primaryValue": "rgb(126, 74, 157)",
+            "secondaryValue": "rgb(124, 77, 155)"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(126, 74, 157)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "57.6px",
+            "secondaryValue": "24px"
+          }
+        ]
+      },
+      {
+        "ref": "heading:About Plix Kids",
+        "role": "heading",
+        "name": "About Plix Kids",
+        "primaryStyles": {
+          "font-size": "48px",
+          "font-weight": "800",
+          "font-family": "cocosharp_xlextrabold_italic",
+          "color": "rgb(126, 74, 157)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px 0px 24px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "1290.25px",
+          "height": "57.5938px",
+          "border": "0px none rgb(126, 74, 157)",
+          "text-align": "start",
+          "line-height": "57.6px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "48px",
+          "font-weight": "700",
+          "font-family": "\"CocoSharp XL Extrabold Italic\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(126, 74, 157)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px 0px 24px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "1612.81px",
+          "height": "57.5938px",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "57.6px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "800",
+            "secondaryValue": "700"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "cocosharp_xlextrabold_italic",
+            "secondaryValue": "\"CocoSharp XL Extrabold Italic\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "width",
+            "primaryValue": "1290.25px",
+            "secondaryValue": "1612.81px"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(126, 74, 157)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          }
+        ]
+      }
+    ],
+    "networkComparison": {
+      "primaryOnly": [],
+      "secondaryOnly": [],
+      "shared": [],
+      "totalPrimary": 0,
+      "totalSecondary": 0
+    },
+    "semanticScore": 0,
+    "visualScore": 45.66,
+    "overallScore": 40,
+    "summary": [
+      "Overall parity score: 40%",
+      "Accessibility tree diff: 79 added, 166 removed, 0 changed elements",
+      "Visual diff: 54.34% pixel difference (significant)",
+      "CSS differences: 123 property differences across 19 elements",
+      "  - link \"Shop All\": font-weight, font-family, display, width, height, border, text-align, line-height",
+      "  - link \"Our Story\": font-family, display, width, height, border, line-height, opacity",
+      "  - link \"Cashback\": font-family, display, width, height, border, line-height, opacity"
+    ]
+  }
+]

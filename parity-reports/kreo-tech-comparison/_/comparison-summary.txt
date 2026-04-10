@@ -1,0 +1,61 @@
+═══════════════════════════════════════════════════════════════
+  PARITY COMPARISON REPORT (agent-browser PoC)
+═══════════════════════════════════════════════════════════════
+
+Primary:   https://kreo-tech.com/
+Secondary: https://kreo-tech-dev.primathontech.co.in
+Timestamp: 2026-03-19T07:12:32.931Z
+
+── Viewport: desktop ──────────────────────────────
+
+  Semantic Score:  64.5%
+  Visual Score:    50.82%
+  Overall Score:   67%
+
+  Overall parity score: 67%
+  Accessibility tree diff: 113 added, 105 removed, 0 changed elements
+  Visual diff: 49.18% pixel difference (significant)
+  CSS differences: 9 property differences across 2 elements
+    - button "Page 1": font-size, font-family, color, border, line-height
+    - button "Pause slideshow": font-size, font-family, display, line-height
+
+  Added elements (on secondary only):
+    + - alert
+    + - link "Freebies on orders above 8000":
+    + - strong: Freebies on orders above 8000
+    + - link "Kreo Kreo":
+    + - img "Kreo"
+    + - /url: /products/obsidian-27-inch-gaming-monitor
+    + - img "Twenty Twenty Sit! Get Flat Rs 500 off on any chair. Ergo WFH Chairs."
+    + - img "Shark Approved"
+    + - img "Ergonomic WFH Chairs"
+    + - img "All products"
+    ... and 103 more
+
+  Removed elements (on primary only):
+    - - link "Skip to content":
+    - - /url: "#MainContent"
+    - - strong: Shark Tank Sale Live
+    - - heading "Kreo Kreo" [level=1]:
+    - - link "Kreo":
+    - - /url: /collections/monitors-1
+    - - text: Search
+    - - text: Login
+    - - text: Cart
+    - - main:
+    ... and 95 more
+
+  CSS Differences:
+    button "Page 1":
+      font-size: "16px" → "10px"
+      font-family: "Inter, sans-serif" → "__Inter_f367f3, __Inter_Fallback_f367f3, Inter, sans-serif"
+      color: "rgb(255, 255, 255)" → "rgb(0, 0, 0)"
+      border: "0px none rgb(255, 255, 255)" → "0px solid rgb(229, 231, 235)"
+      line-height: "normal" → "15px"
+    button "Pause slideshow":
+      font-size: "14px" → "10px"
+      font-family: "Inter, sans-serif" → "__Inter_f367f3, __Inter_Fallback_f367f3, Inter, sans-serif"
+      display: "flex" → "block"
+      line-height: "normal" → "15px"
+
+═══════════════════════════════════════════════════════════════

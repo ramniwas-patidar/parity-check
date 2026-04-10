@@ -1,0 +1,165 @@
+- document:
+  - button "Menu":
+    - img "Menu"
+  - button "Switch to PLIX":
+    - img "Plix Logo"
+  - link "Switch to PLIX Kids":
+    - /url: /
+    - img "PlixKids Logo"
+  - img "Search"
+  - textbox "Search for Nutrit"
+  - link "Delivery":
+    - /url: /page/track-your-order
+    - img "Delivery"
+  - button "Login options":
+    - img
+  - button "Cart":
+    - img "Cart"
+  - link "SHOP ALL":
+    - /url: /collection/parents-favourite
+  - navigation:
+    - link "Parent Favourites":
+      - /url: /collection/parents-favourite
+    - link "Nutrition":
+      - /url: /collection/kids-nutra
+    - link "Personal Care":
+      - /url: /collection/kids-personal-care
+    - link "Shop All":
+      - /url: /collection/kids-shop-all
+    - link "Build Your Box":
+      - /url: /page/build-your-box-kids-gallery
+    - link "💝 Gifting":
+      - /url: /page/kids-gifting
+    - link "Blogs":
+      - /url: https://blog.plixkids.com/blog/
+  - paragraph: "404"
+  - paragraph: We couldn't find the page you were looking for!
+  - link "Continue Shopping":
+    - /url: /
+  - link "About Plix Kids":
+    - /url: https://www.plixlife.com/page/our-story
+    - heading "About Plix Kids" [level=2]
+  - paragraph: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kid's growing body & curious mind.
+  - img "Plix Kids Mascot"
+  - contentinfo:
+    - img "star"
+    - img "star"
+    - img "star"
+    - img "star"
+    - img "star"
+    - link "PlixKids Logo":
+      - /url: /
+      - img "PlixKids Logo"
+    - text: Stalk Our Socials
+    - link "instagram":
+      - /url: https://instagram.com/plixkids
+      - img "instagram"
+    - link "youtube":
+      - /url: https://www.youtube.com/@plixtv5283
+      - img "youtube"
+    - heading "Sign up for the Plix Pocket rewards program and unlock cool benefits instantly!" [level=3]
+    - button "SIGN UP"
+    - paragraph: By signing up, you agree to our Privacy Policy
+    - paragraph: Collections
+    - list:
+      - listitem:
+        - link "Nutrition":
+          - /url: /collection/kids-nutra
+      - listitem:
+        - link "Personal Care":
+          - /url: /collection/kids-personal-care
+      - listitem:
+        - link "Parent's Favourite":
+          - /url: /collection/parents-favourite
+      - listitem:
+        - link "Shop All":
+          - /url: /collection/kids-shop-all
+    - paragraph: Learn
+    - list:
+      - listitem:
+        - link "Blogs":
+          - /url: https://www.plixkids.com/blog
+      - listitem:
+        - link "Our Story":
+          - /url: /page/plix-kids-our-story
+      - listitem:
+        - link "Cashback":
+          - /url: /page/terms-and-conditions-cashaback
+      - listitem:
+        - link "Pledge a Tree":
+          - /url: /page/pledge-a-tree
+      - listitem:
+        - link "Sitemap":
+          - /url: https://www.plixkids.com/sitemap
+    - paragraph: Connect
+    - list:
+      - listitem:
+        - link "Customer Care Details":
+          - /url: /page/contact-us
+      - listitem:
+        - link "Chat with us on Whatsapp":
+          - /url: https://api.whatsapp.com/send?phone=918108564885%20&text=Hi%2C%20I%20have%20a%20query.
+      - listitem:
+        - link "Bugs & Suggestions":
+          - /url: /page/bugs-and-suggestions
+      - listitem:
+        - link "Track your Order":
+          - /url: /page/track-your-order
+      - listitem:
+        - link "Career":
+          - /url: https://docs.google.com/forms/d/e/1FAIpQLSfuMJZpCMOeHciCvMgwI4PC72imFb5VYUrIyu33Qy1vQVR3vA/viewform
+    - paragraph: Legal
+    - list:
+      - listitem:
+        - link "Refund & Cancellation":
+          - /url: /page/refund-and-cancellation
+      - listitem:
+        - link "Privacy Policy":
+          - /url: /page/privacy-policy
+      - listitem:
+        - link "Terms & Conditions":
+          - /url: /page/terms-conditions
+      - listitem: hello@plixlife.com
+      - listitem: +91 93218 60981
+      - listitem: Monday to Friday -
+      - listitem: 10:00 am to 7:00 pm
+      - listitem: Saturday & Sunday -
+      - listitem: Closed
+    - paragraph: My Account
+    - button "Login":
+      - text: Login
+      - img
+  - text: CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED © Plix The Plant Fix Affiliated Certificates
+  - img "Certificates"
+  - img "Security"
+  - text: Safe & Secure Payment Processing
+  - img "Visa"
+  - img "Visa"
+  - img "rupay"
+  - img "HDFC"
+  - img "Netbanking"
+  - img "Paytm"
+  - img "Mastercard"
+  - img "ICICI"
+  - img "Amex"
+  - alert
+  - heading "Shopping Cart" [level=2]
+  - img "Close cart"
+  - heading "Get Exciting Offers!! Party Popper" [level=2]:
+    - text: Get Exciting Offers!!
+    - img "Party Popper"
+  - heading "Buy & Get 3 Freebies on Rs. 1999+. Terms & Conditions apply." [level=3]
+  - text: KIDS2
+  - button "COPY"
+  - paragraph: This offer cannot be clubbed with any other offer.
+  - button "+ SHOP NOW"
+  - heading "Buy & Get 2 Freebies on orders Rs.1499+. Terms & Conditions apply." [level=3]
+  - text: KIDS1
+  - button "COPY"
+  - paragraph: This offer cannot be clubbed with any other offer.
+  - button "+ SHOP NOW"
+  - heading "Buy & Get 1 Freebie on orders Rs.999+. Terms & Conditions apply." [level=3]
+  - text: KIDS
+  - button "COPY"
+  - paragraph: This offer cannot be clubbed with any other offer.
+  - button "+ SHOP NOW"

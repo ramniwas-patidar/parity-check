@@ -1,0 +1,210 @@
+- document:
+  - banner:
+    - link "Wellversed":
+      - /url: /
+      - img "Wellversed"
+    - textbox "Shop for Health Supplements"
+    - button "Search":
+      - img
+    - img
+    - text: Profile
+    - img
+  - navigation:
+    - list:
+      - listitem:
+        - button "Shop By Category"
+        - list:
+          - listitem:
+            - link "Product Category":
+              - /url: /collections/all
+            - img
+          - listitem:
+            - link "Wellness Category":
+              - /url: /collections/all
+            - img
+      - listitem:
+        - link "Best Sellers Best Sellers":
+          - /url: /collections/best-sellers
+          - img "Best Sellers"
+          - text: Best Sellers
+      - listitem:
+        - button "Brands Brands":
+          - img "Brands"
+          - text: Brands
+        - list:
+          - listitem:
+            - link "Wellcore":
+              - /url: /collections/wellcore
+          - listitem:
+            - link "Youwefit":
+              - /url: /collections/youwefit
+          - listitem:
+            - link "Dynamite":
+              - /url: /collections/dynamite
+          - listitem:
+            - link "Okami":
+              - /url: /collections/shilajit
+          - listitem:
+            - link "Osmo":
+              - /url: /collections/osmo
+          - listitem:
+            - link "Zero Sugar":
+              - /url: /collections/zero-sugar
+      - listitem:
+        - link "Deals Deals":
+          - /url: /collections/deals-discounts
+          - img "Deals"
+          - text: Deals
+      - listitem:
+        - link "Blogs Blogs":
+          - /url: https://wellversed.in/blogs/articles
+          - img "Blogs"
+          - text: Blogs
+      - listitem:
+        - link "Authenticator Authenticator":
+          - /url: /pages/authenticator
+          - img "Authenticator"
+          - text: Authenticator
+      - listitem:
+        - link "Track Your Order Track Your Order":
+          - /url: https://wellversed.clickpost.ai/
+          - img "Track Your Order"
+          - text: Track Your Order
+      - listitem:
+        - link "Customer Support Customer Support":
+          - /url: /pages/customer-support-page
+          - img "Customer Support"
+          - text: Customer Support
+      - listitem:
+        - link "About us About us":
+          - /url: /pages/about-us
+          - img "About us"
+          - text: About us
+      - listitem:
+        - link "Bulk Enquiries Bulk Enquiries":
+          - /url: /pages/bulk-enquiries
+          - img "Bulk Enquiries"
+          - text: Bulk Enquiries
+  - text: Maximising Biological Recovery
+  - heading "YouWeFit Omega-3" [level=1]
+  - img "Recovery"
+  - text: Faster Recovery Speed |
+  - img "Muscle Growth"
+  - text: Faster Muscle Growth
+  - paragraph: Muscle Growth is built on recovery. YouWeFit Omega-3 supports muscles, joints, and tissues so athletes recover faster, train consistently, and keep pushing forward.
+  - link "Shop Now":
+    - /url: /products/youwefit-omega-3-fish-oil-60-capsules-1250mg-triple-strength-fish-oil-capsules-540mg-epa-360mg-dha-no-fishy-burps-for-joint-heart-health
+  - heading "Your training is only as good as your recovery" [level=2]
+  - img "Plateaus"
+  - text: Plateaus
+  - paragraph: Incomplete recovery stalls Muscle Growth
+  - img "Muscle Soreness"
+  - text: Muscle Soreness
+  - paragraph: Delayed recovery keeps you sidelined
+  - img "Joint Stiffness"
+  - text: Joint Stiffness
+  - paragraph: Inflammation limits mobility and range
+  - img "Inconsistency"
+  - text: Inconsistency
+  - paragraph: Missed sessions derail your fitness goals
+  - img "Athlete pushing sled silhouetted against sunlight"
+  - text: The Problem
+  - paragraph: Every session breaks you down. Inflammation builds. Joints ache. Muscles don't rebuild fast enough. You're training hard but recovering slow.
+  - text: The Cost
+  - paragraph: Suboptimal recovery means longer between sessions, plateaued performance, and increased injury risk. You can't maximize gains if your body can't rebuild.
+  - heading "YouWeFit Omega-3 for Maximum Biological Recovery" [level=2]
+  - paragraph: YouWeFit Omega-3 delivers clinical-grade EPA & DHA to accelerate tissue recovery, and maximise muscle recovery at the biological level.
+  - img "Enhance Recovery Speed"
+  - text: Enhance Recovery Speed
+  - paragraph: Supports faster muscle fibre & cellular recovery. High potency EPA and DHA actively regulate inflammatory pathways post training.
+  - img "Maximum Muscle Growth"
+  - text: Maximum Muscle Growth
+  - paragraph: Converts mechanical tension into measurable hypertrophy. Enhances mTOR signalling & improves muscle protein synthesis efficiency.
+  - img "Maximum Joint Support"
+  - text: Maximum Joint Support
+  - paragraph: Designed to maintain joint integrity under progressive overload & long term heavy training cycles. Supports synovial fluid function & connective tissue resilience.
+  - img "Reduce Muscle Soreness"
+  - text: Reduce Muscle Soreness
+  - paragraph: Maintain training frequency & intensity. Reduces DOMS. Targets exercise induced micro-tears by modulating inflammatory cytokine response.
+  - img "Reduce Joint Stiffness"
+  - text: Reduce Joint Stiffness
+  - paragraph: Improves movement quality, range of motion, & stability during compound lifts. Reduces inflammation driven stiffness in high stress connective tissue.
+  - heading "Formulated for Maximum Muscle Growth" [level=2]
+  - img "Faster Muscle Growth"
+  - text: Faster Muscle Growth
+  - paragraph: Supports faster muscle fibre & cellular recovery.
+  - img "Enhance Muscle Strength"
+  - text: Enhance Muscle Strength
+  - paragraph: Converts mechanical tension into hypertrophy.
+  - img "Reduce Soreness"
+  - text: Reduce Soreness
+  - paragraph: Reduces exercise-induced muscle soreness & DOMS.
+  - img "Reduce Inflammation"
+  - text: Reduce Inflammation
+  - paragraph: Lowers systemic inflammatory cytokine response.
+  - img "Triple Strength Omega-3"
+  - paragraph: Triple Strength Omega-3
+  - paragraph: Accelerates recovery, reduces muscle soreness, lowers training inflammation.
+  - link "Shop Now":
+    - /url: /products/youwefit-omega-3-fish-oil-90-capsules
+  - img "Single Strength Omega-3"
+  - paragraph: Single Strength Omega-3
+  - paragraph: Accelerates recovery, reduces muscle soreness, lowers training inflammation.
+  - link "Shop Now":
+    - /url: /collections/youwefit/products/youwefit-omega-3-fish-oil-60-capsules-1000mg-daily-strength-fish-oil-capsules-180mg-epa-120mg-dha-for-heart-skin-brain-health
+  - contentinfo:
+    - link "Wellversed":
+      - /url: /
+      - img "Wellversed"
+    - heading "Got questions? Reach Out To Us:" [level=3]
+    - paragraph:
+      - link "+91-9319157249":
+        - /url: tel:+91-9319157249
+    - paragraph:
+      - link "support@wellversed.in":
+        - /url: mailto:support@wellversed.in?to=support@wellversed.in
+    - heading "Contact Information" [level=3]
+    - paragraph: Wellversed Health Private Limited
+    - paragraph: 771, Udyog Vihar Phase-5, Gurgaon, Haryana - 122008
+    - paragraph: "Operational Hours: 10AM-7PM,"
+    - paragraph: Monday-Sunday
+    - heading "Follow us" [level=3]
+    - img
+    - img
+    - heading "Policies" [level=3]
+    - list:
+      - listitem:
+        - link "Terms and Conditions":
+          - /url: /pages/terms-and-conditions
+      - listitem:
+        - link "Privacy Policy":
+          - /url: /pages/privacy-policy
+      - listitem:
+        - link "Refund policy":
+          - /url: /pages/refund-policy
+      - listitem:
+        - link "Shipping policy":
+          - /url: /pages/shipping-policy
+      - listitem:
+        - link "Become a Partner":
+          - /url: /pages/bulk-enquiries
+      - listitem:
+        - link "Authorized Online Sellers":
+          - /url: /#Authorized
+      - listitem:
+        - link "About us":
+          - /url: /pages/about-us
+      - listitem:
+        - link "Utopia":
+          - /url: /pages/utopia-2025-the-future-of-human-potential
+    - paragraph: Copyright © 2026 Wellversed.
+    - img "cc-visa"
+    - img "cc-paypal"
+    - img "cc-discover"
+    - img "cc-amex"
+  - heading "Your Cart (0 items)" [level=2]
+  - button "Close cart":
+    - img "Close cart icon"
+  - paragraph: Your Cart is Empty!
+  - text: Start Shopping Now
+  - alert

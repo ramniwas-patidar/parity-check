@@ -18,8 +18,8 @@ export function validateConfig(config: ParityCheckerConfig): void {
     }
   }
 
-  if (!config.aiOptions || (!config.aiOptions.useCLI && !config.aiOptions.apiKey)) {
-    errors.push('Claude API key must be provided when CLI mode is disabled.');
+  if (config.aiOptions && !config.aiOptions.skipAI && !config.aiOptions.useCLI && !config.aiOptions.apiKey) {
+    errors.push('Claude API key must be provided when CLI mode is disabled and AI is not skipped.');
   }
 
   if (config.aiOptions && config.aiOptions.batchSize <= 0) {

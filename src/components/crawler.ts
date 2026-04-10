@@ -116,14 +116,32 @@ export class Crawler {
       // Create new page
       page = await this.context!.newPage()
 
+      // For ngrok URLs, use domcontentloaded first to handle the interstitial page
+      const isNgrok = url.includes('ngrok')
+      const initialWaitUntil = isNgrok ? 'domcontentloaded' : (this.options.waitUntil || 'domcontentloaded')
+
       // Navigate to URL with timeout and configured wait condition
-      const response = await page.goto(url, {
+      let response = await page.goto(url, {
         timeout: this.options.timeout,
-        waitUntil: this.options.waitUntil || 'domcontentloaded'
+        waitUntil: initialWaitUntil
       })
 
       if (!response) {
         throw new Error(`Failed to load page: ${url}`)
+      }
+
+      // Handle ngrok interstitial page (free tier shows "Visit Site" warning)
+      if (isNgrok) {
+        try {
+          const visitButton = await page.$('button#ngrok-skip, button[id*="ngrok"], a.ngrok-skip, button:has-text("Visit Site"), a:has-text("Visit Site")')
+          if (visitButton) {
+            await visitButton.click()
+            await page.waitForLoadState('networkidle', { timeout: this.options.timeout })
+            // Response updated after interstitial click
+          }
+        } catch (_) {
+          // No ngrok interstitial, continue normally
+        }
       }
 
       // Wait for selector if specified
@@ -163,7 +181,7 @@ export class Crawler {
         url,
         html,
         screenshot,
-        statusCode: response.status(),
+        statusCode: response ? response.status() : 200,
         loadTime
       }
     } catch (error) {

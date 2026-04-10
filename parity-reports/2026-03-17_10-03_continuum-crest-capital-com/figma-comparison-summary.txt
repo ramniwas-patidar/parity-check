@@ -1,0 +1,56 @@
+═══════════════════════════════════════════════════════════════
+  FIGMA vs WEBSITE COMPARISON REPORT
+═══════════════════════════════════════════════════════════════
+
+Figma:     https://www.figma.com/design/i6ORz8SamtkKJR025GoBOG/Crest-Design-0.1?node-id=3827-28457
+Website:   https://continuum.crest-capital.com/
+Figma Node: "Crest Login flow" (1440x900)
+Timestamp: 2026-03-17T10:04:06.004Z
+Text nodes in Figma: 14
+Components in Figma: 96
+
+── Viewport: 1440x900 ──────────────────────────────
+  Overall Score: 90%
+
+  Overall Figma-vs-Website parity: 90%
+  Visual: 2.43% pixel diff (excellent match)
+  Text content: 92.86% of Figma text found on website
+    13 matched, 1 missing, 6 extra
+  Missing on website (from Figma):
+    - "Go back"
+  CSS/Style checks: 76/99 match
+  CSS mismatches:
+    - "Invest, grow, preserve, and en" line-height: Figma=24.204544067382812 → Web=32.5px
+    - "Existing User" font-weight: Figma=700 → Web=600
+    - "Login with email or phone" font-weight: Figma=500 → Web=400
+    - "Login with email or phone" color: Figma=rgb(57, 57, 57) → Web=rgb(115, 115, 115)
+    - "Login with email or phone" line-height: Figma=22 → Web=24px
+    - "3 Easy Step" font-weight: Figma=500 → Web=400
+    - "3 Easy Step" color: Figma=rgb(57, 57, 57) → Web=rgb(115, 115, 115)
+    - "3 Easy Step" line-height: Figma=22 → Web=24px
+    - "Verify Phone" color: Figma=rgb(57, 57, 57) → Web=rgb(10, 10, 10)
+    - "Verify Phone" line-height: Figma=24 → Web=28px
+    - "Enter your register phone numb" font-weight: Figma=500 → Web=400
+    - "Enter your register phone numb" color: Figma=rgb(57, 57, 57) → Web=rgb(115, 115, 115)
+    - "Enter your register phone numb" line-height: Figma=22 → Web=26px
+    - "Link PAN" color: Figma=rgb(57, 57, 57) → Web=rgb(10, 10, 10)
+    - "Link PAN" line-height: Figma=24 → Web=28px
+  Figma components: 96, Website elements: 19
+
+  Figma Design Text Nodes:
+    [Playfair Display 36px 500] "👋 Welcome to Crest"
+    [Inter 20px 400] "Invest, grow, preserve, and enjoy your wealth with sophistic"
+    [Playfair Display 24px 600] "Choose how you’d like to proceed "
+    [Playfair Display 20px 700] "Existing User"
+    [Inter 16px 500] "Login with email or phone"
+    [Playfair Display 20px 600] "Register as a User"
+    [Inter 16px 500] "3 Easy Step"
+    [Playfair Display 18px 600] "Verify Phone"
+    [Inter 16px 500] "Enter your register phone number linked with PAN"
+    [Playfair Display 18px 600] "Link PAN"
+    [Inter 16px 500] "Start with the linking pan"
+    [Playfair Display 18px 600] "Sync Data"
+    [Inter 16px 500] "Here you go your data is all set."
+    [Inter 16px 500] "Go back"
+
+═══════════════════════════════════════════════════════════════

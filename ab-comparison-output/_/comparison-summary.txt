@@ -1,0 +1,135 @@
+═══════════════════════════════════════════════════════════════
+  PARITY COMPARISON REPORT (agent-browser PoC)
+═══════════════════════════════════════════════════════════════
+
+Primary:   https://nintarababy.in
+Secondary: http://localhost:4344/
+Timestamp: 2026-03-16T11:41:45.055Z
+
+── Viewport: desktop ──────────────────────────────
+
+  Semantic Score:  53.15%
+  Visual Score:    67.95%
+  Overall Score:   73%
+
+  Overall parity score: 73%
+  Accessibility tree diff: 121 added, 95 removed, 0 changed elements
+  Visual diff: 32.05% pixel difference (significant)
+  CSS differences: 12 property differences across 12 elements
+    - link "Shop All": font-family
+    - link "Bestsellers": font-family
+    - link "New Arrivals": font-family
+
+  Added elements (on secondary only):
+    + - region "Promotional announcements":
+    + - text: Get a Free Gift worth
+    + - strong: ₹899
+    + - text: on orders above
+    + - strong: ₹2499
+    + - button "Submit search"
+    + - link "Contact us on WhatsApp":
+    + - button "Login"
+    + - button "Cart, 0 items"
+    + - navigation "Main navigation":
+    ... and 111 more
+
+  Removed elements (on primary only):
+    - - link "Skip to content":
+    - - /url: "#MainContent"
+    - - button
+    - - link:
+    - - link "0":
+    - - /url: /cart
+    - - text: "0"
+    - - navigation:
+    - - /url: "/collections/all-products "
+    - - /url: "/collections/bestsellers "
+    ... and 85 more
+
+  CSS Differences:
+    link "Shop All":
+      font-family: "Figtree" → "__Figtree_689e3f, __Figtree_Fallback_689e3f, sans-serif"
+    link "Bestsellers":
+      font-family: "Figtree" → "__Figtree_689e3f, __Figtree_Fallback_689e3f, sans-serif"
+    link "New Arrivals":
+      font-family: "Figtree" → "__Figtree_689e3f, __Figtree_Fallback_689e3f, sans-serif"
+    link "Wake Me Not Swaddle™":
+      font-family: "Figtree" → "__Figtree_689e3f, __Figtree_Fallback_689e3f, sans-serif"
+    link "Sleep":
+      font-family: "Figtree" → "__Figtree_689e3f, __Figtree_Fallback_689e3f, sans-serif"
+
+── Viewport: tablet ──────────────────────────────
+
+  Semantic Score:  51.03%
+  Visual Score:    58.88%
+  Overall Score:   66%
+
+  Overall parity score: 66%
+  Accessibility tree diff: 122 added, 93 removed, 0 changed elements
+  Visual diff: 41.12% pixel difference (significant)
+  CSS differences: 31 property differences across 9 elements
+    - link "Swaddles": font-size, font-family, padding, display, width, height, border, text-align, line-height, visibility
+    - link "Gift Boxes": font-size, font-family, padding, display, width, height, border, visibility
+    - link "Wake Me Not SwaddlesTM": font-size, font-family, border, line-height
+
+  Added elements (on secondary only):
+    + - region "Promotional announcements":
+    + - text: Get a Free Gift worth
+    + - strong: ₹899
+    + - text: on orders above
+    + - strong: ₹2499
+    + - button "Open navigation menu"
+    + - button "Login"
+    + - button "Cart, 0 items"
+    + - region "Hero slideshow":
+    + - link "Baby sleeping mats collection":
+    ... and 112 more
+
+  Removed elements (on primary only):
+    - - link "Skip to content":
+    - - /url: "#MainContent"
+    - - link:
+    - - link "0":
+    - - /url: /cart
+    - - text: "0"
+    - - main:
+    - - /url: https://nintarababy.in/collections/baby-bedding-sets
+    - - button "Slide 4"
+    - - img "nintara welcom banner bg"
+    ... and 83 more
+
+  CSS Differences:
+    link "Swaddles":
+      font-size: "14px" → "10px"
+      font-family: "Figtree" → "__Figtree_689e3f, __Figtree_Fallback_689e3f, sans-serif"
+      padding: "5px 15px" → "0px"
+      display: "inline-block" → "flex"
+      width: "100%" → "351.641px"
+      height: "auto" → "263.719px"
+      border: "0px none rgb(9, 42, 51)" → "0px solid rgb(229, 231, 235)"
+      text-align: "left" → "center"
+      line-height: "21px" → "15px"
+      visibility: "hidden" → "visible"
+    link "Gift Boxes":
+      font-size: "14px" → "10px"
+      font-family: "Figtree" → "__Figtree_689e3f, __Figtree_Fallback_689e3f, sans-serif"
+      padding: "5px 15px" → "0px"
+      display: "inline-block" → "block"
+      width: "100%" → "351.641px"
+      height: "auto" → "263.719px"
+      border: "0px none rgb(9, 42, 51)" → "0px solid rgb(229, 231, 235)"
+      visibility: "hidden" → "visible"
+    link "Wake Me Not SwaddlesTM":
+      font-size: "14px" → "10px"
+      font-family: "Figtree" → "__Figtree_689e3f, __Figtree_Fallback_689e3f, sans-serif"
+      border: "0px none rgb(9, 42, 51)" → "0px solid rgb(229, 231, 235)"
+      line-height: "23.8px" → "15px"
+    link "Hooded Towels":
+      font-size: "14px" → "10px"
+      font-family: "Figtree" → "__Figtree_689e3f, __Figtree_Fallback_689e3f, sans-serif"
+      border: "0px none rgb(9, 42, 51)" → "0px solid rgb(229, 231, 235)"
+      line-height: "23.8px" → "15px"
+    heading "Welcome to":
+      font-family: "Figtree" → "__Figtree_689e3f, __Figtree_Fallback_689e3f, sans-serif"
+
+═══════════════════════════════════════════════════════════════

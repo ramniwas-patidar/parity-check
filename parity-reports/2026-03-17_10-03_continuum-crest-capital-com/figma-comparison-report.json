@@ -1,0 +1,808 @@
+[
+  {
+    "figmaUrl": "https://www.figma.com/design/i6ORz8SamtkKJR025GoBOG/Crest-Design-0.1?node-id=3827-28457",
+    "websiteUrl": "https://continuum.crest-capital.com/",
+    "timestamp": "2026-03-17T10:04:06.003Z",
+    "viewport": "1440x900",
+    "visualDiff": {
+      "diffPixels": 31474,
+      "totalPixels": 1296000,
+      "diffPercentage": 2.43,
+      "diffImagePath": "/Users/ramniwaspatidar/Projects/Work/parity-check/parity-reports/2026-03-17_10-03_continuum-crest-capital-com/figma-vs-website-1440x900-diff.png"
+    },
+    "textComparison": {
+      "figmaTexts": [
+        "👋 Welcome to Crest",
+        "Invest, grow, preserve, and enjoy your wealth with sophisticated tools and personalized insights.",
+        "Choose how you’d like to proceed",
+        "Existing User",
+        "Login with email or phone",
+        "Register as a User",
+        "3 Easy Step",
+        "Verify Phone",
+        "Enter your register phone number linked with PAN",
+        "Link PAN",
+        "Start with the linking pan",
+        "Sync Data",
+        "Here you go your data is all set.",
+        "Go back"
+      ],
+      "websiteTexts": [
+        "Welcome to Crest",
+        "Invest, grow, preserve, and enjoy your wealth with sophisticated tools and personalized insights.",
+        "SEBI Registration No. and Date",
+        "INA000020907",
+        "BSE Enlistment No.",
+        "\"2302\"",
+        "\"Corporate Office Address:\"",
+        "B Wing, 6th Floor, Supreme Business Park, Cliff Avenue, Unit No. B, 501/A, Hiranandani Gardens, Powai. Mumbai-400076.",
+        "Choose how you'd like to proceed",
+        "Existing User",
+        "Login with email or phone",
+        "Register as a User",
+        "3 Easy Steps",
+        "Verify Phone",
+        "Enter your register phone number linked with PAN",
+        "Link PAN",
+        "Start with the linking pan",
+        "Sync Data",
+        "Here you go your data is all set."
+      ],
+      "matched": [
+        "👋 Welcome to Crest",
+        "Invest, grow, preserve, and enjoy your wealth with sophisticated tools and personalized insights.",
+        "Choose how you’d like to proceed",
+        "Existing User",
+        "Login with email or phone",
+        "Register as a User",
+        "3 Easy Step",
+        "Verify Phone",
+        "Enter your register phone number linked with PAN",
+        "Link PAN",
+        "Start with the linking pan",
+        "Sync Data",
+        "Here you go your data is all set."
+      ],
+      "missingOnWebsite": [
+        "Go back"
+      ],
+      "extraOnWebsite": [
+        "SEBI Registration No. and Date",
+        "INA000020907",
+        "BSE Enlistment No.",
+        "\"2302\"",
+        "\"Corporate Office Address:\"",
+        "B Wing, 6th Floor, Supreme Business Park, Cliff Avenue, Unit No. B, 501/A, Hiranandani Gardens, Powai. Mumbai-400076."
+      ],
+      "matchPercentage": 92.86
+    },
+    "styleComparison": [
+      {
+        "figmaText": "Invest, grow, preserve, and enjoy your wealth with sophistic",
+        "property": "font-size",
+        "figmaValue": "20px",
+        "websiteValue": "20px",
+        "match": true
+      },
+      {
+        "figmaText": "Invest, grow, preserve, and enjoy your wealth with sophistic",
+        "property": "font-weight",
+        "figmaValue": "400",
+        "websiteValue": "400",
+        "match": true
+      },
+      {
+        "figmaText": "Invest, grow, preserve, and enjoy your wealth with sophistic",
+        "property": "font-family",
+        "figmaValue": "Inter",
+        "websiteValue": "Inter, sans-serif",
+        "match": true
+      },
+      {
+        "figmaText": "Invest, grow, preserve, and enjoy your wealth with sophistic",
+        "property": "color",
+        "figmaValue": "rgb(248, 248, 248)",
+        "websiteValue": "rgb(255, 255, 255)",
+        "match": true
+      },
+      {
+        "figmaText": "Invest, grow, preserve, and enjoy your wealth with sophistic",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "Invest, grow, preserve, and enjoy your wealth with sophistic",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "Invest, grow, preserve, and enjoy your wealth with sophistic",
+        "property": "line-height",
+        "figmaValue": "24.204544067382812",
+        "websiteValue": "32.5px",
+        "match": false
+      },
+      {
+        "figmaText": "Invest, grow, preserve, and enjoy your wealth with sophistic",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "Invest, grow, preserve, and enjoy your wealth with sophistic",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      },
+      {
+        "figmaText": "Existing User",
+        "property": "font-size",
+        "figmaValue": "20px",
+        "websiteValue": "20px",
+        "match": true
+      },
+      {
+        "figmaText": "Existing User",
+        "property": "font-weight",
+        "figmaValue": "700",
+        "websiteValue": "600",
+        "match": false
+      },
+      {
+        "figmaText": "Existing User",
+        "property": "font-family",
+        "figmaValue": "Playfair Display",
+        "websiteValue": "\"Playfair Display\", serif",
+        "match": true
+      },
+      {
+        "figmaText": "Existing User",
+        "property": "color",
+        "figmaValue": "rgb(0, 0, 0)",
+        "websiteValue": "rgb(10, 10, 10)",
+        "match": true
+      },
+      {
+        "figmaText": "Existing User",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "Existing User",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "Existing User",
+        "property": "line-height",
+        "figmaValue": "28",
+        "websiteValue": "28px",
+        "match": true
+      },
+      {
+        "figmaText": "Existing User",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "Existing User",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      },
+      {
+        "figmaText": "Login with email or phone",
+        "property": "font-size",
+        "figmaValue": "16px",
+        "websiteValue": "16px",
+        "match": true
+      },
+      {
+        "figmaText": "Login with email or phone",
+        "property": "font-weight",
+        "figmaValue": "500",
+        "websiteValue": "400",
+        "match": false
+      },
+      {
+        "figmaText": "Login with email or phone",
+        "property": "font-family",
+        "figmaValue": "Inter",
+        "websiteValue": "Inter, sans-serif",
+        "match": true
+      },
+      {
+        "figmaText": "Login with email or phone",
+        "property": "color",
+        "figmaValue": "rgb(57, 57, 57)",
+        "websiteValue": "rgb(115, 115, 115)",
+        "match": false
+      },
+      {
+        "figmaText": "Login with email or phone",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "Login with email or phone",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "Login with email or phone",
+        "property": "line-height",
+        "figmaValue": "22",
+        "websiteValue": "24px",
+        "match": false
+      },
+      {
+        "figmaText": "Login with email or phone",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "Login with email or phone",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      },
+      {
+        "figmaText": "Register as a User",
+        "property": "font-size",
+        "figmaValue": "20px",
+        "websiteValue": "20px",
+        "match": true
+      },
+      {
+        "figmaText": "Register as a User",
+        "property": "font-weight",
+        "figmaValue": "600",
+        "websiteValue": "600",
+        "match": true
+      },
+      {
+        "figmaText": "Register as a User",
+        "property": "font-family",
+        "figmaValue": "Playfair Display",
+        "websiteValue": "\"Playfair Display\", serif",
+        "match": true
+      },
+      {
+        "figmaText": "Register as a User",
+        "property": "color",
+        "figmaValue": "rgb(0, 0, 0)",
+        "websiteValue": "rgb(10, 10, 10)",
+        "match": true
+      },
+      {
+        "figmaText": "Register as a User",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "Register as a User",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "Register as a User",
+        "property": "line-height",
+        "figmaValue": "28",
+        "websiteValue": "28px",
+        "match": true
+      },
+      {
+        "figmaText": "Register as a User",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "Register as a User",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      },
+      {
+        "figmaText": "3 Easy Step",
+        "property": "font-size",
+        "figmaValue": "16px",
+        "websiteValue": "16px",
+        "match": true
+      },
+      {
+        "figmaText": "3 Easy Step",
+        "property": "font-weight",
+        "figmaValue": "500",
+        "websiteValue": "400",
+        "match": false
+      },
+      {
+        "figmaText": "3 Easy Step",
+        "property": "font-family",
+        "figmaValue": "Inter",
+        "websiteValue": "Inter, sans-serif",
+        "match": true
+      },
+      {
+        "figmaText": "3 Easy Step",
+        "property": "color",
+        "figmaValue": "rgb(57, 57, 57)",
+        "websiteValue": "rgb(115, 115, 115)",
+        "match": false
+      },
+      {
+        "figmaText": "3 Easy Step",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "3 Easy Step",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "3 Easy Step",
+        "property": "line-height",
+        "figmaValue": "22",
+        "websiteValue": "24px",
+        "match": false
+      },
+      {
+        "figmaText": "3 Easy Step",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "3 Easy Step",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      },
+      {
+        "figmaText": "Verify Phone",
+        "property": "font-size",
+        "figmaValue": "18px",
+        "websiteValue": "18px",
+        "match": true
+      },
+      {
+        "figmaText": "Verify Phone",
+        "property": "font-weight",
+        "figmaValue": "600",
+        "websiteValue": "600",
+        "match": true
+      },
+      {
+        "figmaText": "Verify Phone",
+        "property": "font-family",
+        "figmaValue": "Playfair Display",
+        "websiteValue": "\"Playfair Display\", serif",
+        "match": true
+      },
+      {
+        "figmaText": "Verify Phone",
+        "property": "color",
+        "figmaValue": "rgb(57, 57, 57)",
+        "websiteValue": "rgb(10, 10, 10)",
+        "match": false
+      },
+      {
+        "figmaText": "Verify Phone",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "Verify Phone",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "Verify Phone",
+        "property": "line-height",
+        "figmaValue": "24",
+        "websiteValue": "28px",
+        "match": false
+      },
+      {
+        "figmaText": "Verify Phone",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "Verify Phone",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      },
+      {
+        "figmaText": "Enter your register phone number linked with PAN",
+        "property": "font-size",
+        "figmaValue": "16px",
+        "websiteValue": "16px",
+        "match": true
+      },
+      {
+        "figmaText": "Enter your register phone number linked with PAN",
+        "property": "font-weight",
+        "figmaValue": "500",
+        "websiteValue": "400",
+        "match": false
+      },
+      {
+        "figmaText": "Enter your register phone number linked with PAN",
+        "property": "font-family",
+        "figmaValue": "Inter",
+        "websiteValue": "Inter, sans-serif",
+        "match": true
+      },
+      {
+        "figmaText": "Enter your register phone number linked with PAN",
+        "property": "color",
+        "figmaValue": "rgb(57, 57, 57)",
+        "websiteValue": "rgb(115, 115, 115)",
+        "match": false
+      },
+      {
+        "figmaText": "Enter your register phone number linked with PAN",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "Enter your register phone number linked with PAN",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "Enter your register phone number linked with PAN",
+        "property": "line-height",
+        "figmaValue": "22",
+        "websiteValue": "26px",
+        "match": false
+      },
+      {
+        "figmaText": "Enter your register phone number linked with PAN",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "Enter your register phone number linked with PAN",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      },
+      {
+        "figmaText": "Link PAN",
+        "property": "font-size",
+        "figmaValue": "18px",
+        "websiteValue": "18px",
+        "match": true
+      },
+      {
+        "figmaText": "Link PAN",
+        "property": "font-weight",
+        "figmaValue": "600",
+        "websiteValue": "600",
+        "match": true
+      },
+      {
+        "figmaText": "Link PAN",
+        "property": "font-family",
+        "figmaValue": "Playfair Display",
+        "websiteValue": "\"Playfair Display\", serif",
+        "match": true
+      },
+      {
+        "figmaText": "Link PAN",
+        "property": "color",
+        "figmaValue": "rgb(57, 57, 57)",
+        "websiteValue": "rgb(10, 10, 10)",
+        "match": false
+      },
+      {
+        "figmaText": "Link PAN",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "Link PAN",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "Link PAN",
+        "property": "line-height",
+        "figmaValue": "24",
+        "websiteValue": "28px",
+        "match": false
+      },
+      {
+        "figmaText": "Link PAN",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "Link PAN",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      },
+      {
+        "figmaText": "Start with the linking pan",
+        "property": "font-size",
+        "figmaValue": "16px",
+        "websiteValue": "16px",
+        "match": true
+      },
+      {
+        "figmaText": "Start with the linking pan",
+        "property": "font-weight",
+        "figmaValue": "500",
+        "websiteValue": "400",
+        "match": false
+      },
+      {
+        "figmaText": "Start with the linking pan",
+        "property": "font-family",
+        "figmaValue": "Inter",
+        "websiteValue": "Inter, sans-serif",
+        "match": true
+      },
+      {
+        "figmaText": "Start with the linking pan",
+        "property": "color",
+        "figmaValue": "rgb(57, 57, 57)",
+        "websiteValue": "rgb(115, 115, 115)",
+        "match": false
+      },
+      {
+        "figmaText": "Start with the linking pan",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "Start with the linking pan",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "Start with the linking pan",
+        "property": "line-height",
+        "figmaValue": "22",
+        "websiteValue": "26px",
+        "match": false
+      },
+      {
+        "figmaText": "Start with the linking pan",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "Start with the linking pan",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      },
+      {
+        "figmaText": "Sync Data",
+        "property": "font-size",
+        "figmaValue": "18px",
+        "websiteValue": "18px",
+        "match": true
+      },
+      {
+        "figmaText": "Sync Data",
+        "property": "font-weight",
+        "figmaValue": "600",
+        "websiteValue": "600",
+        "match": true
+      },
+      {
+        "figmaText": "Sync Data",
+        "property": "font-family",
+        "figmaValue": "Playfair Display",
+        "websiteValue": "\"Playfair Display\", serif",
+        "match": true
+      },
+      {
+        "figmaText": "Sync Data",
+        "property": "color",
+        "figmaValue": "rgb(57, 57, 57)",
+        "websiteValue": "rgb(10, 10, 10)",
+        "match": false
+      },
+      {
+        "figmaText": "Sync Data",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "Sync Data",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "Sync Data",
+        "property": "line-height",
+        "figmaValue": "24",
+        "websiteValue": "28px",
+        "match": false
+      },
+      {
+        "figmaText": "Sync Data",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "Sync Data",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      },
+      {
+        "figmaText": "Here you go your data is all set.",
+        "property": "font-size",
+        "figmaValue": "16px",
+        "websiteValue": "16px",
+        "match": true
+      },
+      {
+        "figmaText": "Here you go your data is all set.",
+        "property": "font-weight",
+        "figmaValue": "500",
+        "websiteValue": "400",
+        "match": false
+      },
+      {
+        "figmaText": "Here you go your data is all set.",
+        "property": "font-family",
+        "figmaValue": "Inter",
+        "websiteValue": "Inter, sans-serif",
+        "match": true
+      },
+      {
+        "figmaText": "Here you go your data is all set.",
+        "property": "color",
+        "figmaValue": "rgb(57, 57, 57)",
+        "websiteValue": "rgb(115, 115, 115)",
+        "match": false
+      },
+      {
+        "figmaText": "Here you go your data is all set.",
+        "property": "background-color",
+        "figmaValue": "(from Figma fill)",
+        "websiteValue": "rgba(0, 0, 0, 0)",
+        "match": true
+      },
+      {
+        "figmaText": "Here you go your data is all set.",
+        "property": "text-align",
+        "figmaValue": "LEFT",
+        "websiteValue": "start",
+        "match": true
+      },
+      {
+        "figmaText": "Here you go your data is all set.",
+        "property": "line-height",
+        "figmaValue": "22",
+        "websiteValue": "26px",
+        "match": false
+      },
+      {
+        "figmaText": "Here you go your data is all set.",
+        "property": "letter-spacing",
+        "figmaValue": "0px",
+        "websiteValue": "normal",
+        "match": true
+      },
+      {
+        "figmaText": "Here you go your data is all set.",
+        "property": "padding",
+        "figmaValue": "(n/a in Figma)",
+        "websiteValue": "0px",
+        "match": true
+      }
+    ],
+    "layoutComparison": {
+      "figmaComponents": 96,
+      "websiteElements": 19,
+      "figmaWidth": 1440,
+      "figmaHeight": 900
+    },
+    "overallScore": 90,
+    "summary": [
+      "Overall Figma-vs-Website parity: 90%",
+      "Visual: 2.43% pixel diff (excellent match)",
+      "Text content: 92.86% of Figma text found on website",
+      "  13 matched, 1 missing, 6 extra",
+      "Missing on website (from Figma):",
+      "  - \"Go back\"",
+      "CSS/Style checks: 76/99 match",
+      "CSS mismatches:",
+      "  - \"Invest, grow, preserve, and en\" line-height: Figma=24.204544067382812 → Web=32.5px",
+      "  - \"Existing User\" font-weight: Figma=700 → Web=600",
+      "  - \"Login with email or phone\" font-weight: Figma=500 → Web=400",
+      "  - \"Login with email or phone\" color: Figma=rgb(57, 57, 57) → Web=rgb(115, 115, 115)",
+      "  - \"Login with email or phone\" line-height: Figma=22 → Web=24px",
+      "  - \"3 Easy Step\" font-weight: Figma=500 → Web=400",
+      "  - \"3 Easy Step\" color: Figma=rgb(57, 57, 57) → Web=rgb(115, 115, 115)",
+      "  - \"3 Easy Step\" line-height: Figma=22 → Web=24px",
+      "  - \"Verify Phone\" color: Figma=rgb(57, 57, 57) → Web=rgb(10, 10, 10)",
+      "  - \"Verify Phone\" line-height: Figma=24 → Web=28px",
+      "  - \"Enter your register phone numb\" font-weight: Figma=500 → Web=400",
+      "  - \"Enter your register phone numb\" color: Figma=rgb(57, 57, 57) → Web=rgb(115, 115, 115)",
+      "  - \"Enter your register phone numb\" line-height: Figma=22 → Web=26px",
+      "  - \"Link PAN\" color: Figma=rgb(57, 57, 57) → Web=rgb(10, 10, 10)",
+      "  - \"Link PAN\" line-height: Figma=24 → Web=28px",
+      "Figma components: 96, Website elements: 19"
+    ]
+  }
+]

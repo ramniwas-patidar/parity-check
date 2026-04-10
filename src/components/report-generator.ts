@@ -8,7 +8,8 @@ import {
   AIAnalysis,
   ReportRow,
   APIComparison,
-  InteractionResult
+  InteractionResult,
+  VisualRegressionReport
 } from '../models/types';
 import * as fs from 'fs';
 import * as path from 'path';
@@ -24,7 +25,8 @@ export class ReportGenerator {
     comparisons: ComparisonResult[],
     aiAnalyses: AIAnalysis[],
     apiComparisons: APIComparison[] = [],
-    interactionResults: InteractionResult[] = []
+    interactionResults: InteractionResult[] = [],
+    visualRegressionReports: VisualRegressionReport[] = []
   ): Promise<ReportOutput[]> {
     const rows = this.formatRows(comparisons, aiAnalyses);
     const outputs: ReportOutput[] = [];
@@ -40,11 +42,18 @@ export class ReportGenerator {
         await this.generateDeepCSV(comparisons, deepPath);
         outputs.push({ format: 'csv', path: deepPath });
       }
+
+      // Generate Visual Regression CSV if reports exist
+      if (visualRegressionReports.length > 0) {
+        const vrPath = outputPath.replace('.csv', '-visual-regression.csv');
+        await this.generateVisualRegressionCSV(visualRegressionReports, vrPath);
+        outputs.push({ format: 'csv', path: vrPath });
+      }
     }
 
     if (this.options.format === 'excel' || this.options.format === 'both') {
       const outputPath = this.options.outputPath ? this.options.outputPath.replace('.csv', '.xlsx') : './parity-report.xlsx';
-      await this.generateExcel(rows, comparisons, aiAnalyses, outputPath, apiComparisons, interactionResults);
+      await this.generateExcel(rows, comparisons, aiAnalyses, outputPath, apiComparisons, interactionResults, visualRegressionReports);
       outputs.push({ format: 'excel', path: outputPath });
     }
 
@@ -73,7 +82,7 @@ export class ReportGenerator {
     return `https://${domain}${pagePath}`;
   }
 
-  private async generateExcel(rows: ReportRow[], comparisons: ComparisonResult[], aiAnalyses: AIAnalysis[], outputPath: string, apiComparisons: APIComparison[] = [], interactionResults: InteractionResult[] = []): Promise<void> {
+  private async generateExcel(rows: ReportRow[], comparisons: ComparisonResult[], aiAnalyses: AIAnalysis[], outputPath: string, apiComparisons: APIComparison[] = [], interactionResults: InteractionResult[] = [], visualRegressionReports: VisualRegressionReport[] = []): Promise<void> {
     const workbook = new ExcelJS.Workbook();
     const summarySheet = workbook.addWorksheet('Summary');
     const detailedSheet = workbook.addWorksheet('Detailed Parity');
@@ -211,6 +220,9 @@ export class ReportGenerator {
     cssSheet.columns = [
       { header: 'Page URL', key: 'pageUrl', width: 25 },
       { header: 'Section', key: 'sectionName', width: 20 },
+      { header: 'Primary Region', key: 'primaryRegion', width: 14 },
+      { header: 'Secondary Region', key: 'secondaryRegion', width: 14 },
+      { header: 'Cross-Region?', key: 'crossRegion', width: 13 },
       { header: 'Element Type', key: 'elementType', width: 12 },
       { header: 'Element Label', key: 'label', width: 15 },
       { header: '#', key: 'elementIndex', width: 5 },
@@ -237,6 +249,9 @@ export class ReportGenerator {
             const cssRow = cssSheet.addRow({
               pageUrl: comp.url,
               sectionName: section.name,
+              primaryRegion: element.primaryRegion || '',
+              secondaryRegion: element.secondaryRegion || '',
+              crossRegion: element.crossRegionMatch ? 'YES' : '',
               elementType: element.type,
               label: element.label,
               elementIndex: element.elementIndex || '',
@@ -252,6 +267,13 @@ export class ReportGenerator {
               secondaryCSS: diff.secondaryValue || '(empty)',
               cssStatus: diff.match ? 'Match' : 'Diff'
             });
+
+            // Highlight cross-region matches in orange
+            if (element.crossRegionMatch) {
+              const crossCell = cssRow.getCell('crossRegion');
+              crossCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFFFC000' } };
+              crossCell.font = { bold: true, color: { argb: 'FF000000' } };
+            }
 
             // Color code CSS status
             const cssStatusCell = cssRow.getCell('cssStatus');
@@ -482,6 +504,115 @@ export class ReportGenerator {
       }
     });
 
+    // --- 8. Visual Regression Report Sheet ---
+    if (visualRegressionReports.length > 0) {
+      const vrSheet = workbook.addWorksheet('Visual Regression');
+      vrSheet.columns = [
+        { header: 'Page URL', key: 'url', width: 30 },
+        { header: 'Risk Level', key: 'riskLevel', width: 12 },
+        { header: 'Total Pixels', key: 'totalPixels', width: 15 },
+        { header: 'Mismatched Pixels', key: 'mismatchedPixels', width: 18 },
+        { header: 'Mismatch %', key: 'mismatchPct', width: 12 },
+        { header: 'Regions Detected', key: 'regions', width: 16 },
+        { header: 'Component', key: 'component', width: 20 },
+        { header: 'Component Mismatch Pixels', key: 'compMismatch', width: 24 },
+        { header: 'Component Mismatch %', key: 'compMismatchPct', width: 20 },
+        { header: 'Issue Type', key: 'issueType', width: 18 },
+        { header: 'Severity', key: 'severity', width: 12 },
+        { header: 'Description', key: 'description', width: 50 },
+        { header: 'Root Cause', key: 'rootCause', width: 25 },
+        { header: 'Root Cause Explanation', key: 'rootCauseExplanation', width: 50 },
+        { header: 'Confidence', key: 'confidence', width: 12 },
+        { header: 'Recommended Action', key: 'action', width: 50 }
+      ];
+
+      for (const vr of visualRegressionReports) {
+        // Add overall summary row
+        const overallRow = vrSheet.addRow({
+          url: vr.url,
+          riskLevel: vr.riskLevel.toUpperCase(),
+          totalPixels: vr.overallDiff.totalPixels,
+          mismatchedPixels: vr.overallDiff.mismatchedPixels,
+          mismatchPct: `${vr.overallDiff.mismatchPercentage}%`,
+          regions: vr.overallDiff.regionsDetected,
+          component: '--- OVERALL ---',
+          action: vr.recommendedActions.join(' | ')
+        });
+
+        // Color code risk level
+        const riskCell = overallRow.getCell('riskLevel');
+        const riskColors: Record<string, string> = {
+          CRITICAL: 'FFFF0000', HIGH: 'FFFFC7CE', MEDIUM: 'FFFFEB9C', LOW: 'FFC6EFCE'
+        };
+        const riskColor = riskColors[vr.riskLevel.toUpperCase()];
+        if (riskColor) {
+          riskCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: riskColor } };
+        }
+        overallRow.font = { bold: true };
+
+        // Add component analysis rows
+        for (const comp of vr.componentAnalyses) {
+          if (comp.mismatchedPixels === 0) continue;
+
+          const compRow = vrSheet.addRow({
+            url: vr.url,
+            component: comp.componentName,
+            compMismatch: comp.mismatchedPixels,
+            compMismatchPct: `${comp.mismatchPercentage}%`,
+            issueType: comp.differenceTypes.join(', '),
+            description: comp.differenceDescription
+          });
+
+          // Color code component mismatch %
+          const pctCell = compRow.getCell('compMismatchPct');
+          if (comp.mismatchPercentage > 30) {
+            pctCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFFFC7CE' } };
+          } else if (comp.mismatchPercentage > 10) {
+            pctCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFFFEB9C' } };
+          }
+        }
+
+        // Add issue rows
+        for (const issue of vr.issues) {
+          const issueRow = vrSheet.addRow({
+            url: vr.url,
+            component: issue.componentName,
+            compMismatch: issue.mismatchedPixels,
+            compMismatchPct: `${issue.mismatchPercentage}%`,
+            issueType: issue.differenceType,
+            severity: issue.severity.toUpperCase(),
+            description: issue.description
+          });
+
+          const sevCell = issueRow.getCell('severity');
+          const sevColors: Record<string, string> = {
+            CRITICAL: 'FFFF0000', HIGH: 'FFFFC7CE', MEDIUM: 'FFFFEB9C', LOW: 'FFC6EFCE'
+          };
+          const sevColor = sevColors[issue.severity.toUpperCase()];
+          if (sevColor) {
+            sevCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: sevColor } };
+          }
+        }
+
+        // Add root cause rows
+        for (const rc of vr.rootCauses) {
+          vrSheet.addRow({
+            url: vr.url,
+            rootCause: rc.cause,
+            rootCauseExplanation: rc.explanation,
+            confidence: `${(rc.confidence * 100).toFixed(0)}%`,
+            component: rc.affectedComponents.join(', ')
+          });
+        }
+
+        // Blank separator row between pages
+        vrSheet.addRow({});
+      }
+
+      vrSheet.autoFilter = 'A1:P1';
+      vrSheet.getRow(1).font = { bold: true };
+    }
+
     // Enable auto-filter for all sheets
     summarySheet.autoFilter = 'A1:K1';
     detailedSheet.autoFilter = 'A1:K1';
@@ -541,6 +672,110 @@ export class ReportGenerator {
         { id: 'matchStatus', title: 'Match Status' },
         { id: 'technicalStatus', title: 'Technical Status' },
         { id: 'notes', title: 'Notes' }
+      ]
+    });
+
+    await csvWriter.writeRecords(records);
+  }
+
+  private async generateVisualRegressionCSV(reports: VisualRegressionReport[], outputPath: string): Promise<void> {
+    const records: any[] = [];
+
+    for (const vr of reports) {
+      // Overall summary row
+      records.push({
+        url: vr.url,
+        riskLevel: vr.riskLevel.toUpperCase(),
+        component: '--- OVERALL ---',
+        totalPixels: vr.overallDiff.totalPixels,
+        mismatchedPixels: vr.overallDiff.mismatchedPixels,
+        mismatchPercentage: `${vr.overallDiff.mismatchPercentage}%`,
+        regions: vr.overallDiff.regionsDetected,
+        issueType: '',
+        severity: '',
+        description: '',
+        rootCause: '',
+        recommendedAction: vr.recommendedActions.join(' | ')
+      });
+
+      // Component rows
+      for (const comp of vr.componentAnalyses) {
+        if (comp.mismatchedPixels === 0) continue;
+        records.push({
+          url: vr.url,
+          riskLevel: '',
+          component: comp.componentName,
+          totalPixels: comp.totalPixels,
+          mismatchedPixels: comp.mismatchedPixels,
+          mismatchPercentage: `${comp.mismatchPercentage}%`,
+          regions: '',
+          issueType: comp.differenceTypes.join(', '),
+          severity: '',
+          description: comp.differenceDescription,
+          rootCause: '',
+          recommendedAction: ''
+        });
+      }
+
+      // Issue rows
+      for (const issue of vr.issues) {
+        records.push({
+          url: vr.url,
+          riskLevel: '',
+          component: issue.componentName,
+          totalPixels: '',
+          mismatchedPixels: issue.mismatchedPixels,
+          mismatchPercentage: `${issue.mismatchPercentage}%`,
+          regions: '',
+          issueType: issue.differenceType,
+          severity: issue.severity.toUpperCase(),
+          description: issue.description,
+          rootCause: '',
+          recommendedAction: ''
+        });
+      }
+
+      // Root cause rows
+      for (const rc of vr.rootCauses) {
+        records.push({
+          url: vr.url,
+          riskLevel: '',
+          component: rc.affectedComponents.join(', '),
+          totalPixels: '',
+          mismatchedPixels: '',
+          mismatchPercentage: '',
+          regions: '',
+          issueType: '',
+          severity: '',
+          description: rc.explanation,
+          rootCause: rc.cause,
+          recommendedAction: `Confidence: ${(rc.confidence * 100).toFixed(0)}%`
+        });
+      }
+    }
+
+    if (records.length === 0) return;
+
+    const dir = path.dirname(outputPath);
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+
+    const csvWriter = createObjectCsvWriter({
+      path: outputPath,
+      header: [
+        { id: 'url', title: 'Page URL' },
+        { id: 'riskLevel', title: 'Risk Level' },
+        { id: 'component', title: 'Component' },
+        { id: 'totalPixels', title: 'Total Pixels' },
+        { id: 'mismatchedPixels', title: 'Mismatched Pixels' },
+        { id: 'mismatchPercentage', title: 'Mismatch %' },
+        { id: 'regions', title: 'Regions Detected' },
+        { id: 'issueType', title: 'Issue Type' },
+        { id: 'severity', title: 'Severity' },
+        { id: 'description', title: 'Description' },
+        { id: 'rootCause', title: 'Root Cause' },
+        { id: 'recommendedAction', title: 'Recommended Action' }
       ]
     });
 

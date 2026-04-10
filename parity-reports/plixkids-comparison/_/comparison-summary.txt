@@ -1,0 +1,99 @@
+═══════════════════════════════════════════════════════════════
+  PARITY COMPARISON REPORT (agent-browser PoC)
+═══════════════════════════════════════════════════════════════
+
+Primary:   https://www.plixkids.com
+Secondary: https://store.plixkids.com
+Timestamp: 2026-03-19T07:32:44.403Z
+
+── Viewport: desktop ──────────────────────────────
+
+  Semantic Score:  0.23%
+  Visual Score:    47.56%
+  Overall Score:   40%
+
+  Overall parity score: 40%
+  Accessibility tree diff: 288 added, 147 removed, 0 changed elements
+  Visual diff: 52.44% pixel difference (significant)
+  CSS differences: 97 property differences across 14 elements
+    - link "SuperTots & ChyawanBoost Gummies Duo": font-size, font-family, color, margin, display, position, width, height, border, text-align, line-height
+    - link "Shop Now": font-family, background-color, padding, display, width, height, border, text-align
+    - link "Shop All": font-weight, font-family, display, width, height, border, text-align, line-height
+
+  Added elements (on secondary only):
+    + - banner "Announcement banner":
+    + - text: Enjoy a Free Gift with Every Order!🎁
+    + - /url: /collection/kids-shop-all
+    + - button "Menu":
+    + - img "Menu"
+    + - button "Switch to PLIX":
+    + - img "Plix Logo"
+    + - link "Switch to PLIX Kids":
+    + - img "PlixKids Logo"
+    + - img "Search"
+    ... and 278 more
+
+  Removed elements (on primary only):
+    - - heading "Get Our Exclusive Best Sellers !" [level=2]
+    - - button "Shop Now":
+    - - /url: https://www.plixkids.com/collection/parents-favourite/314
+    - - banner:
+    - - paragraph: Search for Perso|
+    - - link:
+    - - /url: /collection/parents-favourite/314
+    - - link "B2G2 Live🎉":
+    - - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy
+    - - /url: https://www.plixkids.com/collection/kids-nutra/312
+    ... and 137 more
+
+  CSS Differences:
+    link "SuperTots & ChyawanBoost Gummies Duo":
+      font-size: "14px" → "16px"
+      font-family: ""CocoSharp XL"" → "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, "system-ui", "Segoe UI", system-ui, sans-serif"
+      color: "rgb(0, 0, 0)" → "rgb(124, 77, 155)"
+      margin: "16px 0px 0px" → "0px"
+      display: "inline" → "block"
+      position: "relative" → "static"
+      width: "auto" → "392px"
+      height: "auto" → "48px"
+      border: "0px none rgb(0, 0, 0)" → "0px solid rgb(229, 231, 235)"
+      text-align: "start" → "center"
+      line-height: "16.8px" → "24px"
+    link "Shop Now":
+      font-family: ""CocoSharp XL"" → ""CocoSharp XL Bold", -apple-system, "system-ui", "Segoe UI", system-ui, sans-serif"
+      background-color: "rgba(0, 0, 0, 0)" → "rgb(255, 255, 255)"
+      padding: "0px" → "3.2px 12.8px 4.8px"
+      display: "inline" → "inline-flex"
+      width: "auto" → "100.125px"
+      height: "auto" → "23.9844px"
+      border: "0px none rgb(98, 28, 144)" → "0px solid rgba(0, 0, 0, 0)"
+      text-align: "center" → "start"
+    link "Shop All":
+      font-weight: "800" → "500"
+      font-family: ""CocoSharp XL"" → ""CocoSharp XL", -apple-system, "system-ui", "Segoe UI", system-ui, sans-serif"
+      display: "flex" → "inline"
+      width: "73.5312px" → "auto"
+      height: "14px" → "auto"
+      border: "0px none rgb(9, 89, 51)" → "0px solid rgb(229, 231, 235)"
+      text-align: "center" → "start"
+      line-height: "14px" → "21px"
+    link "Grow Buddy & SuperTots Gummies Duo":
+      font-family: ""CocoSharp XL", -apple-system, "system-ui", "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif" → "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, "system-ui", "Segoe UI", system-ui, sans-serif"
+      color: "rgb(69, 53, 62)" → "rgb(124, 77, 155)"
+      display: "inline" → "block"
+      width: "auto" → "392px"
+      height: "auto" → "48px"
+      border: "0px none rgb(69, 53, 62)" → "0px solid rgb(229, 231, 235)"
+      text-align: "left" → "center"
+      line-height: "20px" → "24px"
+    link "Grow Buddy (7-12 years) & Supertots Duo":
+      font-family: ""CocoSharp XL", -apple-system, "system-ui", "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif" → "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, "system-ui", "Segoe UI", system-ui, sans-serif"
+      color: "rgb(69, 53, 62)" → "rgb(124, 77, 155)"
+      display: "inline" → "block"
+      width: "auto" → "392px"
+      height: "auto" → "48px"
+      border: "0px none rgb(69, 53, 62)" → "0px solid rgb(229, 231, 235)"
+      text-align: "left" → "center"
+      line-height: "20px" → "24px"
+
+═══════════════════════════════════════════════════════════════

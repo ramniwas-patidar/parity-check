@@ -1,0 +1,75 @@
+═══════════════════════════════════════════════════════════════
+  FIGMA vs WEBSITE COMPARISON REPORT
+═══════════════════════════════════════════════════════════════
+
+Figma:     https://www.figma.com/design/NYcpW0phNoaAfic93wf9OE/Landing-Pages-%7C-Wellversed?node-id=64-252
+Website:   https://wellversed-dev-shopify.primathontech.co.in/youwefit-omega-3
+Figma Node: "Resized | Desktop" (1920x4053)
+Timestamp: 2026-03-17T08:21:26.076Z
+Text nodes in Figma: 47
+Components in Figma: 204
+
+── Viewport: desktop ──────────────────────────────
+  Overall Score: 80%
+
+  Overall Figma-vs-Website parity: 80%
+  Text content: 100% of Figma text found on website
+    46 matched, 0 missing, 54 extra
+  CSS/Style checks: 372/405 match
+  CSS mismatches:
+    - "Maximising Biological Recovery" line-height: Figma=35.999996185302734 → Web=24px
+    - "YouWeFit Omega-3" line-height: Figma=158.3999786376953 → Web=105px
+    - "YouWeFit Omega-3" letter-spacing: Figma=0px → Web=-1.92px
+    - "Faster Recovery Speed" line-height: Figma=47.999996185302734 → Web=45px
+    - "|" font-size: Figma=30px → Web=20px
+    - "|" line-height: Figma=47.999996185302734 → Web=30px
+    - "Faster Muscle Growth" line-height: Figma=47.999996185302734 → Web=45px
+    - "Shop Now" text-align: Figma=CENTER → Web=start
+    - "Shop Now" line-height: Figma=46.499996185302734 → Web=28px
+    - "Your training is only as good " line-height: Figma=98.99999237060547 → Web=91.8px
+    - "Plateaus" line-height: Figma=23.099998474121094 → Web=31.5px
+    - "Plateaus" letter-spacing: Figma=0.20999998092651367px → Web=1.5px
+    - "Muscle Soreness" line-height: Figma=23.099998474121094 → Web=31.5px
+    - "Muscle Soreness" letter-spacing: Figma=0.20999998092651367px → Web=1.5px
+    - "Joint Stiffness" line-height: Figma=23.099998474121094 → Web=31.5px
+  Figma components: 202, Website elements: 100
+
+  Figma Design Text Nodes:
+    [Inter 27px 800] "Maximising Biological Recovery"
+    [Inter 83.99999237060547px 900] "YouWeFit Omega-3"
+    [Inter 30px 700] "Faster Recovery Speed"
+    [Inter 30px 400] "|"
+    [Inter 30px 700] "Faster Muscle Growth"
+    [Inter 35.999996185302734px 400] "Muscle Growth is built in recovery. YouWeFit Omega-3
+support"
+    [Inter 28px 900] "Shop Now"
+    [Inter 76.5px 800] "Your training is only as good as your recovery"
+    [Inter 20.999998092651367px 900] "Plateaus"
+    [Inter 20.999998092651367px 500] "Incomplete recovery stalls Muscle Growth"
+    [Inter 20.999998092651367px 900] "Muscle Soreness"
+    [Inter 20.999998092651367px 500] "Delayed recovery keeps you sidelined"
+    [Inter 20.999998092651367px 900] "Joint Stiffness"
+    [Inter 20.999998092651367px 500] "Inflammation limits mobility and range"
+    [Inter 20.999998092651367px 900] "Inconsistency"
+    [Inter 20.999998092651367px 500] "Missed sessions derail your fitness goals"
+    [Inter 35.999996185302734px 800] "The Problem"
+    [Inter 27px 500] "Every session breaks you down. Inflammation builds. Joints a"
+    [Inter 35.999996185302734px 800] "The Cost"
+    [Inter 27px 500] "Suboptimal recovery means longer between sessions, plateaued"
+    [Inter 76.5px 900] "YouWeFit Omega-3 for Maximum Recovery"
+    [Inter 27px 500] "YouWeFit Omega-3 delivers clinical-grade EPA & DHA to accele"
+    [Inter 27px 800] "Enhance Recovery
+Speed"
+    [Inter 27px 400] "Supports faster muscle fibre & cellular recovery.
+High poten"
+    [Inter 27px 800] "Maximum Muscle
+Growth"
+    [Inter 27px 400] "Converts mechanical tension into measurable hypertrophy. Enh"
+    [Inter 27px 800] "Maximum Joint
+Support"
+    [Inter 27px 400] "Designed to maintain joint integrity under progressive overl"
+    [Inter 27px 800] "Reduce Muscle
+Soreness"
+    [Inter 27px 400] "Maintain training frequency & intensity. Reduces DOMS. Targe"
+
+═══════════════════════════════════════════════════════════════

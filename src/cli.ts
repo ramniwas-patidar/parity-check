@@ -26,7 +26,8 @@ async function main() {
     : ['home', 'pdp', 'plp'] as PageType[];
 
   // If deep mode is on and no URLs/sitemap provided, default to homepage
-  const effectiveUrlList = urlListArg || process.env.URL_LIST || (deepDashboard ? '/' : undefined);
+  // But if sitemap is explicitly provided, prefer sitemap mode
+  const effectiveUrlList = sitemapUrl ? undefined : (urlListArg || process.env.URL_LIST || (deepDashboard ? '/' : undefined));
   const isListMode = !!(effectiveUrlList);
   
   let urlList: string[] | undefined;
@@ -70,6 +71,7 @@ async function main() {
       temperature: 0.3,
       batchSize: parseInt(process.env.AI_BATCH_SIZE || '10', 10),
       analysisThreshold: parseInt(process.env.AI_ANALYSIS_THRESHOLD || '80', 10),
+      skipAI: args.includes('--skip-ai') || process.env.SKIP_AI === 'true',
     },
     reportOptions: {
       format: reportFormat,

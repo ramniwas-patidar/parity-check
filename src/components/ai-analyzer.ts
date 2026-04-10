@@ -1,6 +1,6 @@
 import { execSync } from 'child_process';
 import Anthropic from '@anthropic-ai/sdk';
-import { AIOptions, AIAnalysis, ComparisonResult } from '../models/types';
+import { AIOptions, AIAnalysis, ComparisonResult, VisualRegressionReport, RootCauseHypothesis } from '../models/types';
 
 export class AIAnalyzer {
   private options: AIOptions;
@@ -21,6 +21,11 @@ export class AIAnalyzer {
   public async analyzeWithBatching(comparisons: ComparisonResult[]): Promise<AIAnalysis[]> {
     const results: AIAnalysis[] = new Array(comparisons.length);
     const toAnalyze: { index: number, comparison: ComparisonResult }[] = [];
+
+    // Skip AI analysis entirely if configured
+    if (this.options.skipAI) {
+      return comparisons.map(c => this.getFallbackAnalysis(c, 'AI analysis skipped'));
+    }
 
     // Filter out comparisons that don't need analysis
     for (let i = 0; i < comparisons.length; i++) {
@@ -194,5 +199,72 @@ export class AIAnalyzer {
       impactLevel: this.determineImpactLevel(comparison, 'medium'),
       notes: `Error: ${errorMessage}`
     };
+  }
+
+  /**
+   * Analyze visual regression report to generate AI-powered root cause hypotheses.
+   */
+  public async analyzeVisualRegression(report: VisualRegressionReport): Promise<RootCauseHypothesis[]> {
+    const prompt = this.buildVisualRegressionPrompt(report);
+    let contentText = '';
+
+    try {
+      if (this.options.useCLI) {
+        const cliCommand = this.options.cliCommand || 'claude -p';
+        const fullCommand = `${cliCommand} ${JSON.stringify(prompt)}`;
+        contentText = execSync(fullCommand, { encoding: 'utf8', maxBuffer: 10 * 1024 * 1024 });
+      } else {
+        if (!this.anthropic) {
+          return report.rootCauses; // fallback to heuristic-based causes
+        }
+
+        const response = await this.anthropic.messages.create({
+          model: this.options.model,
+          max_tokens: this.options.maxTokens,
+          temperature: this.options.temperature,
+          system: `You are an AI Visual QA Engineer specializing in pixel-level regression analysis. Analyze the visual regression data and provide root cause hypotheses. Return ONLY a valid JSON array of objects with keys: "cause" (one of: "css_change", "font_rendering", "backend_data_variation", "responsive_layout_change", "frontend_build_difference", "image_change", "content_change"), "explanation" (string), "confidence" (number 0-1), "affectedComponents" (array of strings).`,
+          messages: [{ role: 'user', content: prompt }]
+        });
+
+        const content = response.content[0];
+        if (content.type !== 'text') return report.rootCauses;
+        contentText = content.text;
+      }
+
+      const jsonStart = contentText.indexOf('[');
+      const jsonEnd = contentText.lastIndexOf(']') + 1;
+      if (jsonStart === -1 || jsonEnd === 0) return report.rootCauses;
+
+      const parsed = JSON.parse(contentText.substring(jsonStart, jsonEnd)) as RootCauseHypothesis[];
+      return parsed.map(item => ({
+        cause: item.cause || 'css_change',
+        explanation: item.explanation || '',
+        confidence: typeof item.confidence === 'number' ? item.confidence : 0.5,
+        affectedComponents: Array.isArray(item.affectedComponents) ? item.affectedComponents : []
+      }));
+    } catch {
+      return report.rootCauses; // fallback to heuristic-based causes
+    }
+  }
+
+  private buildVisualRegressionPrompt(report: VisualRegressionReport): string {
+    let prompt = `Analyze this visual regression report and determine root causes.\n\n`;
+    prompt += `URL: ${report.url}\n`;
+    prompt += `Overall: ${report.overallDiff.mismatchedPixels} mismatched pixels (${report.overallDiff.mismatchPercentage}%), ${report.overallDiff.regionsDetected} regions\n`;
+    prompt += `Risk Level: ${report.riskLevel}\n\n`;
+    prompt += `Component Analysis:\n`;
+
+    for (const comp of report.componentAnalyses) {
+      if (comp.mismatchedPixels === 0) continue;
+      prompt += `- ${comp.componentName}: ${comp.mismatchedPixels} pixels (${comp.mismatchPercentage}%), types: ${comp.differenceTypes.join(', ')}\n`;
+    }
+
+    prompt += `\nClassified Issues:\n`;
+    for (const issue of report.issues) {
+      prompt += `- [${issue.severity.toUpperCase()}] ${issue.componentName}: ${issue.description}\n`;
+    }
+
+    prompt += `\nProvide root cause hypotheses as a JSON array.`;
+    return prompt;
   }
 }

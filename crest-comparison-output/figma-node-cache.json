@@ -1,0 +1,1141 @@
+{
+  "fileKey": "i6ORz8SamtkKJR025GoBOG",
+  "nodeId": "3827:28457",
+  "nodeName": "Crest Login flow",
+  "imageUrl": "https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/ab4cffb4-3ac2-453b-940a-09ce468e6378",
+  "imagePath": "/Users/ramniwaspatidar/Projects/Work/parity-check/crest-comparison-output/figma-design.png",
+  "textNodes": [
+    {
+      "id": "3827:28495",
+      "name": "👋 Welcome to Crest",
+      "text": "👋 Welcome to Crest",
+      "fontSize": 36,
+      "fontFamily": "Playfair Display",
+      "fontWeight": 500,
+      "color": "rgb(248, 248, 248)",
+      "textAlign": "CENTER",
+      "lineHeight": 44,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28496",
+      "name": "Invest, grow, preserve, and enjoy your wealth with sophisticated tools and personalized insights. ",
+      "text": "Invest, grow, preserve, and enjoy your wealth with sophisticated tools and personalized insights. ",
+      "fontSize": 20,
+      "fontFamily": "Inter",
+      "fontWeight": 400,
+      "color": "rgb(248, 248, 248)",
+      "textAlign": "LEFT",
+      "lineHeight": 24.204544067382812,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28499",
+      "name": "Choose how you’d like to proceed",
+      "text": "Choose how you’d like to proceed ",
+      "fontSize": 24,
+      "fontFamily": "Playfair Display",
+      "fontWeight": 600,
+      "color": "rgb(34, 34, 34)",
+      "textAlign": "CENTER",
+      "lineHeight": 32,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28507",
+      "name": "Existing User",
+      "text": "Existing User",
+      "fontSize": 20,
+      "fontFamily": "Playfair Display",
+      "fontWeight": 700,
+      "color": "rgb(0, 0, 0)",
+      "textAlign": "LEFT",
+      "lineHeight": 28,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28508",
+      "name": "Login with email or phone",
+      "text": "Login with email or phone",
+      "fontSize": 16,
+      "fontFamily": "Inter",
+      "fontWeight": 500,
+      "color": "rgb(57, 57, 57)",
+      "textAlign": "LEFT",
+      "lineHeight": 22,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28518",
+      "name": "Register as a User",
+      "text": "Register as a User",
+      "fontSize": 20,
+      "fontFamily": "Playfair Display",
+      "fontWeight": 600,
+      "color": "rgb(0, 0, 0)",
+      "textAlign": "LEFT",
+      "lineHeight": 28,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28519",
+      "name": "3 Easy Step",
+      "text": "3 Easy Step",
+      "fontSize": 16,
+      "fontFamily": "Inter",
+      "fontWeight": 500,
+      "color": "rgb(57, 57, 57)",
+      "textAlign": "LEFT",
+      "lineHeight": 22,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28531",
+      "name": "Verify Phone",
+      "text": "Verify Phone",
+      "fontSize": 18,
+      "fontFamily": "Playfair Display",
+      "fontWeight": 600,
+      "color": "rgb(57, 57, 57)",
+      "textAlign": "LEFT",
+      "lineHeight": 24,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28532",
+      "name": "Enter your register phone number linked with PAN",
+      "text": "Enter your register phone number linked with PAN",
+      "fontSize": 16,
+      "fontFamily": "Inter",
+      "fontWeight": 500,
+      "color": "rgb(57, 57, 57)",
+      "textAlign": "LEFT",
+      "lineHeight": 22,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28540",
+      "name": "Link PAN",
+      "text": "Link PAN",
+      "fontSize": 18,
+      "fontFamily": "Playfair Display",
+      "fontWeight": 600,
+      "color": "rgb(57, 57, 57)",
+      "textAlign": "LEFT",
+      "lineHeight": 24,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28541",
+      "name": "Start with the linking pan",
+      "text": "Start with the linking pan",
+      "fontSize": 16,
+      "fontFamily": "Inter",
+      "fontWeight": 500,
+      "color": "rgb(57, 57, 57)",
+      "textAlign": "LEFT",
+      "lineHeight": 22,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28549",
+      "name": "Sync Data",
+      "text": "Sync Data",
+      "fontSize": 18,
+      "fontFamily": "Playfair Display",
+      "fontWeight": 600,
+      "color": "rgb(57, 57, 57)",
+      "textAlign": "LEFT",
+      "lineHeight": 24,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28550",
+      "name": "Here you go your data is all set.",
+      "text": "Here you go your data is all set.",
+      "fontSize": 16,
+      "fontFamily": "Inter",
+      "fontWeight": 500,
+      "color": "rgb(57, 57, 57)",
+      "textAlign": "LEFT",
+      "lineHeight": 22,
+      "letterSpacing": 0
+    },
+    {
+      "id": "3827:28553",
+      "name": "Go back",
+      "text": "Go back",
+      "fontSize": 16,
+      "fontFamily": "Inter",
+      "fontWeight": 500,
+      "color": "rgb(34, 34, 34)",
+      "textAlign": "LEFT",
+      "lineHeight": 22,
+      "letterSpacing": 0
+    }
+  ],
+  "width": 1440,
+  "height": 900,
+  "children": [
+    {
+      "id": "3827:28458",
+      "name": "Group 1686572365",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40089,
+      "y": 27429,
+      "width": 705,
+      "height": 834
+    },
+    {
+      "id": "3827:28459",
+      "name": "Frame 2095585529",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40089,
+      "y": 27429,
+      "width": 705,
+      "height": 834
+    },
+    {
+      "id": "3827:28460",
+      "name": "Group 1000005859",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40089,
+      "y": 27786,
+      "width": 604,
+      "height": 477
+    },
+    {
+      "id": "3827:28461",
+      "name": "Frame",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40089,
+      "y": 27786,
+      "width": 604,
+      "height": 477
+    },
+    {
+      "id": "3827:28462",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 39875.9140625,
+      "y": 27786,
+      "width": 817.1566772460938,
+      "height": 862.1041259765625
+    },
+    {
+      "id": "3827:28463",
+      "name": "Layer 1",
+      "type": "GROUP",
+      "visible": true,
+      "x": 39875.9140625,
+      "y": 27786,
+      "width": 817.1566772460938,
+      "height": 862.1041259765625
+    },
+    {
+      "id": "3827:28464",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40312.14453125,
+      "y": 27807.4296875,
+      "width": 380.92620849609375,
+      "height": 380.92620849609375
+    },
+    {
+      "id": "3827:28465",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40312.14453125,
+      "y": 27807.4296875,
+      "width": 380.92620849609375,
+      "height": 380.92620849609375
+    },
+    {
+      "id": "3827:28466",
+      "name": "Rectangle",
+      "type": "RECTANGLE",
+      "visible": true,
+      "x": 40312.14453125,
+      "y": 27807.4296875,
+      "width": 380.92620849609375,
+      "height": 380.92620849609375
+    },
+    {
+      "id": "3827:28467",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40333.640625,
+      "y": 27828.8203125,
+      "width": 338.0909118652344,
+      "height": 338.0909118652344
+    },
+    {
+      "id": "3827:28468",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 39875.9140625,
+      "y": 27876.7578125,
+      "width": 616.167724609375,
+      "height": 616.5804443359375
+    },
+    {
+      "id": "3827:28469",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 39875.9140625,
+      "y": 27876.7578125,
+      "width": 616.167724609375,
+      "height": 616.5804443359375
+    },
+    {
+      "id": "3827:28470",
+      "name": "Rectangle",
+      "type": "RECTANGLE",
+      "visible": true,
+      "x": 39875.9140625,
+      "y": 27876.7578125,
+      "width": 616.167724609375,
+      "height": 616.5804443359375
+    },
+    {
+      "id": "3827:28471",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 39910.3828125,
+      "y": 27911.51953125,
+      "width": 547.039794921875,
+      "height": 547.0397338867188
+    },
+    {
+      "id": "3827:28472",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 39880.04296875,
+      "y": 28052.984375,
+      "width": 595.1197509765625,
+      "height": 595.1197509765625
+    },
+    {
+      "id": "3827:28473",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 39880.04296875,
+      "y": 28052.984375,
+      "width": 595.1197509765625,
+      "height": 595.1197509765625
+    },
+    {
+      "id": "3827:28474",
+      "name": "Rectangle",
+      "type": "RECTANGLE",
+      "visible": true,
+      "x": 39880.04296875,
+      "y": 28052.984375,
+      "width": 595.1197509765625,
+      "height": 595.1197509765625
+    },
+    {
+      "id": "3827:28475",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 39914.63671875,
+      "y": 28087.59375,
+      "width": 526.1035766601562,
+      "height": 526.103515625
+    },
+    {
+      "id": "3827:28476",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40235.37890625,
+      "y": 28048.4453125,
+      "width": 370.1958923339844,
+      "height": 370.1958923339844
+    },
+    {
+      "id": "3827:28477",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40235.37890625,
+      "y": 28048.4453125,
+      "width": 370.1958923339844,
+      "height": 370.1958923339844
+    },
+    {
+      "id": "3827:28478",
+      "name": "Rectangle",
+      "type": "RECTANGLE",
+      "visible": true,
+      "x": 40235.37890625,
+      "y": 28048.4453125,
+      "width": 370.1958923339844,
+      "height": 370.1958923339844
+    },
+    {
+      "id": "3827:28479",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40269.8671875,
+      "y": 28083.0859375,
+      "width": 301.13665771484375,
+      "height": 301.13665771484375
+    },
+    {
+      "id": "3827:28480",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 39936.58203125,
+      "y": 28058.76171875,
+      "width": 326.0365295410156,
+      "height": 326.0365295410156
+    },
+    {
+      "id": "3827:28481",
+      "name": "Group",
+      "type": "GROUP",
+      "visible": true,
+      "x": 39936.58203125,
+      "y": 28058.76171875,
+      "width": 326.0365295410156,
+      "height": 326.0365295410156
+    },
+    {
+      "id": "3827:28482",
+      "name": "Rectangle",
+      "type": "RECTANGLE",
+      "visible": true,
+      "x": 39936.58203125,
+      "y": 28058.76171875,
+      "width": 326.0365295410156,
+      "height": 326.0365295410156
+    },
+    {
+      "id": "3827:28483",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 39971.26953125,
+      "y": 28093.5390625,
+      "width": 256.8655090332031,
+      "height": 256.8655090332031
+    },
+    {
+      "id": "3827:28484",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40140.94140625,
+      "y": 27786,
+      "width": 548.7421264648438,
+      "height": 548.7421264648438
+    },
+    {
+      "id": "3827:28485",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40009.08203125,
+      "y": 28062.875,
+      "width": 350.9363708496094,
+      "height": 350.9363708496094
+    },
+    {
+      "id": "3827:28486",
+      "name": "Frame 2095585528",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40163,
+      "y": 27489,
+      "width": 371,
+      "height": 437.44305419921875
+    },
+    {
+      "id": "3827:28487",
+      "name": "CREST",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40163,
+      "y": 27489,
+      "width": 136.00201416015625,
+      "height": 30.443050384521484
+    },
+    {
+      "id": "3827:28488",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40270.6640625,
+      "y": 27489.4453125,
+      "width": 28.33794593811035,
+      "height": 29.511947631835938
+    },
+    {
+      "id": "3827:28489",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40249.18359375,
+      "y": 27489,
+      "width": 19.06739044189453,
+      "height": 30.443050384521484
+    },
+    {
+      "id": "3827:28490",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40221.33203125,
+      "y": 27489.4453125,
+      "width": 24.775463104248047,
+      "height": 29.511947631835938
+    },
+    {
+      "id": "3827:28491",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40191.08984375,
+      "y": 27489.4453125,
+      "width": 28.70229148864746,
+      "height": 29.511947631835938
+    },
+    {
+      "id": "3827:28492",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40163,
+      "y": 27489,
+      "width": 25.058837890625,
+      "height": 30.443050384521484
+    },
+    {
+      "id": "3827:28493",
+      "name": "Frame 2085663540",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40163,
+      "y": 27766.443359375,
+      "width": 371,
+      "height": 160
+    },
+    {
+      "id": "3827:28494",
+      "name": "Frame 2",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40163,
+      "y": 27766.443359375,
+      "width": 371,
+      "height": 160
+    },
+    {
+      "id": "3827:28495",
+      "name": "👋 Welcome to Crest",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40163,
+      "y": 27766.443359375,
+      "width": 329,
+      "height": 44
+    },
+    {
+      "id": "3827:28496",
+      "name": "Invest, grow, preserve, and enjoy your wealth with sophisticated tools and personalized insights. ",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40163,
+      "y": 27830.443359375,
+      "width": 409,
+      "height": 96
+    },
+    {
+      "id": "3827:28497",
+      "name": "Group 1000005864",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40865,
+      "y": 27537,
+      "width": 493,
+      "height": 675
+    },
+    {
+      "id": "3827:28498",
+      "name": "Group 1000005861",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40865,
+      "y": 27537,
+      "width": 493,
+      "height": 613
+    },
+    {
+      "id": "3827:28499",
+      "name": "Choose how you’d like to proceed",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40865,
+      "y": 27537,
+      "width": 369,
+      "height": 32
+    },
+    {
+      "id": "3827:28500",
+      "name": "Group 1000005860",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40865,
+      "y": 27605,
+      "width": 493,
+      "height": 545
+    },
+    {
+      "id": "3827:28501",
+      "name": "Exisiting User selection Card",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40865,
+      "y": 27605,
+      "width": 493,
+      "height": 115
+    },
+    {
+      "id": "3827:28502",
+      "name": "Frame 2085663538",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 27621,
+      "width": 285,
+      "height": 83
+    },
+    {
+      "id": "3827:28503",
+      "name": "Frame 1000005859",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 27642.5,
+      "width": 40,
+      "height": 40
+    },
+    {
+      "id": "3827:28504",
+      "name": "lucide/smartphone",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40906,
+      "y": 27650.5,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "3827:28505",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40911,
+      "y": 27652.5,
+      "width": 14,
+      "height": 20
+    },
+    {
+      "id": "3827:28506",
+      "name": "Frame 1000008234",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40953,
+      "y": 27621,
+      "width": 230,
+      "height": 83
+    },
+    {
+      "id": "3827:28507",
+      "name": "Existing User",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40953,
+      "y": 27621,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "id": "3827:28508",
+      "name": "Login with email or phone",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40953,
+      "y": 27682,
+      "width": 230,
+      "height": 22
+    },
+    {
+      "id": "3827:28509",
+      "name": "lucide/chevron-right",
+      "type": "FRAME",
+      "visible": true,
+      "x": 41316,
+      "y": 27650.5,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "3827:28510",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 41325,
+      "y": 27656.5,
+      "width": 6,
+      "height": 12
+    },
+    {
+      "id": "3827:28511",
+      "name": "Exisiting User selection Card",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40865,
+      "y": 27736,
+      "width": 493,
+      "height": 414
+    },
+    {
+      "id": "3827:28512",
+      "name": "Frame 2085663536",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 27752,
+      "width": 434,
+      "height": 55
+    },
+    {
+      "id": "3827:28513",
+      "name": "Frame 2085663537",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 27752,
+      "width": 286,
+      "height": 55
+    },
+    {
+      "id": "3827:28514",
+      "name": "Frame 1000005859",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 27752,
+      "width": 40,
+      "height": 40
+    },
+    {
+      "id": "3827:28515",
+      "name": "lucide/clipboard-pen-line",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40906,
+      "y": 27760,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "3827:28516",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40910,
+      "y": 27762,
+      "width": 18.00014877319336,
+      "height": 20
+    },
+    {
+      "id": "3827:28517",
+      "name": "Frame 1000008234",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40954,
+      "y": 27752,
+      "width": 230,
+      "height": 55
+    },
+    {
+      "id": "3827:28518",
+      "name": "Register as a User",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40954,
+      "y": 27752,
+      "width": 196,
+      "height": 28
+    },
+    {
+      "id": "3827:28519",
+      "name": "3 Easy Step",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40954,
+      "y": 27785,
+      "width": 230,
+      "height": 22
+    },
+    {
+      "id": "3827:28520",
+      "name": "lucide/chevron-right",
+      "type": "FRAME",
+      "visible": true,
+      "x": 41308,
+      "y": 27767.5,
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": "3827:28521",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 41317,
+      "y": 27773.5,
+      "width": 6,
+      "height": 12
+    },
+    {
+      "id": "3827:28522",
+      "name": "Vector 820",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40898,
+      "y": 27831,
+      "width": 417.5,
+      "height": 0
+    },
+    {
+      "id": "3827:28523",
+      "name": "Group 1000005858",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40898,
+      "y": 27855,
+      "width": 427,
+      "height": 279
+    },
+    {
+      "id": "3827:28524",
+      "name": "Frame 1000008244",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 27855,
+      "width": 427,
+      "height": 51
+    },
+    {
+      "id": "3827:28525",
+      "name": "Group 123",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40898,
+      "y": 27855,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28526",
+      "name": "Frame 1000008243",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 27855,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28527",
+      "name": "Group 1000005857",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40898,
+      "y": 27855,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28528",
+      "name": "Ellipse 11617",
+      "type": "ELLIPSE",
+      "visible": true,
+      "x": 40898,
+      "y": 27855,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28529",
+      "name": "Ellipse 11618",
+      "type": "ELLIPSE",
+      "visible": true,
+      "x": 40907,
+      "y": 27864,
+      "width": 11,
+      "height": 11
+    },
+    {
+      "id": "3827:28530",
+      "name": "Frame 2085663533",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40938,
+      "y": 27855,
+      "width": 381,
+      "height": 51
+    },
+    {
+      "id": "3827:28531",
+      "name": "Verify Phone",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40938,
+      "y": 27855,
+      "width": 108,
+      "height": 24
+    },
+    {
+      "id": "3827:28532",
+      "name": "Enter your register phone number linked with PAN",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40938,
+      "y": 27884,
+      "width": 381,
+      "height": 22
+    },
+    {
+      "id": "3827:28533",
+      "name": "Frame 1000008245",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 27965,
+      "width": 386.429931640625,
+      "height": 51
+    },
+    {
+      "id": "3827:28534",
+      "name": "Group 123",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40898,
+      "y": 27965,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28535",
+      "name": "Frame 1000008243",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 27965,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28536",
+      "name": "Group 1000005857",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40898,
+      "y": 27965,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28537",
+      "name": "Ellipse 11617",
+      "type": "ELLIPSE",
+      "visible": true,
+      "x": 40898,
+      "y": 27965,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28538",
+      "name": "Ellipse 11618",
+      "type": "ELLIPSE",
+      "visible": true,
+      "x": 40907,
+      "y": 27974,
+      "width": 11,
+      "height": 11
+    },
+    {
+      "id": "3827:28539",
+      "name": "Frame 2085663534",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40938,
+      "y": 27965,
+      "width": 346.429931640625,
+      "height": 51
+    },
+    {
+      "id": "3827:28540",
+      "name": "Link PAN",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40938,
+      "y": 27965,
+      "width": 108,
+      "height": 24
+    },
+    {
+      "id": "3827:28541",
+      "name": "Start with the linking pan",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40938,
+      "y": 27994,
+      "width": 346.429931640625,
+      "height": 22
+    },
+    {
+      "id": "3827:28542",
+      "name": "Frame 1000008246",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 28083,
+      "width": 386.429931640625,
+      "height": 51
+    },
+    {
+      "id": "3827:28543",
+      "name": "Group 123",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40898,
+      "y": 28083,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28544",
+      "name": "Frame 1000008243",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40898,
+      "y": 28083,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28545",
+      "name": "Group 1000005857",
+      "type": "GROUP",
+      "visible": true,
+      "x": 40898,
+      "y": 28083,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28546",
+      "name": "Ellipse 11617",
+      "type": "ELLIPSE",
+      "visible": true,
+      "x": 40898,
+      "y": 28083,
+      "width": 29,
+      "height": 29
+    },
+    {
+      "id": "3827:28547",
+      "name": "Ellipse 11618",
+      "type": "ELLIPSE",
+      "visible": true,
+      "x": 40907,
+      "y": 28092,
+      "width": 11,
+      "height": 11
+    },
+    {
+      "id": "3827:28548",
+      "name": "Frame 2085663535",
+      "type": "FRAME",
+      "visible": true,
+      "x": 40938,
+      "y": 28083,
+      "width": 346.429931640625,
+      "height": 51
+    },
+    {
+      "id": "3827:28549",
+      "name": "Sync Data",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40938,
+      "y": 28083,
+      "width": 108,
+      "height": 24
+    },
+    {
+      "id": "3827:28550",
+      "name": "Here you go your data is all set.",
+      "type": "TEXT",
+      "visible": true,
+      "x": 40938,
+      "y": 28112,
+      "width": 346.429931640625,
+      "height": 22
+    },
+    {
+      "id": "3827:28551",
+      "name": "Vector 818",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40912.199215158915,
+      "y": 27884,
+      "width": 0.0000035910852602683008,
+      "height": 81
+    },
+    {
+      "id": "3827:28552",
+      "name": "Vector 819",
+      "type": "VECTOR",
+      "visible": true,
+      "x": 40912.19921875,
+      "y": 27994,
+      "width": 0.000003945759090129286,
+      "height": 89
+    },
+    {
+      "id": "3827:28553",
+      "name": "Go back",
+      "type": "TEXT",
+      "visible": true,
+      "x": 41077,
+      "y": 28190,
+      "width": 63,
+      "height": 22
+    }
+  ]
+}

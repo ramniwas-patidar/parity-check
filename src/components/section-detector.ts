@@ -1,5 +1,5 @@
 import * as cheerio from 'cheerio'
-import { DashboardSection, DashboardElement } from '../models/types'
+import { DashboardSection, DashboardElement, ComponentBoundingBox } from '../models/types'
 
 /**
  * SectionDetector Component
@@ -22,7 +22,7 @@ export class SectionDetector {
     // 1. Detect Header
     const header = $('header, #header, .header, .headerNav').first()
     if (header.length) {
-      sections.push(this.extractSection($, header, 'Header', 1, baseUrl))
+      sections.push(this.extractSection($, header, 'Header', 1, baseUrl, 'header'))
     }
 
     // 2. Detect Main Content Sections (Hero, Carousels, etc.)
@@ -61,7 +61,7 @@ export class SectionDetector {
     // 3. Detect Footer
     const footer = $('footer, #footer, .footer').first()
     if (footer.length) {
-      sections.push(this.extractSection($, footer, 'Footer', sections.length + 1, baseUrl))
+      sections.push(this.extractSection($, footer, 'Footer', sections.length + 1, baseUrl, 'footer'))
     }
 
     return sections
@@ -72,7 +72,7 @@ export class SectionDetector {
    * 
    * @private
    */
-  private extractSection($: cheerio.CheerioAPI, el: cheerio.Cheerio<any>, name: string, order: number, baseUrl: string): DashboardSection {
+  private extractSection($: cheerio.CheerioAPI, el: cheerio.Cheerio<any>, name: string, order: number, baseUrl: string, pageRegion: 'header' | 'main' | 'footer' = 'main'): DashboardSection {
     const elements: DashboardElement[] = []
     
     // Extract Headings
@@ -86,7 +86,8 @@ export class SectionDetector {
         type: 'heading',
         label: (tagName ? String(tagName) : 'HEADING').toUpperCase(),
         value: text,
-        attributes: { class: heading.attr('class') || '' }
+        attributes: { class: heading.attr('class') || '' },
+        pageRegion
       })
     })
 
@@ -100,7 +101,8 @@ export class SectionDetector {
         label: 'Button',
         value: text,
         subValue: btn.attr('href') || '',
-        attributes: { class: btn.attr('class') || '' }
+        attributes: { class: btn.attr('class') || '' },
+        pageRegion
       })
     })
 
@@ -124,7 +126,8 @@ export class SectionDetector {
         label: 'Link',
         value: text,
         subValue: this.resolveUrl(href, baseUrl),
-        attributes: { class: link.attr('class') || '' }
+        attributes: { class: link.attr('class') || '' },
+        pageRegion
       })
     })
 
@@ -139,10 +142,11 @@ export class SectionDetector {
         label: 'Image',
         value: img.attr('alt') || 'No Alt Text',
         subValue: this.resolveUrl(src, baseUrl),
-        attributes: { 
+        attributes: {
           class: img.attr('class') || '',
           loading: img.attr('loading') || ''
-        }
+        },
+        pageRegion
       })
     })
 
@@ -158,7 +162,8 @@ export class SectionDetector {
         label: 'Product Card',
         value: title,
         subValue: price,
-        attributes: { class: card.attr('class') || '' }
+        attributes: { class: card.attr('class') || '' },
+        pageRegion
       })
     })
 
@@ -196,9 +201,89 @@ export class SectionDetector {
   private getSelector(el: cheerio.Cheerio<any>): string {
     const id = el.attr('id')
     if (id) return `#${id}`
-    
+
     const tagName = el.prop('tagName')?.toLowerCase() || 'div'
     const classes = (el.attr('class') || '').split(' ').join('.')
     return classes ? `${tagName}.${classes}` : tagName
+  }
+
+  /**
+   * Extracts bounding boxes for key UI components using a live Playwright page.
+   * This enables mapping pixel differences to specific components.
+   */
+  public async extractBoundingBoxes(page: any): Promise<ComponentBoundingBox[]> {
+    const componentSelectors: { name: string; selectors: string[] }[] = [
+      { name: 'Header', selectors: ['header', '#header', '.header', '[role="banner"]'] },
+      { name: 'Navigation', selectors: ['nav', '#nav', '.navbar', '.navigation', '[role="navigation"]'] },
+      { name: 'Hero Section', selectors: ['.hero', '#hero', '[class*="hero"]', '[class*="banner"]', '.banner'] },
+      { name: 'Main Content', selectors: ['main', '#main', '[role="main"]', '.main-content'] },
+      { name: 'Product Card', selectors: ['[class*="product-card"]', '[class*="productCard"]', '.product-item'] },
+      { name: 'Sidebar', selectors: ['aside', '.sidebar', '#sidebar', '[role="complementary"]'] },
+      { name: 'Form', selectors: ['form', '.form', '#contact-form', '#search-form'] },
+      { name: 'Footer', selectors: ['footer', '#footer', '.footer', '[role="contentinfo"]'] },
+    ];
+
+    const boxes: ComponentBoundingBox[] = [];
+
+    for (const comp of componentSelectors) {
+      for (const selector of comp.selectors) {
+        try {
+          const element = await page.$(selector);
+          if (element) {
+            const box = await element.boundingBox();
+            if (box && box.width > 0 && box.height > 0) {
+              boxes.push({
+                name: comp.name,
+                selector,
+                x: Math.round(box.x),
+                y: Math.round(box.y),
+                width: Math.round(box.width),
+                height: Math.round(box.height)
+              });
+              break; // Use first matching selector for this component
+            }
+          }
+        } catch {
+          // Selector not found, try next
+        }
+      }
+    }
+
+    // Also extract bounding boxes for major section-level divs
+    try {
+      const sectionElements = await page.$$('body > div, body > section, main > div, main > section');
+      let sectionIndex = 1;
+      for (const el of sectionElements) {
+        const box = await el.boundingBox();
+        if (box && box.width > 50 && box.height > 50) {
+          const tagName = await el.evaluate((e: Element) => e.tagName.toLowerCase());
+          const className = await el.evaluate((e: Element) => e.className?.toString().split(' ')[0] || '');
+          const existingName = className || `${tagName}-section-${sectionIndex}`;
+
+          // Skip if we already have a component covering this area
+          const overlaps = boxes.some(b =>
+            Math.abs(b.y - Math.round(box.y)) < 20 &&
+            Math.abs(b.height - Math.round(box.height)) < 20
+          );
+
+          if (!overlaps) {
+            boxes.push({
+              name: existingName.charAt(0).toUpperCase() + existingName.slice(1),
+              selector: className ? `.${className}` : `${tagName}:nth-child(${sectionIndex})`,
+              x: Math.round(box.x),
+              y: Math.round(box.y),
+              width: Math.round(box.width),
+              height: Math.round(box.height)
+            });
+            sectionIndex++;
+          }
+        }
+      }
+    } catch {
+      // Fallback: section extraction failed
+    }
+
+    // Sort by Y position (top to bottom)
+    return boxes.sort((a, b) => a.y - b.y);
   }
 }

@@ -1,0 +1,1329 @@
+- document:
+  - banner "Announcement banner":
+    - text: Enjoy a Free Gift with Every Order!🎁
+    - link "Shop Now":
+      - /url: /collection/kids-shop-all
+  - button "Menu":
+    - img "Menu"
+  - button "Switch to PLIX":
+    - img "Plix Logo"
+  - link "Switch to PLIX Kids":
+    - /url: /
+    - img "PlixKids Logo"
+  - img "Search"
+  - textbox "Search for Nu"
+  - link "Delivery":
+    - /url: /page/track-your-order
+    - img "Delivery"
+  - button "Login options":
+    - img
+  - button "Cart":
+    - img "Cart"
+  - link "SHOP ALL":
+    - /url: /collection/parents-favourite
+  - navigation:
+    - link "Parent Favourites":
+      - /url: /collection/parents-favourite
+    - link "Nutrition":
+      - /url: /collection/kids-nutra
+    - link "Personal Care":
+      - /url: /collection/kids-personal-care
+    - link "Shop All":
+      - /url: /collection/kids-shop-all
+    - link "Build Your Box":
+      - /url: /page/build-your-box-kids-gallery
+    - link "💝 Gifting":
+      - /url: /page/kids-gifting
+    - link "Blogs":
+      - /url: https://blog.plixkids.com/blog/
+  - link "PlixKids Nutrition Products - Grow Buddy & SuperTots":
+    - /url: https://store.plixkids.com/product/plix-kids-grow-strong-powermix-7-years-up/1578/4247?redirectFromBanner=Growbuddy%207-12%20Years
+    - img "PlixKids Nutrition Products - Grow Buddy & SuperTots"
+  - link "PlixKids Personal Care Collection":
+    - /url: https://store.plixkids.com/product/plix-kids-grow-buddy-super-tots-duo/1361/3570?%20SuperTots%20Duo&redirectFromBanner=GrowBuddy%20
+    - img "PlixKids Personal Care Collection"
+  - link "PlixKids Special Offers & Deals":
+    - /url: https://store.plixkids.com/collection/kids-personal-care/313?redirectFromBanner=Personal%20care
+    - img "PlixKids Special Offers & Deals"
+  - link "PlixKids Gift Boxes for Kids":
+    - /url: https://www.plixkids.com/collection/kids-nutra/312?redirectFromBanner=Nutrition
+    - img "PlixKids Gift Boxes for Kids"
+  - button "Go to slide 1"
+  - button "Go to slide 2"
+  - button "Go to slide 3"
+  - button "Go to slide 4"
+  - img "Brand decoration"
+  - img "Brand decoration"
+  - text: Making Nutrition fun and enjoyable with Plix Kids
+  - img "Clinically Tested"
+  - heading "Clinically Tested" [level=3]
+  - img "Plant Based"
+  - heading "Plant Based" [level=3]
+  - img "Cruelty Free"
+  - heading "Cruelty Free" [level=3]
+  - heading "Parent Favourites" [level=2]
+  - link "SHOP ALL":
+    - /url: /collection/parents-favourite
+  - img
+  - button "COMBOS"
+  - button "NUTRITION"
+  - button "PERSONAL CARE"
+  - button "GIFTING"
+  - button:
+    - img
+  - button:
+    - img
+  - link "Combos -11% Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - text: Combos -11%
+    - img "Grow Buddy & SuperTots Gummies Duo"
+  - link "Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - heading "Grow Buddy & SuperTots Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: 300g + 30 Gummies
+  - text: ₹1,015 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -23% Grow Buddy (7-12 years) & Supertots Duo":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630/4547
+    - text: Combos -23%
+    - img "Grow Buddy (7-12 years) & Supertots Duo"
+  - link "Grow Buddy (7-12 years) & Supertots Duo":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630/4547
+    - heading "Grow Buddy (7-12 years) & Supertots Duo" [level=3]
+  - paragraph: 350g + 30 Gummies / Chocolate + Mango
+  - text: ₹1,300 ₹999
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -26% SuperTots & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391/3639
+    - text: Combos -26%
+    - img "SuperTots & ChyawanBoost Gummies Duo"
+  - link "SuperTots & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391/3639
+    - heading "SuperTots & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -20% Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - text: Combos -20%
+    - img "Happy Hair Shampoo & Bubble Body Wash"
+  - link "Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - heading "Happy Hair Shampoo & Bubble Body Wash" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Shampoo + Body Wash
+  - text: ₹1,000 ₹799
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -26% Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - text: Combos -26%
+    - img "Grow Buddy & ChyawanBoost Gummies Duo"
+  - link "Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - heading "Grow Buddy & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -8% Grow Buddy | PO2":
+    - /url: /product/plix-kids-grow-buddy-p02/1494/4042
+    - text: Combos -8%
+    - img "Grow Buddy | PO2"
+  - link "Grow Buddy | PO2":
+    - /url: /product/plix-kids-grow-buddy-p02/1494/4042
+    - heading "Grow Buddy | PO2" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Combos
+  - paragraph: Pack of 2
+  - text: ₹975 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -11% Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - text: Combos -11%
+    - img "Grow Buddy & SuperTots Gummies Duo"
+  - link "Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - heading "Grow Buddy & SuperTots Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: 300g + 30 Gummies
+  - text: ₹1,015 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -23% Grow Buddy (7-12 years) & Supertots Duo":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630/4547
+    - text: Combos -23%
+    - img "Grow Buddy (7-12 years) & Supertots Duo"
+  - link "Grow Buddy (7-12 years) & Supertots Duo":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630/4547
+    - heading "Grow Buddy (7-12 years) & Supertots Duo" [level=3]
+  - paragraph: 350g + 30 Gummies / Chocolate + Mango
+  - text: ₹1,300 ₹999
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -26% SuperTots & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391/3639
+    - text: Combos -26%
+    - img "SuperTots & ChyawanBoost Gummies Duo"
+  - link "SuperTots & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391/3639
+    - heading "SuperTots & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -20% Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - text: Combos -20%
+    - img "Happy Hair Shampoo & Bubble Body Wash"
+  - link "Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - heading "Happy Hair Shampoo & Bubble Body Wash" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Shampoo + Body Wash
+  - text: ₹1,000 ₹799
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -26% Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - text: Combos -26%
+    - img "Grow Buddy & ChyawanBoost Gummies Duo"
+  - link "Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - heading "Grow Buddy & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -8% Grow Buddy | PO2":
+    - /url: /product/plix-kids-grow-buddy-p02/1494/4042
+    - text: Combos -8%
+    - img "Grow Buddy | PO2"
+  - link "Grow Buddy | PO2":
+    - /url: /product/plix-kids-grow-buddy-p02/1494/4042
+    - heading "Grow Buddy | PO2" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Combos
+  - paragraph: Pack of 2
+  - text: ₹975 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -11% Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - text: Combos -11%
+    - img "Grow Buddy & SuperTots Gummies Duo"
+  - link "Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - heading "Grow Buddy & SuperTots Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: 300g + 30 Gummies
+  - text: ₹1,015 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -23% Grow Buddy (7-12 years) & Supertots Duo":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630/4547
+    - text: Combos -23%
+    - img "Grow Buddy (7-12 years) & Supertots Duo"
+  - link "Grow Buddy (7-12 years) & Supertots Duo":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630/4547
+    - heading "Grow Buddy (7-12 years) & Supertots Duo" [level=3]
+  - paragraph: 350g + 30 Gummies / Chocolate + Mango
+  - text: ₹1,300 ₹999
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -26% SuperTots & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391/3639
+    - text: Combos -26%
+    - img "SuperTots & ChyawanBoost Gummies Duo"
+  - link "SuperTots & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391/3639
+    - heading "SuperTots & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -20% Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - text: Combos -20%
+    - img "Happy Hair Shampoo & Bubble Body Wash"
+  - link "Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - heading "Happy Hair Shampoo & Bubble Body Wash" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Shampoo + Body Wash
+  - text: ₹1,000 ₹799
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -26% Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - text: Combos -26%
+    - img "Grow Buddy & ChyawanBoost Gummies Duo"
+  - link "Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - heading "Grow Buddy & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -8% Grow Buddy | PO2":
+    - /url: /product/plix-kids-grow-buddy-p02/1494/4042
+    - text: Combos -8%
+    - img "Grow Buddy | PO2"
+  - link "Grow Buddy | PO2":
+    - /url: /product/plix-kids-grow-buddy-p02/1494/4042
+    - heading "Grow Buddy | PO2" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Combos
+  - paragraph: Pack of 2
+  - text: ₹975 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -11% Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - text: Combos -11%
+    - img "Grow Buddy & SuperTots Gummies Duo"
+  - link "Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - heading "Grow Buddy & SuperTots Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: 300g + 30 Gummies
+  - text: ₹1,015 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -23% Grow Buddy (7-12 years) & Supertots Duo":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630/4547
+    - text: Combos -23%
+    - img "Grow Buddy (7-12 years) & Supertots Duo"
+  - link "Grow Buddy (7-12 years) & Supertots Duo":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630/4547
+    - heading "Grow Buddy (7-12 years) & Supertots Duo" [level=3]
+  - paragraph: 350g + 30 Gummies / Chocolate + Mango
+  - text: ₹1,300 ₹999
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -26% SuperTots & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391/3639
+    - text: Combos -26%
+    - img "SuperTots & ChyawanBoost Gummies Duo"
+  - link "SuperTots & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391/3639
+    - heading "SuperTots & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -20% Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - text: Combos -20%
+    - img "Happy Hair Shampoo & Bubble Body Wash"
+  - link "Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - heading "Happy Hair Shampoo & Bubble Body Wash" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Shampoo + Body Wash
+  - text: ₹1,000 ₹799
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -26% Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - text: Combos -26%
+    - img "Grow Buddy & ChyawanBoost Gummies Duo"
+  - link "Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - heading "Grow Buddy & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Combos
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Combos -8% Grow Buddy | PO2":
+    - /url: /product/plix-kids-grow-buddy-p02/1494/4042
+    - text: Combos -8%
+    - img "Grow Buddy | PO2"
+  - link "Grow Buddy | PO2":
+    - /url: /product/plix-kids-grow-buddy-p02/1494/4042
+    - heading "Grow Buddy | PO2" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Combos
+  - paragraph: Pack of 2
+  - text: ₹975 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - button
+  - button
+  - button
+  - img "Trusted by Moms"
+  - heading "Take Care, Have Fun!" [level=2]
+  - img "Decorative element"
+  - paragraph: We're on a mission to make healthy habits fun, safe & exciting for kids! With clean nutrition & gentle personal care made just for kids, every routine becomes a moment to grow & giggle.
+  - link "LEARN MORE":
+    - /url: /page/plix-kids-our-story
+  - img "Pediatrician Tested"
+  - heading "Pediatrician Tested" [level=3]
+  - img "PETA Approved"
+  - heading "PETA Approved" [level=3]
+  - img "NO Added Refined Sugar"
+  - heading "NO Added Refined Sugar" [level=3]
+  - img "Skin Friendly pH"
+  - heading "Skin Friendly pH" [level=3]
+  - text: PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED NO MALTODEXTRIN NO ARTIFICIAL FLAVOURS PARABEN FREE PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED NO MALTODEXTRIN NO ARTIFICIAL FLAVOURS PARABEN FREE PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED NO MALTODEXTRIN NO ARTIFICIAL FLAVOURS PARABEN FREE
+  - img "Pledge tree background"
+  - img "Pledge A Tree Logo"
+  - heading "Pledge A Tree!" [level=2]
+  - paragraph: For every order you place, we plant a tree! With your help, we're growing a whole lot of green and working towards planting millions of trees in the next few years.
+  - link "LEARN MORE":
+    - /url: /page/pledge-a-tree
+  - img "Nutrition Banner"
+  - link "SHOP ALL":
+    - /url: /collection/kids-nutra
+  - link "Nutrition Grow Buddy Powermix":
+    - /url: /product/plix-kids-grow-strong-powermix/780/2186
+    - text: Nutrition
+    - img "Grow Buddy Powermix"
+  - link "Grow Buddy Powermix":
+    - /url: /product/plix-kids-grow-strong-powermix/780/2186
+    - heading "Grow Buddy Powermix" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Nutrition
+  - paragraph: Pack of 1 / Chocolate
+  - text: ₹485
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition SuperTots Multivitamin Gummies":
+    - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249/3280
+    - text: Nutrition
+    - img "SuperTots Multivitamin Gummies"
+  - link "SuperTots Multivitamin Gummies":
+    - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249/3280
+    - heading "SuperTots Multivitamin Gummies" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: Pack of 1 / Mango
+  - text: ₹530
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -14% Grow Buddy Powermix | 7-12 Years":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578/4247
+    - text: Nutrition -14%
+    - img "Grow Buddy Powermix | 7-12 Years"
+  - link "Grow Buddy Powermix | 7-12 Years":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578/4247
+    - heading "Grow Buddy Powermix | 7-12 Years" [level=3]
+  - img "Rating star"
+  - text: 4.7 | Nutrition
+  - paragraph: 350g / Chocolate
+  - text: ₹700 ₹599
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition Immuno Fizz":
+    - /url: /product/kids-immuno-fizz-effervescent/1233/3250
+    - text: Nutrition
+    - img "Immuno Fizz"
+  - link "Immuno Fizz":
+    - /url: /product/kids-immuno-fizz-effervescent/1233/3250
+    - heading "Immuno Fizz" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Nutrition
+  - paragraph: 1 Month / Mango
+  - text: ₹620
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition ChyawanBoost Gummies":
+    - /url: /product/kids-chyawanboost-gummies/1250/3285
+    - text: Nutrition
+    - img "ChyawanBoost Gummies"
+  - link "ChyawanBoost Gummies":
+    - /url: /product/kids-chyawanboost-gummies/1250/3285
+    - heading "ChyawanBoost Gummies" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: Pack of 1 / Chyawanprash
+  - text: ₹530
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -26% Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - text: Nutrition -26%
+    - img "Grow Buddy & ChyawanBoost Gummies Duo"
+  - link "Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - heading "Grow Buddy & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -11% Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - text: Nutrition -11%
+    - img "Grow Buddy & SuperTots Gummies Duo"
+  - link "Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - heading "Grow Buddy & SuperTots Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: 300g + 30 Gummies
+  - text: ₹1,015 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -24% Fun-Filled Daily Nutrition Gift Box":
+    - /url: /product/kids-nutra-gift-box/1366/3577
+    - text: Nutrition -24%
+    - img "Fun-Filled Daily Nutrition Gift Box"
+  - link "Fun-Filled Daily Nutrition Gift Box":
+    - /url: /product/kids-nutra-gift-box/1366/3577
+    - heading "Fun-Filled Daily Nutrition Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Nutrition
+  - paragraph: Pack of 1
+  - text: ₹2,250 ₹1,699
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -30% Tasty & Nutritious Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box/1369/3580
+    - text: Nutrition -30%
+    - img "Tasty & Nutritious Gift Box"
+  - link "Tasty & Nutritious Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box/1369/3580
+    - heading "Tasty & Nutritious Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.7 | Nutrition
+  - paragraph: Pack of 1
+  - text: ₹1,500 ₹1,049
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -30% Playful Nutrition Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box-supertots/1380/3591
+    - text: Nutrition -30%
+    - img "Playful Nutrition Gift Box"
+  - link "Playful Nutrition Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box-supertots/1380/3591
+    - heading "Playful Nutrition Gift Box" [level=3]
+  - paragraph: Pack of 1
+  - text: ₹1,500 ₹1,049
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition Grow Buddy Powermix":
+    - /url: /product/plix-kids-grow-strong-powermix/780/2186
+    - text: Nutrition
+    - img "Grow Buddy Powermix"
+  - link "Grow Buddy Powermix":
+    - /url: /product/plix-kids-grow-strong-powermix/780/2186
+    - heading "Grow Buddy Powermix" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Nutrition
+  - paragraph: Pack of 1 / Chocolate
+  - text: ₹485
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition SuperTots Multivitamin Gummies":
+    - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249/3280
+    - text: Nutrition
+    - img "SuperTots Multivitamin Gummies"
+  - link "SuperTots Multivitamin Gummies":
+    - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249/3280
+    - heading "SuperTots Multivitamin Gummies" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: Pack of 1 / Mango
+  - text: ₹530
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -14% Grow Buddy Powermix | 7-12 Years":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578/4247
+    - text: Nutrition -14%
+    - img "Grow Buddy Powermix | 7-12 Years"
+  - link "Grow Buddy Powermix | 7-12 Years":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578/4247
+    - heading "Grow Buddy Powermix | 7-12 Years" [level=3]
+  - img "Rating star"
+  - text: 4.7 | Nutrition
+  - paragraph: 350g / Chocolate
+  - text: ₹700 ₹599
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition Immuno Fizz":
+    - /url: /product/kids-immuno-fizz-effervescent/1233/3250
+    - text: Nutrition
+    - img "Immuno Fizz"
+  - link "Immuno Fizz":
+    - /url: /product/kids-immuno-fizz-effervescent/1233/3250
+    - heading "Immuno Fizz" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Nutrition
+  - paragraph: 1 Month / Mango
+  - text: ₹620
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition ChyawanBoost Gummies":
+    - /url: /product/kids-chyawanboost-gummies/1250/3285
+    - text: Nutrition
+    - img "ChyawanBoost Gummies"
+  - link "ChyawanBoost Gummies":
+    - /url: /product/kids-chyawanboost-gummies/1250/3285
+    - heading "ChyawanBoost Gummies" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: Pack of 1 / Chyawanprash
+  - text: ₹530
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -26% Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - text: Nutrition -26%
+    - img "Grow Buddy & ChyawanBoost Gummies Duo"
+  - link "Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - heading "Grow Buddy & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -11% Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - text: Nutrition -11%
+    - img "Grow Buddy & SuperTots Gummies Duo"
+  - link "Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - heading "Grow Buddy & SuperTots Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: 300g + 30 Gummies
+  - text: ₹1,015 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -24% Fun-Filled Daily Nutrition Gift Box":
+    - /url: /product/kids-nutra-gift-box/1366/3577
+    - text: Nutrition -24%
+    - img "Fun-Filled Daily Nutrition Gift Box"
+  - link "Fun-Filled Daily Nutrition Gift Box":
+    - /url: /product/kids-nutra-gift-box/1366/3577
+    - heading "Fun-Filled Daily Nutrition Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Nutrition
+  - paragraph: Pack of 1
+  - text: ₹2,250 ₹1,699
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -30% Tasty & Nutritious Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box/1369/3580
+    - text: Nutrition -30%
+    - img "Tasty & Nutritious Gift Box"
+  - link "Tasty & Nutritious Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box/1369/3580
+    - heading "Tasty & Nutritious Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.7 | Nutrition
+  - paragraph: Pack of 1
+  - text: ₹1,500 ₹1,049
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -30% Playful Nutrition Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box-supertots/1380/3591
+    - text: Nutrition -30%
+    - img "Playful Nutrition Gift Box"
+  - link "Playful Nutrition Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box-supertots/1380/3591
+    - heading "Playful Nutrition Gift Box" [level=3]
+  - paragraph: Pack of 1
+  - text: ₹1,500 ₹1,049
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition Grow Buddy Powermix":
+    - /url: /product/plix-kids-grow-strong-powermix/780/2186
+    - text: Nutrition
+    - img "Grow Buddy Powermix"
+  - link "Grow Buddy Powermix":
+    - /url: /product/plix-kids-grow-strong-powermix/780/2186
+    - heading "Grow Buddy Powermix" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Nutrition
+  - paragraph: Pack of 1 / Chocolate
+  - text: ₹485
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition SuperTots Multivitamin Gummies":
+    - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249/3280
+    - text: Nutrition
+    - img "SuperTots Multivitamin Gummies"
+  - link "SuperTots Multivitamin Gummies":
+    - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249/3280
+    - heading "SuperTots Multivitamin Gummies" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: Pack of 1 / Mango
+  - text: ₹530
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -14% Grow Buddy Powermix | 7-12 Years":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578/4247
+    - text: Nutrition -14%
+    - img "Grow Buddy Powermix | 7-12 Years"
+  - link "Grow Buddy Powermix | 7-12 Years":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578/4247
+    - heading "Grow Buddy Powermix | 7-12 Years" [level=3]
+  - img "Rating star"
+  - text: 4.7 | Nutrition
+  - paragraph: 350g / Chocolate
+  - text: ₹700 ₹599
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition Immuno Fizz":
+    - /url: /product/kids-immuno-fizz-effervescent/1233/3250
+    - text: Nutrition
+    - img "Immuno Fizz"
+  - link "Immuno Fizz":
+    - /url: /product/kids-immuno-fizz-effervescent/1233/3250
+    - heading "Immuno Fizz" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Nutrition
+  - paragraph: 1 Month / Mango
+  - text: ₹620
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition ChyawanBoost Gummies":
+    - /url: /product/kids-chyawanboost-gummies/1250/3285
+    - text: Nutrition
+    - img "ChyawanBoost Gummies"
+  - link "ChyawanBoost Gummies":
+    - /url: /product/kids-chyawanboost-gummies/1250/3285
+    - heading "ChyawanBoost Gummies" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: Pack of 1 / Chyawanprash
+  - text: ₹530
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -26% Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - text: Nutrition -26%
+    - img "Grow Buddy & ChyawanBoost Gummies Duo"
+  - link "Grow Buddy & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567
+    - heading "Grow Buddy & ChyawanBoost Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: Pack of 1
+  - text: ₹1,150 ₹849
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -11% Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - text: Nutrition -11%
+    - img "Grow Buddy & SuperTots Gummies Duo"
+  - link "Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570
+    - heading "Grow Buddy & SuperTots Gummies Duo" [level=3]
+  - img "Rating star"
+  - text: 5 | Nutrition
+  - paragraph: 300g + 30 Gummies
+  - text: ₹1,015 ₹899
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -24% Fun-Filled Daily Nutrition Gift Box":
+    - /url: /product/kids-nutra-gift-box/1366/3577
+    - text: Nutrition -24%
+    - img "Fun-Filled Daily Nutrition Gift Box"
+  - link "Fun-Filled Daily Nutrition Gift Box":
+    - /url: /product/kids-nutra-gift-box/1366/3577
+    - heading "Fun-Filled Daily Nutrition Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Nutrition
+  - paragraph: Pack of 1
+  - text: ₹2,250 ₹1,699
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -30% Tasty & Nutritious Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box/1369/3580
+    - text: Nutrition -30%
+    - img "Tasty & Nutritious Gift Box"
+  - link "Tasty & Nutritious Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box/1369/3580
+    - heading "Tasty & Nutritious Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.7 | Nutrition
+  - paragraph: Pack of 1
+  - text: ₹1,500 ₹1,049
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Nutrition -30% Playful Nutrition Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box-supertots/1380/3591
+    - text: Nutrition -30%
+    - img "Playful Nutrition Gift Box"
+  - link "Playful Nutrition Gift Box":
+    - /url: /product/kids-trio-nutra-gift-box-supertots/1380/3591
+    - heading "Playful Nutrition Gift Box" [level=3]
+  - paragraph: Pack of 1
+  - text: ₹1,500 ₹1,049
+  - button "ADD":
+    - img
+    - text: ADD
+  - button:
+    - img
+  - button
+  - button
+  - button
+  - button
+  - img "Personal Care Banner"
+  - link "SHOP ALL":
+    - /url: /collection/kids-personal-care
+  - link "Personal Care Happy Hair Gentle Shampoo":
+    - /url: /product/kids-happier-hair-gentle-shampoo/1258/3308
+    - text: Personal Care
+    - img "Happy Hair Gentle Shampoo"
+  - link "Happy Hair Gentle Shampoo":
+    - /url: /product/kids-happier-hair-gentle-shampoo/1258/3308
+    - heading "Happy Hair Gentle Shampoo" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Starter Pack
+  - text: ₹485
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care Bubble Splash Nourishing Body Wash":
+    - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267/3345
+    - text: Personal Care
+    - img "Bubble Splash Nourishing Body Wash"
+  - link "Bubble Splash Nourishing Body Wash":
+    - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267/3345
+    - heading "Bubble Splash Nourishing Body Wash" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: starter pack
+  - text: ₹450
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -32% Happy Skin Bathing Bar":
+    - /url: /product/plix-kids-happy-skin-bathing-bar/1268/3350
+    - text: Personal Care -32%
+    - img "Happy Skin Bathing Bar"
+  - link "Happy Skin Bathing Bar":
+    - /url: /product/plix-kids-happy-skin-bathing-bar/1268/3350
+    - heading "Happy Skin Bathing Bar" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Starter Pack
+  - text: ₹665 ₹449
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -17% Cloud Soft Kids Body Lotion":
+    - /url: /product/plix-kids-cloud-soft-body-lotion/1266/3342
+    - text: Personal Care -17%
+    - img "Cloud Soft Kids Body Lotion"
+  - link "Cloud Soft Kids Body Lotion":
+    - /url: /product/plix-kids-cloud-soft-body-lotion/1266/3342
+    - heading "Cloud Soft Kids Body Lotion" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Starter Pack
+  - text: ₹600 ₹499
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -20% Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - text: Personal Care -20%
+    - img "Happy Hair Shampoo & Bubble Body Wash"
+  - link "Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - heading "Happy Hair Shampoo & Bubble Body Wash" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Shampoo + Body Wash
+  - text: ₹1,000 ₹799
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -24% All-In-One Daily Care Gift Box":
+    - /url: /product/kids-personal-care-gift-box/1367/3578
+    - text: Personal Care -24%
+    - img "All-In-One Daily Care Gift Box"
+  - link "All-In-One Daily Care Gift Box":
+    - /url: /product/kids-personal-care-gift-box/1367/3578
+    - heading "All-In-One Daily Care Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Personal Care
+  - paragraph: Pack of 1
+  - text: ₹1,850 ₹1,399
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -38% Playful Bath Care Gift Box":
+    - /url: /product/kids-trio-personal-care-gift-box/1368/3579
+    - text: Personal Care -38%
+    - img "Playful Bath Care Gift Box"
+  - link "Playful Bath Care Gift Box":
+    - /url: /product/kids-trio-personal-care-gift-box/1368/3579
+    - heading "Playful Bath Care Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.7 | Personal Care
+  - paragraph: Kids Gift Box
+  - text: ₹1,600 ₹999
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care Happy Hair Gentle Shampoo":
+    - /url: /product/kids-happier-hair-gentle-shampoo/1258/3308
+    - text: Personal Care
+    - img "Happy Hair Gentle Shampoo"
+  - link "Happy Hair Gentle Shampoo":
+    - /url: /product/kids-happier-hair-gentle-shampoo/1258/3308
+    - heading "Happy Hair Gentle Shampoo" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Starter Pack
+  - text: ₹485
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care Bubble Splash Nourishing Body Wash":
+    - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267/3345
+    - text: Personal Care
+    - img "Bubble Splash Nourishing Body Wash"
+  - link "Bubble Splash Nourishing Body Wash":
+    - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267/3345
+    - heading "Bubble Splash Nourishing Body Wash" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: starter pack
+  - text: ₹450
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -32% Happy Skin Bathing Bar":
+    - /url: /product/plix-kids-happy-skin-bathing-bar/1268/3350
+    - text: Personal Care -32%
+    - img "Happy Skin Bathing Bar"
+  - link "Happy Skin Bathing Bar":
+    - /url: /product/plix-kids-happy-skin-bathing-bar/1268/3350
+    - heading "Happy Skin Bathing Bar" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Starter Pack
+  - text: ₹665 ₹449
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -17% Cloud Soft Kids Body Lotion":
+    - /url: /product/plix-kids-cloud-soft-body-lotion/1266/3342
+    - text: Personal Care -17%
+    - img "Cloud Soft Kids Body Lotion"
+  - link "Cloud Soft Kids Body Lotion":
+    - /url: /product/plix-kids-cloud-soft-body-lotion/1266/3342
+    - heading "Cloud Soft Kids Body Lotion" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Starter Pack
+  - text: ₹600 ₹499
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -20% Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - text: Personal Care -20%
+    - img "Happy Hair Shampoo & Bubble Body Wash"
+  - link "Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - heading "Happy Hair Shampoo & Bubble Body Wash" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Shampoo + Body Wash
+  - text: ₹1,000 ₹799
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -24% All-In-One Daily Care Gift Box":
+    - /url: /product/kids-personal-care-gift-box/1367/3578
+    - text: Personal Care -24%
+    - img "All-In-One Daily Care Gift Box"
+  - link "All-In-One Daily Care Gift Box":
+    - /url: /product/kids-personal-care-gift-box/1367/3578
+    - heading "All-In-One Daily Care Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Personal Care
+  - paragraph: Pack of 1
+  - text: ₹1,850 ₹1,399
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -38% Playful Bath Care Gift Box":
+    - /url: /product/kids-trio-personal-care-gift-box/1368/3579
+    - text: Personal Care -38%
+    - img "Playful Bath Care Gift Box"
+  - link "Playful Bath Care Gift Box":
+    - /url: /product/kids-trio-personal-care-gift-box/1368/3579
+    - heading "Playful Bath Care Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.7 | Personal Care
+  - paragraph: Kids Gift Box
+  - text: ₹1,600 ₹999
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care Happy Hair Gentle Shampoo":
+    - /url: /product/kids-happier-hair-gentle-shampoo/1258/3308
+    - text: Personal Care
+    - img "Happy Hair Gentle Shampoo"
+  - link "Happy Hair Gentle Shampoo":
+    - /url: /product/kids-happier-hair-gentle-shampoo/1258/3308
+    - heading "Happy Hair Gentle Shampoo" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Starter Pack
+  - text: ₹485
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care Bubble Splash Nourishing Body Wash":
+    - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267/3345
+    - text: Personal Care
+    - img "Bubble Splash Nourishing Body Wash"
+  - link "Bubble Splash Nourishing Body Wash":
+    - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267/3345
+    - heading "Bubble Splash Nourishing Body Wash" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: starter pack
+  - text: ₹450
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -32% Happy Skin Bathing Bar":
+    - /url: /product/plix-kids-happy-skin-bathing-bar/1268/3350
+    - text: Personal Care -32%
+    - img "Happy Skin Bathing Bar"
+  - link "Happy Skin Bathing Bar":
+    - /url: /product/plix-kids-happy-skin-bathing-bar/1268/3350
+    - heading "Happy Skin Bathing Bar" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Starter Pack
+  - text: ₹665 ₹449
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -17% Cloud Soft Kids Body Lotion":
+    - /url: /product/plix-kids-cloud-soft-body-lotion/1266/3342
+    - text: Personal Care -17%
+    - img "Cloud Soft Kids Body Lotion"
+  - link "Cloud Soft Kids Body Lotion":
+    - /url: /product/plix-kids-cloud-soft-body-lotion/1266/3342
+    - heading "Cloud Soft Kids Body Lotion" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Starter Pack
+  - text: ₹600 ₹499
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -20% Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - text: Personal Care -20%
+    - img "Happy Hair Shampoo & Bubble Body Wash"
+  - link "Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541
+    - heading "Happy Hair Shampoo & Bubble Body Wash" [level=3]
+  - img "Rating star"
+  - text: 5 | Personal Care
+  - paragraph: Shampoo + Body Wash
+  - text: ₹1,000 ₹799
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -24% All-In-One Daily Care Gift Box":
+    - /url: /product/kids-personal-care-gift-box/1367/3578
+    - text: Personal Care -24%
+    - img "All-In-One Daily Care Gift Box"
+  - link "All-In-One Daily Care Gift Box":
+    - /url: /product/kids-personal-care-gift-box/1367/3578
+    - heading "All-In-One Daily Care Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.6 | Personal Care
+  - paragraph: Pack of 1
+  - text: ₹1,850 ₹1,399
+  - button "ADD":
+    - img
+    - text: ADD
+  - link "Personal Care -38% Playful Bath Care Gift Box":
+    - /url: /product/kids-trio-personal-care-gift-box/1368/3579
+    - text: Personal Care -38%
+    - img "Playful Bath Care Gift Box"
+  - link "Playful Bath Care Gift Box":
+    - /url: /product/kids-trio-personal-care-gift-box/1368/3579
+    - heading "Playful Bath Care Gift Box" [level=3]
+  - img "Rating star"
+  - text: 4.7 | Personal Care
+  - paragraph: Kids Gift Box
+  - text: ₹1,600 ₹999
+  - button "ADD":
+    - img
+    - text: ADD
+  - button:
+    - img
+  - button
+  - button
+  - button
+  - paragraph: Parent Diaries
+  - img "Header"
+  - img "Priya Menon"
+  - heading "Priya Menon" [level=3]
+  - img "Verified Buyer"
+  - paragraph: 22nd Mar 25
+  - heading "Best by Plix, loving it!" [level=4]
+  - paragraph: As a mom of three little whirlwinds, bath time has always been chaotic with different needs, different skin types, and honestly, just trying to get through it without... Read more
+  - paragraph: 110 people found this helpful
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: Mother's Score
+  - img "Neha Kapoor"
+  - heading "Neha Kapoor" [level=3]
+  - img "Verified Buyer"
+  - paragraph: 9th Apr 25
+  - heading "Honestly, so good" [level=4]
+  - paragraph: My daughter has always had extra sensitive skin, and as a mom, I’m just the type who triple-checks every label before I use anything on her. With the... Read more
+  - paragraph: 190 people found this helpful
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: Mother's Score
+  - img "Anjali Reddy"
+  - heading "Anjali Reddy" [level=3]
+  - img "Verified Buyer"
+  - paragraph: 18th Mar 25
+  - heading "Amazing Products" [level=4]
+  - paragraph: Bath time used to be a full-blown drama in our house as the moment I said “shampoo,” he’d just disappear. He’d always complain that shampoo stings his eyes... Read more
+  - paragraph: 100 people found this helpful
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: Mother's Score
+  - button [disabled]:
+    - img
+  - button "1" [disabled]
+  - button "2"
+  - button:
+    - img
+  - img "Decorative tree left"
+  - img "Decorative tree right"
+  - link "About Plix Kids":
+    - /url: https://www.plixlife.com/page/our-story
+    - heading "About Plix Kids" [level=2]
+  - paragraph: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kid's growing body & curious mind.
+  - img "Plix Kids Mascot"
+  - paragraph: Hey, you made it to the end of the page!
+  - heading "Don't forget to take care, have fun!" [level=3]
+  - img "star"
+  - img "star"
+  - img "star"
+  - img "star"
+  - img "star"
+  - link "PlixKids Logo":
+    - /url: /
+    - img "PlixKids Logo"
+  - text: Stalk Our Socials
+  - link "instagram":
+    - /url: https://instagram.com/plixkids
+    - img "instagram"
+  - link "youtube":
+    - /url: https://www.youtube.com/@plixtv5283
+    - img "youtube"
+  - heading "Sign up for the Plix Pocket rewards program and unlock cool benefits instantly!" [level=3]
+  - button "SIGN UP"
+  - paragraph: By signing up, you agree to our Privacy Policy
+  - paragraph: Collections
+  - list:
+    - listitem:
+      - link "Nutrition":
+        - /url: /collection/kids-nutra
+    - listitem:
+      - link "Personal Care":
+        - /url: /collection/kids-personal-care
+    - listitem:
+      - link "Parent's Favourite":
+        - /url: /collection/parents-favourite
+    - listitem:
+      - link "Shop All":
+        - /url: /collection/kids-shop-all
+  - paragraph: Learn
+  - list:
+    - listitem:
+      - link "Blogs":
+        - /url: https://www.plixkids.com/blog
+    - listitem:
+      - link "Our Story":
+        - /url: /page/plix-kids-our-story
+    - listitem:
+      - link "Cashback":
+        - /url: /page/terms-and-conditions-cashaback
+    - listitem:
+      - link "Pledge a Tree":
+        - /url: /page/pledge-a-tree
+    - listitem:
+      - link "Sitemap":
+        - /url: https://www.plixkids.com/sitemap
+  - paragraph: Connect
+  - list:
+    - listitem:
+      - link "Customer Care Details":
+        - /url: /page/contact-us
+    - listitem:
+      - link "Chat with us on Whatsapp":
+        - /url: https://api.whatsapp.com/send?phone=918108564885%20&text=Hi%2C%20I%20have%20a%20query.
+    - listitem:
+      - link "Bugs & Suggestions":
+        - /url: /page/bugs-and-suggestions
+    - listitem:
+      - link "Track your Order":
+        - /url: /page/track-your-order
+    - listitem:
+      - link "Career":
+        - /url: https://docs.google.com/forms/d/e/1FAIpQLSfuMJZpCMOeHciCvMgwI4PC72imFb5VYUrIyu33Qy1vQVR3vA/viewform
+  - paragraph: Legal
+  - list:
+    - listitem:
+      - link "Refund & Cancellation":
+        - /url: /page/refund-and-cancellation
+    - listitem:
+      - link "Privacy Policy":
+        - /url: /page/privacy-policy
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: /page/terms-conditions
+    - listitem: hello@plixlife.com
+    - listitem: +91 93218 60981
+    - listitem: Monday to Friday -
+    - listitem: 10:00 am to 7:00 pm
+    - listitem: Saturday & Sunday -
+    - listitem: Closed
+  - paragraph: My Account
+  - button "Login":
+    - text: Login
+    - img
+  - text: CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED © Plix The Plant Fix Affiliated Certificates
+  - img "Certificates"
+  - img "Security"
+  - text: Safe & Secure Payment Processing
+  - img "Visa"
+  - img "Visa"
+  - img "rupay"
+  - img "HDFC"
+  - img "Netbanking"
+  - img "Paytm"
+  - img "Mastercard"
+  - img "ICICI"
+  - img "Amex"
+  - alert
+  - heading "Shopping Cart" [level=2]
+  - img "Close cart"
+  - heading "Get Exciting Offers!! Party Popper" [level=2]:
+    - text: Get Exciting Offers!!
+    - img "Party Popper"
+  - heading "Buy & Get 3 Freebies on Rs. 1999+. Terms & Conditions apply." [level=3]
+  - text: KIDS2
+  - button "COPY"
+  - paragraph: This offer cannot be clubbed with any other offer.
+  - button "+ SHOP NOW"
+  - heading "Buy & Get 2 Freebies on orders Rs.1499+. Terms & Conditions apply." [level=3]
+  - text: KIDS1
+  - button "COPY"
+  - paragraph: This offer cannot be clubbed with any other offer.
+  - button "+ SHOP NOW"
+  - heading "Buy & Get 1 Freebie on orders Rs.999+. Terms & Conditions apply." [level=3]
+  - text: KIDS
+  - button "COPY"
+  - paragraph: This offer cannot be clubbed with any other offer.
+  - button "+ SHOP NOW"

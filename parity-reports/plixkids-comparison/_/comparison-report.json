@@ -1,0 +1,1566 @@
+[
+  {
+    "primaryUrl": "https://www.plixkids.com",
+    "secondaryUrl": "https://store.plixkids.com",
+    "timestamp": "2026-03-19T07:32:44.402Z",
+    "viewport": "desktop",
+    "snapshotDiff": {
+      "added": [
+        "+ - banner \"Announcement banner\":",
+        "+ - text: Enjoy a Free Gift with Every Order!🎁",
+        "+ - /url: /collection/kids-shop-all",
+        "+ - button \"Menu\":",
+        "+ - img \"Menu\"",
+        "+ - button \"Switch to PLIX\":",
+        "+ - img \"Plix Logo\"",
+        "+ - link \"Switch to PLIX Kids\":",
+        "+ - img \"PlixKids Logo\"",
+        "+ - img \"Search\"",
+        "+ - textbox \"Search for Nu\"",
+        "+ - link \"Delivery\":",
+        "+ - img \"Delivery\"",
+        "+ - button \"Login options\":",
+        "+ - button \"Cart\":",
+        "+ - img \"Cart\"",
+        "+ - /url: /collection/parents-favourite",
+        "+ - /url: /collection/kids-nutra",
+        "+ - /url: /collection/kids-personal-care",
+        "+ - /url: /page/build-your-box-kids-gallery",
+        "+ - /url: https://blog.plixkids.com/blog/",
+        "+ - link \"PlixKids Nutrition Products - Grow Buddy & SuperTots\":",
+        "+ - /url: https://store.plixkids.com/product/plix-kids-grow-strong-powermix-7-years-up/1578/4247?redirectFromBanner=Growbuddy%207-12%20Years",
+        "+ - img \"PlixKids Nutrition Products - Grow Buddy & SuperTots\"",
+        "+ - link \"PlixKids Personal Care Collection\":",
+        "+ - /url: https://store.plixkids.com/product/plix-kids-grow-buddy-super-tots-duo/1361/3570?%20SuperTots%20Duo&redirectFromBanner=GrowBuddy%20",
+        "+ - img \"PlixKids Personal Care Collection\"",
+        "+ - link \"PlixKids Special Offers & Deals\":",
+        "+ - /url: https://store.plixkids.com/collection/kids-personal-care/313?redirectFromBanner=Personal%20care",
+        "+ - img \"PlixKids Special Offers & Deals\"",
+        "+ - link \"PlixKids Gift Boxes for Kids\":",
+        "+ - /url: https://www.plixkids.com/collection/kids-nutra/312?redirectFromBanner=Nutrition",
+        "+ - img \"PlixKids Gift Boxes for Kids\"",
+        "+ - button \"Go to slide 1\"",
+        "+ - button \"Go to slide 2\"",
+        "+ - button \"Go to slide 3\"",
+        "+ - button \"Go to slide 4\"",
+        "+ - img \"Brand decoration\"",
+        "+ - text: Making Nutrition fun and enjoyable with Plix Kids",
+        "+ - heading \"Clinically Tested\" [level=3]",
+        "+ - heading \"Plant Based\" [level=3]",
+        "+ - heading \"Cruelty Free\" [level=3]",
+        "+ - button \"COMBOS\"",
+        "+ - button \"NUTRITION\"",
+        "+ - button \"PERSONAL CARE\"",
+        "+ - button \"GIFTING\"",
+        "+ - link \"Combos -11% Grow Buddy & SuperTots Gummies Duo\":",
+        "+ - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570",
+        "+ - text: Combos -11%",
+        "+ - img \"Grow Buddy & SuperTots Gummies Duo\"",
+        "+ - heading \"Grow Buddy & SuperTots Gummies Duo\" [level=3]",
+        "+ - img \"Rating star\"",
+        "+ - text: 5 | Combos",
+        "+ - paragraph: 300g + 30 Gummies",
+        "+ - text: ₹1,015 ₹899",
+        "+ - link \"Combos -23% Grow Buddy (7-12 years) & Supertots Duo\":",
+        "+ - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630/4547",
+        "+ - text: Combos -23%",
+        "+ - img \"Grow Buddy (7-12 years) & Supertots Duo\"",
+        "+ - heading \"Grow Buddy (7-12 years) & Supertots Duo\" [level=3]",
+        "+ - paragraph: 350g + 30 Gummies / Chocolate + Mango",
+        "+ - text: ₹1,300 ₹999",
+        "+ - link \"Combos -26% SuperTots & ChyawanBoost Gummies Duo\":",
+        "+ - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391/3639",
+        "+ - text: Combos -26%",
+        "+ - img \"SuperTots & ChyawanBoost Gummies Duo\"",
+        "+ - heading \"SuperTots & ChyawanBoost Gummies Duo\" [level=3]",
+        "+ - paragraph: Pack of 1",
+        "+ - text: ₹1,150 ₹849",
+        "+ - link \"Combos -20% Happy Hair Shampoo & Bubble Body Wash\":",
+        "+ - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541",
+        "+ - text: Combos -20%",
+        "+ - img \"Happy Hair Shampoo & Bubble Body Wash\"",
+        "+ - heading \"Happy Hair Shampoo & Bubble Body Wash\" [level=3]",
+        "+ - paragraph: Shampoo + Body Wash",
+        "+ - text: ₹1,000 ₹799",
+        "+ - link \"Combos -26% Grow Buddy & ChyawanBoost Gummies Duo\":",
+        "+ - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567",
+        "+ - img \"Grow Buddy & ChyawanBoost Gummies Duo\"",
+        "+ - link \"Grow Buddy & ChyawanBoost Gummies Duo\":",
+        "+ - heading \"Grow Buddy & ChyawanBoost Gummies Duo\" [level=3]",
+        "+ - link \"Combos -8% Grow Buddy | PO2\":",
+        "+ - /url: /product/plix-kids-grow-buddy-p02/1494/4042",
+        "+ - text: Combos -8%",
+        "+ - img \"Grow Buddy | PO2\"",
+        "+ - link \"Grow Buddy | PO2\":",
+        "+ - heading \"Grow Buddy | PO2\" [level=3]",
+        "+ - text: 4.6 | Combos",
+        "+ - paragraph: Pack of 2",
+        "+ - text: ₹975 ₹899",
+        "+ - button",
+        "+ - img \"Trusted by Moms\"",
+        "+ - heading \"Take Care, Have Fun!\" [level=2]",
+        "+ - img \"Decorative element\"",
+        "+ - paragraph: We're on a mission to make healthy habits fun, safe & exciting for kids! With clean nutrition & gentle personal care made just for kids, every routine becomes a moment to grow & giggle.",
+        "+ - link \"LEARN MORE\":",
+        "+ - heading \"Pediatrician Tested\" [level=3]",
+        "+ - heading \"PETA Approved\" [level=3]",
+        "+ - img \"NO Added Refined Sugar\"",
+        "+ - heading \"NO Added Refined Sugar\" [level=3]",
+        "+ - heading \"Skin Friendly pH\" [level=3]",
+        "+ - text: PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED NO MALTODEXTRIN NO ARTIFICIAL FLAVOURS PARABEN FREE PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED NO MALTODEXTRIN NO ARTIFICIAL FLAVOURS PARABEN FREE PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED NO MALTODEXTRIN NO ARTIFICIAL FLAVOURS PARABEN FREE",
+        "+ - img \"Pledge tree background\"",
+        "+ - img \"Pledge A Tree Logo\"",
+        "+ - paragraph: For every order you place, we plant a tree! With your help, we're growing a whole lot of green and working towards planting millions of trees in the next few years.",
+        "+ - img \"Nutrition Banner\"",
+        "+ - link \"Nutrition Grow Buddy Powermix\":",
+        "+ - /url: /product/plix-kids-grow-strong-powermix/780/2186",
+        "+ - text: Nutrition",
+        "+ - img \"Grow Buddy Powermix\"",
+        "+ - heading \"Grow Buddy Powermix\" [level=3]",
+        "+ - text: 4.6 | Nutrition",
+        "+ - paragraph: Pack of 1 / Chocolate",
+        "+ - text: ₹485",
+        "+ - link \"Nutrition SuperTots Multivitamin Gummies\":",
+        "+ - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249/3280",
+        "+ - img \"SuperTots Multivitamin Gummies\"",
+        "+ - heading \"SuperTots Multivitamin Gummies\" [level=3]",
+        "+ - text: 5 | Nutrition",
+        "+ - paragraph: Pack of 1 / Mango",
+        "+ - text: ₹530",
+        "+ - link \"Nutrition -14% Grow Buddy Powermix | 7-12 Years\":",
+        "+ - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578/4247",
+        "+ - text: Nutrition -14%",
+        "+ - img \"Grow Buddy Powermix | 7-12 Years\"",
+        "+ - heading \"Grow Buddy Powermix | 7-12 Years\" [level=3]",
+        "+ - text: 4.7 | Nutrition",
+        "+ - paragraph: 350g / Chocolate",
+        "+ - text: ₹700 ₹599",
+        "+ - link \"Nutrition Immuno Fizz\":",
+        "+ - /url: /product/kids-immuno-fizz-effervescent/1233/3250",
+        "+ - img \"Immuno Fizz\"",
+        "+ - link \"Immuno Fizz\":",
+        "+ - heading \"Immuno Fizz\" [level=3]",
+        "+ - paragraph: 1 Month / Mango",
+        "+ - text: ₹620",
+        "+ - link \"Nutrition ChyawanBoost Gummies\":",
+        "+ - /url: /product/kids-chyawanboost-gummies/1250/3285",
+        "+ - img \"ChyawanBoost Gummies\"",
+        "+ - link \"ChyawanBoost Gummies\":",
+        "+ - heading \"ChyawanBoost Gummies\" [level=3]",
+        "+ - paragraph: Pack of 1 / Chyawanprash",
+        "+ - link \"Nutrition -26% Grow Buddy & ChyawanBoost Gummies Duo\":",
+        "+ - text: Nutrition -26%",
+        "+ - link \"Nutrition -11% Grow Buddy & SuperTots Gummies Duo\":",
+        "+ - text: Nutrition -11%",
+        "+ - link \"Nutrition -24% Fun-Filled Daily Nutrition Gift Box\":",
+        "+ - /url: /product/kids-nutra-gift-box/1366/3577",
+        "+ - text: Nutrition -24%",
+        "+ - img \"Fun-Filled Daily Nutrition Gift Box\"",
+        "+ - link \"Fun-Filled Daily Nutrition Gift Box\":",
+        "+ - heading \"Fun-Filled Daily Nutrition Gift Box\" [level=3]",
+        "+ - text: ₹2,250 ₹1,699",
+        "+ - link \"Nutrition -30% Tasty & Nutritious Gift Box\":",
+        "+ - /url: /product/kids-trio-nutra-gift-box/1369/3580",
+        "+ - text: Nutrition -30%",
+        "+ - img \"Tasty & Nutritious Gift Box\"",
+        "+ - link \"Tasty & Nutritious Gift Box\":",
+        "+ - heading \"Tasty & Nutritious Gift Box\" [level=3]",
+        "+ - text: ₹1,500 ₹1,049",
+        "+ - link \"Nutrition -30% Playful Nutrition Gift Box\":",
+        "+ - /url: /product/kids-trio-nutra-gift-box-supertots/1380/3591",
+        "+ - img \"Playful Nutrition Gift Box\"",
+        "+ - link \"Playful Nutrition Gift Box\":",
+        "+ - heading \"Playful Nutrition Gift Box\" [level=3]",
+        "+ - img \"Personal Care Banner\"",
+        "+ - link \"Personal Care Happy Hair Gentle Shampoo\":",
+        "+ - /url: /product/kids-happier-hair-gentle-shampoo/1258/3308",
+        "+ - text: Personal Care",
+        "+ - img \"Happy Hair Gentle Shampoo\"",
+        "+ - heading \"Happy Hair Gentle Shampoo\" [level=3]",
+        "+ - text: 5 | Personal Care",
+        "+ - paragraph: Starter Pack",
+        "+ - link \"Personal Care Bubble Splash Nourishing Body Wash\":",
+        "+ - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267/3345",
+        "+ - img \"Bubble Splash Nourishing Body Wash\"",
+        "+ - heading \"Bubble Splash Nourishing Body Wash\" [level=3]",
+        "+ - paragraph: starter pack",
+        "+ - text: ₹450",
+        "+ - link \"Personal Care -32% Happy Skin Bathing Bar\":",
+        "+ - /url: /product/plix-kids-happy-skin-bathing-bar/1268/3350",
+        "+ - text: Personal Care -32%",
+        "+ - img \"Happy Skin Bathing Bar\"",
+        "+ - heading \"Happy Skin Bathing Bar\" [level=3]",
+        "+ - text: ₹665 ₹449",
+        "+ - link \"Personal Care -17% Cloud Soft Kids Body Lotion\":",
+        "+ - /url: /product/plix-kids-cloud-soft-body-lotion/1266/3342",
+        "+ - text: Personal Care -17%",
+        "+ - img \"Cloud Soft Kids Body Lotion\"",
+        "+ - link \"Cloud Soft Kids Body Lotion\":",
+        "+ - heading \"Cloud Soft Kids Body Lotion\" [level=3]",
+        "+ - text: ₹600 ₹499",
+        "+ - link \"Personal Care -20% Happy Hair Shampoo & Bubble Body Wash\":",
+        "+ - text: Personal Care -20%",
+        "+ - link \"Personal Care -24% All-In-One Daily Care Gift Box\":",
+        "+ - /url: /product/kids-personal-care-gift-box/1367/3578",
+        "+ - text: Personal Care -24%",
+        "+ - img \"All-In-One Daily Care Gift Box\"",
+        "+ - link \"All-In-One Daily Care Gift Box\":",
+        "+ - heading \"All-In-One Daily Care Gift Box\" [level=3]",
+        "+ - text: 4.6 | Personal Care",
+        "+ - text: ₹1,850 ₹1,399",
+        "+ - link \"Personal Care -38% Playful Bath Care Gift Box\":",
+        "+ - /url: /product/kids-trio-personal-care-gift-box/1368/3579",
+        "+ - text: Personal Care -38%",
+        "+ - img \"Playful Bath Care Gift Box\"",
+        "+ - link \"Playful Bath Care Gift Box\":",
+        "+ - heading \"Playful Bath Care Gift Box\" [level=3]",
+        "+ - text: 4.7 | Personal Care",
+        "+ - paragraph: Kids Gift Box",
+        "+ - text: ₹1,600 ₹999",
+        "+ - paragraph: Parent Diaries",
+        "+ - img \"Header\"",
+        "+ - heading \"Priya Menon\" [level=3]",
+        "+ - img \"Verified Buyer\"",
+        "+ - paragraph: 22nd Mar 25",
+        "+ - heading \"Best by Plix, loving it!\" [level=4]",
+        "+ - paragraph: As a mom of three little whirlwinds, bath time has always been chaotic with different needs, different skin types, and honestly, just trying to get through it without... Read more",
+        "+ - paragraph: 110 people found this helpful",
+        "+ - heading \"Neha Kapoor\" [level=3]",
+        "+ - paragraph: 9th Apr 25",
+        "+ - heading \"Honestly, so good\" [level=4]",
+        "+ - paragraph: My daughter has always had extra sensitive skin, and as a mom, I’m just the type who triple-checks every label before I use anything on her. With the... Read more",
+        "+ - paragraph: 190 people found this helpful",
+        "+ - heading \"Anjali Reddy\" [level=3]",
+        "+ - paragraph: 18th Mar 25",
+        "+ - heading \"Amazing Products\" [level=4]",
+        "+ - paragraph: Bath time used to be a full-blown drama in our house as the moment I said “shampoo,” he’d just disappear. He’d always complain that shampoo stings his eyes... Read more",
+        "+ - paragraph: 100 people found this helpful",
+        "+ - button [disabled]:",
+        "+ - button \"1\" [disabled]",
+        "+ - button \"2\"",
+        "+ - img \"Decorative tree left\"",
+        "+ - img \"Decorative tree right\"",
+        "+ - heading \"About Plix Kids\" [level=2]",
+        "+ - paragraph: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kid's growing body & curious mind.",
+        "+ - img \"Plix Kids Mascot\"",
+        "+ - img \"star\"",
+        "+ - link \"PlixKids Logo\":",
+        "+ - text: Stalk Our Socials",
+        "+ - link \"instagram\":",
+        "+ - /url: https://instagram.com/plixkids",
+        "+ - img \"instagram\"",
+        "+ - link \"youtube\":",
+        "+ - img \"youtube\"",
+        "+ - heading \"Sign up for the Plix Pocket rewards program and unlock cool benefits instantly!\" [level=3]",
+        "+ - button \"SIGN UP\"",
+        "+ - paragraph: Collections",
+        "+ - link \"Parent's Favourite\":",
+        "+ - paragraph: Learn",
+        "+ - /url: https://www.plixkids.com/blog",
+        "+ - /url: /page/terms-and-conditions-cashaback",
+        "+ - /url: https://www.plixkids.com/sitemap",
+        "+ - paragraph: Connect",
+        "+ - /url: /page/contact-us",
+        "+ - /url: /page/bugs-and-suggestions",
+        "+ - paragraph: Legal",
+        "+ - /url: /page/refund-and-cancellation",
+        "+ - /url: /page/privacy-policy",
+        "+ - /url: /page/terms-conditions",
+        "+ - paragraph: My Account",
+        "+ - button \"Login\":",
+        "+ - text: CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED © Plix The Plant Fix Affiliated Certificates",
+        "+ - img \"Certificates\"",
+        "+ - img \"Security\"",
+        "+ - text: Safe & Secure Payment Processing",
+        "+ - img \"Visa\"",
+        "+ - img \"rupay\"",
+        "+ - img \"HDFC\"",
+        "+ - img \"Netbanking\"",
+        "+ - img \"Paytm\"",
+        "+ - img \"Mastercard\"",
+        "+ - img \"ICICI\"",
+        "+ - img \"Amex\"",
+        "+ - heading \"Shopping Cart\" [level=2]",
+        "+ - img \"Close cart\"",
+        "+ - heading \"Get Exciting Offers!! Party Popper\" [level=2]:",
+        "+ - text: Get Exciting Offers!!",
+        "+ - img \"Party Popper\"",
+        "+ - heading \"Buy & Get 3 Freebies on Rs. 1999+. Terms & Conditions apply.\" [level=3]",
+        "+ - text: KIDS2",
+        "+ - button \"COPY\"",
+        "+ - paragraph: This offer cannot be clubbed with any other offer.",
+        "+ - button \"+ SHOP NOW\"",
+        "+ - heading \"Buy & Get 2 Freebies on orders Rs.1499+. Terms & Conditions apply.\" [level=3]",
+        "+ - text: KIDS1",
+        "+ - heading \"Buy & Get 1 Freebie on orders Rs.999+. Terms & Conditions apply.\" [level=3]",
+        "+ - text: KIDS"
+      ],
+      "removed": [
+        "- - heading \"Get Our Exclusive Best Sellers !\" [level=2]",
+        "- - button \"Shop Now\":",
+        "- - /url: https://www.plixkids.com/collection/parents-favourite/314",
+        "- - banner:",
+        "- - paragraph: Search for Perso|",
+        "- - link:",
+        "- - /url: /collection/parents-favourite/314",
+        "- - link \"B2G2 Live🎉\":",
+        "- - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy",
+        "- - /url: https://www.plixkids.com/collection/kids-nutra/312",
+        "- - /url: https://www.plixkids.com/collection/kids-personal-care/313/",
+        "- - /url: /collection/kids-shop-all/317",
+        "- - /url: https://plixkids.com/page/build-your-box-kids-gallery",
+        "- - /url: https://www.plixkids.com/blog/",
+        "- - button \"previous slide / item\"",
+        "- - /url: /collection/kids-nutra/312?redirectFromBanner=Nutrition",
+        "- - img \"Nutrition\"",
+        "- - link \"B2G2 Sale\":",
+        "- - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy&redirectFromBanner=B2G2%20Sale",
+        "- - img \"B2G2 Sale\"",
+        "- - link \"Growbuddy 7-12 Years\":",
+        "- - /url: https://www.plixkids.com/product/plix-kids-grow-strong-powermix-7-years-up/1578/4247?redirectFromBanner=Growbuddy%207-12%20Years",
+        "- - img \"Growbuddy 7-12 Years\"",
+        "- - link \"GrowBuddy & SuperTots Duo\":",
+        "- - /url: https://www.plixkids.com/product/plix-kids-grow-buddy-super-tots-duo/1361/3570?%20SuperTots%20Duo&redirectFromBanner=GrowBuddy%20",
+        "- - img \"GrowBuddy & SuperTots Duo\"",
+        "- - link \"Personal care\":",
+        "- - /url: /collection/kids-personal-care/313?redirectFromBanner=Personal%20care",
+        "- - img \"Personal care\"",
+        "- - button \"next slide / item\"",
+        "- - button \"slide item 1\"",
+        "- - button \"slide item 2\"",
+        "- - button \"slide item 3\"",
+        "- - button \"slide item 4\"",
+        "- - button \"slide item 5\"",
+        "- - heading \"Making Nutrition fun and enjoyable with Plix Kids\" [level=1]",
+        "- - paragraph: Clinically Tested",
+        "- - paragraph: Plant Based",
+        "- - paragraph: Cruelty Free",
+        "- - text: Shop All",
+        "- - text: Combos Nutrition Personal Care Gifting",
+        "- - text: B2G2",
+        "- - link \"Product Image\":",
+        "- - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361",
+        "- - img \"Product Image\"",
+        "- - paragraph: Grow Buddy & SuperTots Gummies Duo",
+        "- - img \"Rating Star\"",
+        "- - text: 4.8 Combos ₹1,015",
+        "- - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630",
+        "- - paragraph: Grow Buddy (7-12 years) & Supertots Duo",
+        "- - text: 4.6 Combos ₹1,300",
+        "- - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391",
+        "- - paragraph: SuperTots & ChyawanBoost Gummies Duo",
+        "- - text: 4.7 Combos Pack of 1 ₹1,200",
+        "- - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346",
+        "- - paragraph: Happy Hair Shampoo & Bubble Body Wash",
+        "- - text: 4.7 Combos ₹1,000",
+        "- - button \"• 1\"",
+        "- - button \"• 2\"",
+        "- - heading \"Take care, have fun!\" [level=2]",
+        "- - paragraph: We’re on a mission to make healthy habits fun, safe & exciting for kids! With clean nutrition & gentle personal care made just for kids, every routine becomes a moment to grow & giggle.",
+        "- - link \"Learn more\":",
+        "- - text: Pediatrician Tested",
+        "- - text: PETA Approved",
+        "- - img \"No Added Refined Sugar\"",
+        "- - text: No Added Refined Sugar",
+        "- - text: Skin Friendly pH PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE",
+        "- - img \"Pledge A Tree\"",
+        "- - paragraph: For every order you place, we plant a tree! With your help, we’re growing a whole lot of green and working towards planting millions of trees in the next few years.",
+        "- - link \"Learn More\":",
+        "- - img \"Weight\"",
+        "- - /url: /product/plix-kids-grow-strong-powermix/780",
+        "- - paragraph: Grow Buddy Powermix",
+        "- - text: 4.6 Nutrition ₹485",
+        "- - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249",
+        "- - paragraph: SuperTots Multivitamin Gummies",
+        "- - text: 4.6 Nutrition Pack of 1 ₹530",
+        "- - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578",
+        "- - paragraph: Grow Buddy Powermix | 7-12 Years",
+        "- - text: 4.7 Nutrition ₹700",
+        "- - button \"• 3\"",
+        "- - /url: https://www.plixkids.com/collection/kids-personal-care/313",
+        "- - /url: /product/kids-happier-hair-gentle-shampoo/1258",
+        "- - paragraph: Happy Hair Gentle Shampoo",
+        "- - text: 4.6 Personal Care ₹485",
+        "- - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267",
+        "- - paragraph: Bubble Splash Nourishing Body Wash",
+        "- - text: 4.7 Personal Care ₹450",
+        "- - /url: /product/plix-kids-happy-skin-bathing-bar/1268",
+        "- - paragraph: Happy Skin Bathing Bar",
+        "- - text: 4.6 Personal Care ₹665",
+        "- - heading \"Parent Diaries\" [level=2]",
+        "- - text: Priya Menon",
+        "- - text: 22nd Mar 25",
+        "- - paragraph: Best by Plix, loving it!",
+        "- - paragraph:",
+        "- - paragraph: As a mom of three little whirlwinds, bath time has always been chaotic with different needs, different skin types, and honestly, just trying to get through it w...",
+        "- - text: Read more",
+        "- - text: 110 people found this helpful",
+        "- - img \"5 Stars\"",
+        "- - text: Neha Kapoor",
+        "- - text: 9th Apr 25",
+        "- - paragraph: Honestly, so good",
+        "- - paragraph: My daughter has always had extra sensitive skin, and as a mom, I’m just the type who triple-checks every label before I use anything on her. With the Plix Kids ...",
+        "- - text: 105 people found this helpful",
+        "- - text: Anjali Reddy",
+        "- - text: 18th Mar 25",
+        "- - paragraph: Amazing products",
+        "- - paragraph: Bath time used to be a full-blown drama in our house as the moment I said “shampoo,” he’d just disappear. He’d always complain that shampoo stings his eyes & I ...",
+        "- - text: 100 people found this helpful",
+        "- - img \"4 Stars\"",
+        "- - text: 1 2",
+        "- - heading \"About Plix Kids\" [level=2]:",
+        "- - text: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kids growing body & curious mind.",
+        "- - text: Collections",
+        "- - /url: https://plixkids.com/collection/kids-nutra/312",
+        "- - /url: https://plixkids.com/collection/personal-care/313",
+        "- - link \"Parent’s Favourite\":",
+        "- - /url: https://plixkids.com/collection/parents-favourite/314",
+        "- - text: Learn",
+        "- - /url: https://plixkids.com/page/plix-kids-our-story",
+        "- - /url: https://plixkids.com/page/terms-and-conditions-cashaback",
+        "- - /url: https://plixkids.com/page/pledge-a-tree",
+        "- - /url: https://plixkids.com/sitemap",
+        "- - text: Connect",
+        "- - /url: https://plixkids.com/page/contact-us",
+        "- - /url: https://plixkids.com/page/bugs-and-suggestions",
+        "- - /url: https://plixkids.com/page/track-your-order",
+        "- - text: Legal",
+        "- - /url: https://plixkids.com/page/refund-and-cancellation",
+        "- - /url: https://plixkids.com/page/privacy-policy",
+        "- - /url: https://plixkids.com/page/terms-conditions",
+        "- - text: My Account",
+        "- - link \"Plixlife\":",
+        "- - img \"Plixlife\"",
+        "- - text: Stalk our socials",
+        "- - link \"Instagram Icon\":",
+        "- - /url: https://www.instagram.com/plixkids/?igsh=MTJ5azY3eTJkM2F2eQ%3D%3D#",
+        "- - img \"Instagram Icon\"",
+        "- - link \"Youtube Icon\":",
+        "- - img \"Youtube Icon\"",
+        "- - text: Sign up for the",
+        "- - strong: Plix Pocket",
+        "- - text: rewards program and unlock cool benefits instantly!",
+        "- - text: Sign up",
+        "- - paragraph: © Plix The Plant Fix",
+        "- - paragraph: Affiliated Certificates"
+      ],
+      "changed": [],
+      "unchanged": 1,
+      "raw": "- - heading \"Get Our Exclusive Best Sellers !\" [level=2]\n- - button \"Shop Now\":\n- - /url: https://www.plixkids.com/collection/parents-favourite/314\n- - banner:\n- - paragraph: Search for Perso|\n- - link:\n- - /url: /collection/parents-favourite/314\n- - link \"B2G2 Live🎉\":\n- - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy\n- - /url: https://www.plixkids.com/collection/kids-nutra/312\n- - /url: https://www.plixkids.com/collection/kids-personal-care/313/\n- - /url: /collection/kids-shop-all/317\n- - /url: https://plixkids.com/page/build-your-box-kids-gallery\n- - /url: https://www.plixkids.com/blog/\n- - button \"previous slide / item\"\n- - /url: /collection/kids-nutra/312?redirectFromBanner=Nutrition\n- - img \"Nutrition\"\n- - link \"B2G2 Sale\":\n- - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy&redirectFromBanner=B2G2%20Sale\n- - img \"B2G2 Sale\"\n- - link \"Growbuddy 7-12 Years\":\n- - /url: https://www.plixkids.com/product/plix-kids-grow-strong-powermix-7-years-up/1578/4247?redirectFromBanner=Growbuddy%207-12%20Years\n- - img \"Growbuddy 7-12 Years\"\n- - link \"GrowBuddy & SuperTots Duo\":\n- - /url: https://www.plixkids.com/product/plix-kids-grow-buddy-super-tots-duo/1361/3570?%20SuperTots%20Duo&redirectFromBanner=GrowBuddy%20\n- - img \"GrowBuddy & SuperTots Duo\"\n- - link \"Personal care\":\n- - /url: /collection/kids-personal-care/313?redirectFromBanner=Personal%20care\n- - img \"Personal care\"\n- - button \"next slide / item\"\n- - button \"slide item 1\"\n- - button \"slide item 2\"\n- - button \"slide item 3\"\n- - button \"slide item 4\"\n- - button \"slide item 5\"\n- - heading \"Making Nutrition fun and enjoyable with Plix Kids\" [level=1]\n- - paragraph: Clinically Tested\n- - paragraph: Plant Based\n- - paragraph: Cruelty Free\n- - text: Shop All\n- - text: Combos Nutrition Personal Care Gifting\n- - text: B2G2\n- - link \"Product Image\":\n- - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361\n- - img \"Product Image\"\n- - paragraph: Grow Buddy & SuperTots Gummies Duo\n- - img \"Rating Star\"\n- - text: 4.8 Combos ₹1,015\n- - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630\n- - paragraph: Grow Buddy (7-12 years) & Supertots Duo\n- - text: 4.6 Combos ₹1,300\n- - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391\n- - paragraph: SuperTots & ChyawanBoost Gummies Duo\n- - text: 4.7 Combos Pack of 1 ₹1,200\n- - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346\n- - paragraph: Happy Hair Shampoo & Bubble Body Wash\n- - text: 4.7 Combos ₹1,000\n- - button \"• 1\"\n- - button \"• 2\"\n- - heading \"Take care, have fun!\" [level=2]\n- - paragraph: We’re on a mission to make healthy habits fun, safe & exciting for kids! With clean nutrition & gentle personal care made just for kids, every routine becomes a moment to grow & giggle.\n- - link \"Learn more\":\n- - text: Pediatrician Tested\n- - text: PETA Approved\n- - img \"No Added Refined Sugar\"\n- - text: No Added Refined Sugar\n- - text: Skin Friendly pH PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE\n- - img \"Pledge A Tree\"\n- - paragraph: For every order you place, we plant a tree! With your help, we’re growing a whole lot of green and working towards planting millions of trees in the next few years.\n- - link \"Learn More\":\n- - img \"Weight\"\n- - /url: /product/plix-kids-grow-strong-powermix/780\n- - paragraph: Grow Buddy Powermix\n- - text: 4.6 Nutrition ₹485\n- - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249\n- - paragraph: SuperTots Multivitamin Gummies\n- - text: 4.6 Nutrition Pack of 1 ₹530\n- - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578\n- - paragraph: Grow Buddy Powermix | 7-12 Years\n- - text: 4.7 Nutrition ₹700\n- - button \"• 3\"\n- - /url: https://www.plixkids.com/collection/kids-personal-care/313\n- - /url: /product/kids-happier-hair-gentle-shampoo/1258\n- - paragraph: Happy Hair Gentle Shampoo\n- - text: 4.6 Personal Care ₹485\n- - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267\n- - paragraph: Bubble Splash Nourishing Body Wash\n- - text: 4.7 Personal Care ₹450\n- - /url: /product/plix-kids-happy-skin-bathing-bar/1268\n- - paragraph: Happy Skin Bathing Bar\n- - text: 4.6 Personal Care ₹665\n- - heading \"Parent Diaries\" [level=2]\n- - text: Priya Menon\n- - text: 22nd Mar 25\n- - paragraph: Best by Plix, loving it!\n- - paragraph:\n- - paragraph: As a mom of three little whirlwinds, bath time has always been chaotic with different needs, different skin types, and honestly, just trying to get through it w...\n- - text: Read more\n- - text: 110 people found this helpful\n- - img \"5 Stars\"\n- - text: Neha Kapoor\n- - text: 9th Apr 25\n- - paragraph: Honestly, so good\n- - paragraph: My daughter has always had extra sensitive skin, and as a mom, I’m just the type who triple-checks every label before I use anything on her. With the Plix Kids ...\n- - text: 105 people found this helpful\n- - text: Anjali Reddy\n- - text: 18th Mar 25\n- - paragraph: Amazing products\n- - paragraph: Bath time used to be a full-blown drama in our house as the moment I said “shampoo,” he’d just disappear. He’d always complain that shampoo stings his eyes & I ...\n- - text: 100 people found this helpful\n- - img \"4 Stars\"\n- - text: 1 2\n- - heading \"About Plix Kids\" [level=2]:\n- - text: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kids growing body & curious mind.\n- - text: Collections\n- - /url: https://plixkids.com/collection/kids-nutra/312\n- - /url: https://plixkids.com/collection/personal-care/313\n- - link \"Parent’s Favourite\":\n- - /url: https://plixkids.com/collection/parents-favourite/314\n- - text: Learn\n- - /url: https://plixkids.com/page/plix-kids-our-story\n- - /url: https://plixkids.com/page/terms-and-conditions-cashaback\n- - /url: https://plixkids.com/page/pledge-a-tree\n- - /url: https://plixkids.com/sitemap\n- - text: Connect\n- - /url: https://plixkids.com/page/contact-us\n- - /url: https://plixkids.com/page/bugs-and-suggestions\n- - /url: https://plixkids.com/page/track-your-order\n- - text: Legal\n- - /url: https://plixkids.com/page/refund-and-cancellation\n- - /url: https://plixkids.com/page/privacy-policy\n- - /url: https://plixkids.com/page/terms-conditions\n- - text: My Account\n- - link \"Plixlife\":\n- - img \"Plixlife\"\n- - text: Stalk our socials\n- - link \"Instagram Icon\":\n- - /url: https://www.instagram.com/plixkids/?igsh=MTJ5azY3eTJkM2F2eQ%3D%3D#\n- - img \"Instagram Icon\"\n- - link \"Youtube Icon\":\n- - img \"Youtube Icon\"\n- - text: Sign up for the\n- - strong: Plix Pocket\n- - text: rewards program and unlock cool benefits instantly!\n- - text: Sign up\n- - paragraph: © Plix The Plant Fix\n- - paragraph: Affiliated Certificates\n+ - banner \"Announcement banner\":\n+ - text: Enjoy a Free Gift with Every Order!🎁\n+ - /url: /collection/kids-shop-all\n+ - button \"Menu\":\n+ - img \"Menu\"\n+ - button \"Switch to PLIX\":\n+ - img \"Plix Logo\"\n+ - link \"Switch to PLIX Kids\":\n+ - img \"PlixKids Logo\"\n+ - img \"Search\"\n+ - textbox \"Search for Nu\"\n+ - link \"Delivery\":\n+ - img \"Delivery\"\n+ - button \"Login options\":\n+ - button \"Cart\":\n+ - img \"Cart\"\n+ - /url: /collection/parents-favourite\n+ - /url: /collection/kids-nutra\n+ - /url: /collection/kids-personal-care\n+ - /url: /page/build-your-box-kids-gallery\n+ - /url: https://blog.plixkids.com/blog/\n+ - link \"PlixKids Nutrition Products - Grow Buddy & SuperTots\":\n+ - /url: https://store.plixkids.com/product/plix-kids-grow-strong-powermix-7-years-up/1578/4247?redirectFromBanner=Growbuddy%207-12%20Years\n+ - img \"PlixKids Nutrition Products - Grow Buddy & SuperTots\"\n+ - link \"PlixKids Personal Care Collection\":\n+ - /url: https://store.plixkids.com/product/plix-kids-grow-buddy-super-tots-duo/1361/3570?%20SuperTots%20Duo&redirectFromBanner=GrowBuddy%20\n+ - img \"PlixKids Personal Care Collection\"\n+ - link \"PlixKids Special Offers & Deals\":\n+ - /url: https://store.plixkids.com/collection/kids-personal-care/313?redirectFromBanner=Personal%20care\n+ - img \"PlixKids Special Offers & Deals\"\n+ - link \"PlixKids Gift Boxes for Kids\":\n+ - /url: https://www.plixkids.com/collection/kids-nutra/312?redirectFromBanner=Nutrition\n+ - img \"PlixKids Gift Boxes for Kids\"\n+ - button \"Go to slide 1\"\n+ - button \"Go to slide 2\"\n+ - button \"Go to slide 3\"\n+ - button \"Go to slide 4\"\n+ - img \"Brand decoration\"\n+ - text: Making Nutrition fun and enjoyable with Plix Kids\n+ - heading \"Clinically Tested\" [level=3]\n+ - heading \"Plant Based\" [level=3]\n+ - heading \"Cruelty Free\" [level=3]\n+ - button \"COMBOS\"\n+ - button \"NUTRITION\"\n+ - button \"PERSONAL CARE\"\n+ - button \"GIFTING\"\n+ - link \"Combos -11% Grow Buddy & SuperTots Gummies Duo\":\n+ - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361/3570\n+ - text: Combos -11%\n+ - img \"Grow Buddy & SuperTots Gummies Duo\"\n+ - heading \"Grow Buddy & SuperTots Gummies Duo\" [level=3]\n+ - img \"Rating star\"\n+ - text: 5 | Combos\n+ - paragraph: 300g + 30 Gummies\n+ - text: ₹1,015 ₹899\n+ - link \"Combos -23% Grow Buddy (7-12 years) & Supertots Duo\":\n+ - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630/4547\n+ - text: Combos -23%\n+ - img \"Grow Buddy (7-12 years) & Supertots Duo\"\n+ - heading \"Grow Buddy (7-12 years) & Supertots Duo\" [level=3]\n+ - paragraph: 350g + 30 Gummies / Chocolate + Mango\n+ - text: ₹1,300 ₹999\n+ - link \"Combos -26% SuperTots & ChyawanBoost Gummies Duo\":\n+ - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391/3639\n+ - text: Combos -26%\n+ - img \"SuperTots & ChyawanBoost Gummies Duo\"\n+ - heading \"SuperTots & ChyawanBoost Gummies Duo\" [level=3]\n+ - paragraph: Pack of 1\n+ - text: ₹1,150 ₹849\n+ - link \"Combos -20% Happy Hair Shampoo & Bubble Body Wash\":\n+ - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346/3541\n+ - text: Combos -20%\n+ - img \"Happy Hair Shampoo & Bubble Body Wash\"\n+ - heading \"Happy Hair Shampoo & Bubble Body Wash\" [level=3]\n+ - paragraph: Shampoo + Body Wash\n+ - text: ₹1,000 ₹799\n+ - link \"Combos -26% Grow Buddy & ChyawanBoost Gummies Duo\":\n+ - /url: /product/plix-kids-grow-buddy-chawayan-boost-combo/1360/3567\n+ - img \"Grow Buddy & ChyawanBoost Gummies Duo\"\n+ - link \"Grow Buddy & ChyawanBoost Gummies Duo\":\n+ - heading \"Grow Buddy & ChyawanBoost Gummies Duo\" [level=3]\n+ - link \"Combos -8% Grow Buddy | PO2\":\n+ - /url: /product/plix-kids-grow-buddy-p02/1494/4042\n+ - text: Combos -8%\n+ - img \"Grow Buddy | PO2\"\n+ - link \"Grow Buddy | PO2\":\n+ - heading \"Grow Buddy | PO2\" [level=3]\n+ - text: 4.6 | Combos\n+ - paragraph: Pack of 2\n+ - text: ₹975 ₹899\n+ - button\n+ - img \"Trusted by Moms\"\n+ - heading \"Take Care, Have Fun!\" [level=2]\n+ - img \"Decorative element\"\n+ - paragraph: We're on a mission to make healthy habits fun, safe & exciting for kids! With clean nutrition & gentle personal care made just for kids, every routine becomes a moment to grow & giggle.\n+ - link \"LEARN MORE\":\n+ - heading \"Pediatrician Tested\" [level=3]\n+ - heading \"PETA Approved\" [level=3]\n+ - img \"NO Added Refined Sugar\"\n+ - heading \"NO Added Refined Sugar\" [level=3]\n+ - heading \"Skin Friendly pH\" [level=3]\n+ - text: PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED NO MALTODEXTRIN NO ARTIFICIAL FLAVOURS PARABEN FREE PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED NO MALTODEXTRIN NO ARTIFICIAL FLAVOURS PARABEN FREE PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED NO MALTODEXTRIN NO ARTIFICIAL FLAVOURS PARABEN FREE\n+ - img \"Pledge tree background\"\n+ - img \"Pledge A Tree Logo\"\n+ - paragraph: For every order you place, we plant a tree! With your help, we're growing a whole lot of green and working towards planting millions of trees in the next few years.\n+ - img \"Nutrition Banner\"\n+ - link \"Nutrition Grow Buddy Powermix\":\n+ - /url: /product/plix-kids-grow-strong-powermix/780/2186\n+ - text: Nutrition\n+ - img \"Grow Buddy Powermix\"\n+ - heading \"Grow Buddy Powermix\" [level=3]\n+ - text: 4.6 | Nutrition\n+ - paragraph: Pack of 1 / Chocolate\n+ - text: ₹485\n+ - link \"Nutrition SuperTots Multivitamin Gummies\":\n+ - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249/3280\n+ - img \"SuperTots Multivitamin Gummies\"\n+ - heading \"SuperTots Multivitamin Gummies\" [level=3]\n+ - text: 5 | Nutrition\n+ - paragraph: Pack of 1 / Mango\n+ - text: ₹530\n+ - link \"Nutrition -14% Grow Buddy Powermix | 7-12 Years\":\n+ - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578/4247\n+ - text: Nutrition -14%\n+ - img \"Grow Buddy Powermix | 7-12 Years\"\n+ - heading \"Grow Buddy Powermix | 7-12 Years\" [level=3]\n+ - text: 4.7 | Nutrition\n+ - paragraph: 350g / Chocolate\n+ - text: ₹700 ₹599\n+ - link \"Nutrition Immuno Fizz\":\n+ - /url: /product/kids-immuno-fizz-effervescent/1233/3250\n+ - img \"Immuno Fizz\"\n+ - link \"Immuno Fizz\":\n+ - heading \"Immuno Fizz\" [level=3]\n+ - paragraph: 1 Month / Mango\n+ - text: ₹620\n+ - link \"Nutrition ChyawanBoost Gummies\":\n+ - /url: /product/kids-chyawanboost-gummies/1250/3285\n+ - img \"ChyawanBoost Gummies\"\n+ - link \"ChyawanBoost Gummies\":\n+ - heading \"ChyawanBoost Gummies\" [level=3]\n+ - paragraph: Pack of 1 / Chyawanprash\n+ - link \"Nutrition -26% Grow Buddy & ChyawanBoost Gummies Duo\":\n+ - text: Nutrition -26%\n+ - link \"Nutrition -11% Grow Buddy & SuperTots Gummies Duo\":\n+ - text: Nutrition -11%\n+ - link \"Nutrition -24% Fun-Filled Daily Nutrition Gift Box\":\n+ - /url: /product/kids-nutra-gift-box/1366/3577\n+ - text: Nutrition -24%\n+ - img \"Fun-Filled Daily Nutrition Gift Box\"\n+ - link \"Fun-Filled Daily Nutrition Gift Box\":\n+ - heading \"Fun-Filled Daily Nutrition Gift Box\" [level=3]\n+ - text: ₹2,250 ₹1,699\n+ - link \"Nutrition -30% Tasty & Nutritious Gift Box\":\n+ - /url: /product/kids-trio-nutra-gift-box/1369/3580\n+ - text: Nutrition -30%\n+ - img \"Tasty & Nutritious Gift Box\"\n+ - link \"Tasty & Nutritious Gift Box\":\n+ - heading \"Tasty & Nutritious Gift Box\" [level=3]\n+ - text: ₹1,500 ₹1,049\n+ - link \"Nutrition -30% Playful Nutrition Gift Box\":\n+ - /url: /product/kids-trio-nutra-gift-box-supertots/1380/3591\n+ - img \"Playful Nutrition Gift Box\"\n+ - link \"Playful Nutrition Gift Box\":\n+ - heading \"Playful Nutrition Gift Box\" [level=3]\n+ - img \"Personal Care Banner\"\n+ - link \"Personal Care Happy Hair Gentle Shampoo\":\n+ - /url: /product/kids-happier-hair-gentle-shampoo/1258/3308\n+ - text: Personal Care\n+ - img \"Happy Hair Gentle Shampoo\"\n+ - heading \"Happy Hair Gentle Shampoo\" [level=3]\n+ - text: 5 | Personal Care\n+ - paragraph: Starter Pack\n+ - link \"Personal Care Bubble Splash Nourishing Body Wash\":\n+ - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267/3345\n+ - img \"Bubble Splash Nourishing Body Wash\"\n+ - heading \"Bubble Splash Nourishing Body Wash\" [level=3]\n+ - paragraph: starter pack\n+ - text: ₹450\n+ - link \"Personal Care -32% Happy Skin Bathing Bar\":\n+ - /url: /product/plix-kids-happy-skin-bathing-bar/1268/3350\n+ - text: Personal Care -32%\n+ - img \"Happy Skin Bathing Bar\"\n+ - heading \"Happy Skin Bathing Bar\" [level=3]\n+ - text: ₹665 ₹449\n+ - link \"Personal Care -17% Cloud Soft Kids Body Lotion\":\n+ - /url: /product/plix-kids-cloud-soft-body-lotion/1266/3342\n+ - text: Personal Care -17%\n+ - img \"Cloud Soft Kids Body Lotion\"\n+ - link \"Cloud Soft Kids Body Lotion\":\n+ - heading \"Cloud Soft Kids Body Lotion\" [level=3]\n+ - text: ₹600 ₹499\n+ - link \"Personal Care -20% Happy Hair Shampoo & Bubble Body Wash\":\n+ - text: Personal Care -20%\n+ - link \"Personal Care -24% All-In-One Daily Care Gift Box\":\n+ - /url: /product/kids-personal-care-gift-box/1367/3578\n+ - text: Personal Care -24%\n+ - img \"All-In-One Daily Care Gift Box\"\n+ - link \"All-In-One Daily Care Gift Box\":\n+ - heading \"All-In-One Daily Care Gift Box\" [level=3]\n+ - text: 4.6 | Personal Care\n+ - text: ₹1,850 ₹1,399\n+ - link \"Personal Care -38% Playful Bath Care Gift Box\":\n+ - /url: /product/kids-trio-personal-care-gift-box/1368/3579\n+ - text: Personal Care -38%\n+ - img \"Playful Bath Care Gift Box\"\n+ - link \"Playful Bath Care Gift Box\":\n+ - heading \"Playful Bath Care Gift Box\" [level=3]\n+ - text: 4.7 | Personal Care\n+ - paragraph: Kids Gift Box\n+ - text: ₹1,600 ₹999\n+ - paragraph: Parent Diaries\n+ - img \"Header\"\n+ - heading \"Priya Menon\" [level=3]\n+ - img \"Verified Buyer\"\n+ - paragraph: 22nd Mar 25\n+ - heading \"Best by Plix, loving it!\" [level=4]\n+ - paragraph: As a mom of three little whirlwinds, bath time has always been chaotic with different needs, different skin types, and honestly, just trying to get through it without... Read more\n+ - paragraph: 110 people found this helpful\n+ - heading \"Neha Kapoor\" [level=3]\n+ - paragraph: 9th Apr 25\n+ - heading \"Honestly, so good\" [level=4]\n+ - paragraph: My daughter has always had extra sensitive skin, and as a mom, I’m just the type who triple-checks every label before I use anything on her. With the... Read more\n+ - paragraph: 190 people found this helpful\n+ - heading \"Anjali Reddy\" [level=3]\n+ - paragraph: 18th Mar 25\n+ - heading \"Amazing Products\" [level=4]\n+ - paragraph: Bath time used to be a full-blown drama in our house as the moment I said “shampoo,” he’d just disappear. He’d always complain that shampoo stings his eyes... Read more\n+ - paragraph: 100 people found this helpful\n+ - button [disabled]:\n+ - button \"1\" [disabled]\n+ - button \"2\"\n+ - img \"Decorative tree left\"\n+ - img \"Decorative tree right\"\n+ - heading \"About Plix Kids\" [level=2]\n+ - paragraph: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kid's growing body & curious mind.\n+ - img \"Plix Kids Mascot\"\n+ - img \"star\"\n+ - link \"PlixKids Logo\":\n+ - text: Stalk Our Socials\n+ - link \"instagram\":\n+ - /url: https://instagram.com/plixkids\n+ - img \"instagram\"\n+ - link \"youtube\":\n+ - img \"youtube\"\n+ - heading \"Sign up for the Plix Pocket rewards program and unlock cool benefits instantly!\" [level=3]\n+ - button \"SIGN UP\"\n+ - paragraph: Collections\n+ - link \"Parent's Favourite\":\n+ - paragraph: Learn\n+ - /url: https://www.plixkids.com/blog\n+ - /url: /page/terms-and-conditions-cashaback\n+ - /url: https://www.plixkids.com/sitemap\n+ - paragraph: Connect\n+ - /url: /page/contact-us\n+ - /url: /page/bugs-and-suggestions\n+ - paragraph: Legal\n+ - /url: /page/refund-and-cancellation\n+ - /url: /page/privacy-policy\n+ - /url: /page/terms-conditions\n+ - paragraph: My Account\n+ - button \"Login\":\n+ - text: CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED © Plix The Plant Fix Affiliated Certificates\n+ - img \"Certificates\"\n+ - img \"Security\"\n+ - text: Safe & Secure Payment Processing\n+ - img \"Visa\"\n+ - img \"rupay\"\n+ - img \"HDFC\"\n+ - img \"Netbanking\"\n+ - img \"Paytm\"\n+ - img \"Mastercard\"\n+ - img \"ICICI\"\n+ - img \"Amex\"\n+ - heading \"Shopping Cart\" [level=2]\n+ - img \"Close cart\"\n+ - heading \"Get Exciting Offers!! Party Popper\" [level=2]:\n+ - text: Get Exciting Offers!!\n+ - img \"Party Popper\"\n+ - heading \"Buy & Get 3 Freebies on Rs. 1999+. Terms & Conditions apply.\" [level=3]\n+ - text: KIDS2\n+ - button \"COPY\"\n+ - paragraph: This offer cannot be clubbed with any other offer.\n+ - button \"+ SHOP NOW\"\n+ - heading \"Buy & Get 2 Freebies on orders Rs.1499+. Terms & Conditions apply.\" [level=3]\n+ - text: KIDS1\n+ - heading \"Buy & Get 1 Freebie on orders Rs.999+. Terms & Conditions apply.\" [level=3]\n+ - text: KIDS"
+    },
+    "screenshotDiff": {
+      "diffPixels": 7972594,
+      "totalPixels": 15204540,
+      "diffPercentage": 52.44,
+      "diffImagePath": "/Users/ramniwaspatidar/Projects/Work/parity-check/parity-reports/plixkids-comparison/_/desktop-diff.png"
+    },
+    "styleDiffs": [
+      {
+        "ref": "link:SuperTots & ChyawanBoost Gummies Duo",
+        "role": "link",
+        "name": "SuperTots & ChyawanBoost Gummies Duo",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(0, 0, 0)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "16px 0px 0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(0, 0, 0)",
+          "text-align": "start",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "16px",
+          "font-weight": "400",
+          "font-family": "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(124, 77, 155)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "392px",
+          "height": "48px",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "center",
+          "line-height": "24px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-size",
+            "primaryValue": "14px",
+            "secondaryValue": "16px"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "color",
+            "primaryValue": "rgb(0, 0, 0)",
+            "secondaryValue": "rgb(124, 77, 155)"
+          },
+          {
+            "property": "margin",
+            "primaryValue": "16px 0px 0px",
+            "secondaryValue": "0px"
+          },
+          {
+            "property": "display",
+            "primaryValue": "inline",
+            "secondaryValue": "block"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "width",
+            "primaryValue": "auto",
+            "secondaryValue": "392px"
+          },
+          {
+            "property": "height",
+            "primaryValue": "auto",
+            "secondaryValue": "48px"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(0, 0, 0)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "start",
+            "secondaryValue": "center"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "24px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Shop Now",
+        "role": "link",
+        "name": "Shop Now",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "700",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(98, 28, 144)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(98, 28, 144)",
+          "text-align": "center",
+          "line-height": "14.43px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "700",
+          "font-family": "\"CocoSharp XL Bold\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(98, 28, 144)",
+          "background-color": "rgb(255, 255, 255)",
+          "margin": "0px",
+          "padding": "3.2px 12.8px 4.8px",
+          "display": "inline-flex",
+          "position": "static",
+          "width": "100.125px",
+          "height": "23.9844px",
+          "border": "0px solid rgba(0, 0, 0, 0)",
+          "text-align": "start",
+          "line-height": "14.43px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL Bold\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "background-color",
+            "primaryValue": "rgba(0, 0, 0, 0)",
+            "secondaryValue": "rgb(255, 255, 255)"
+          },
+          {
+            "property": "padding",
+            "primaryValue": "0px",
+            "secondaryValue": "3.2px 12.8px 4.8px"
+          },
+          {
+            "property": "display",
+            "primaryValue": "inline",
+            "secondaryValue": "inline-flex"
+          },
+          {
+            "property": "width",
+            "primaryValue": "auto",
+            "secondaryValue": "100.125px"
+          },
+          {
+            "property": "height",
+            "primaryValue": "auto",
+            "secondaryValue": "23.9844px"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(98, 28, 144)",
+            "secondaryValue": "0px solid rgba(0, 0, 0, 0)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          }
+        ]
+      },
+      {
+        "ref": "link:Shop All",
+        "role": "link",
+        "name": "Shop All",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "800",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "flex",
+          "position": "static",
+          "width": "73.5312px",
+          "height": "14px",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "14px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "800",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "display",
+            "primaryValue": "flex",
+            "secondaryValue": "inline"
+          },
+          {
+            "property": "width",
+            "primaryValue": "73.5312px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "height",
+            "primaryValue": "14px",
+            "secondaryValue": "auto"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "14px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Grow Buddy & SuperTots Gummies Duo",
+        "role": "link",
+        "name": "Grow Buddy & SuperTots Gummies Duo",
+        "primaryStyles": {
+          "font-size": "16px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+          "color": "rgb(69, 53, 62)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(69, 53, 62)",
+          "text-align": "left",
+          "line-height": "20px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "16px",
+          "font-weight": "400",
+          "font-family": "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(124, 77, 155)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "392px",
+          "height": "48px",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "center",
+          "line-height": "24px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+            "secondaryValue": "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "color",
+            "primaryValue": "rgb(69, 53, 62)",
+            "secondaryValue": "rgb(124, 77, 155)"
+          },
+          {
+            "property": "display",
+            "primaryValue": "inline",
+            "secondaryValue": "block"
+          },
+          {
+            "property": "width",
+            "primaryValue": "auto",
+            "secondaryValue": "392px"
+          },
+          {
+            "property": "height",
+            "primaryValue": "auto",
+            "secondaryValue": "48px"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(69, 53, 62)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "left",
+            "secondaryValue": "center"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "20px",
+            "secondaryValue": "24px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Grow Buddy (7-12 years) & Supertots Duo",
+        "role": "link",
+        "name": "Grow Buddy (7-12 years) & Supertots Duo",
+        "primaryStyles": {
+          "font-size": "16px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+          "color": "rgb(69, 53, 62)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(69, 53, 62)",
+          "text-align": "left",
+          "line-height": "20px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "16px",
+          "font-weight": "400",
+          "font-family": "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(124, 77, 155)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "392px",
+          "height": "48px",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "center",
+          "line-height": "24px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+            "secondaryValue": "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "color",
+            "primaryValue": "rgb(69, 53, 62)",
+            "secondaryValue": "rgb(124, 77, 155)"
+          },
+          {
+            "property": "display",
+            "primaryValue": "inline",
+            "secondaryValue": "block"
+          },
+          {
+            "property": "width",
+            "primaryValue": "auto",
+            "secondaryValue": "392px"
+          },
+          {
+            "property": "height",
+            "primaryValue": "auto",
+            "secondaryValue": "48px"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(69, 53, 62)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "left",
+            "secondaryValue": "center"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "20px",
+            "secondaryValue": "24px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Happy Hair Shampoo & Bubble Body Wash",
+        "role": "link",
+        "name": "Happy Hair Shampoo & Bubble Body Wash",
+        "primaryStyles": {
+          "font-size": "16px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+          "color": "rgb(69, 53, 62)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(69, 53, 62)",
+          "text-align": "left",
+          "line-height": "20px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "16px",
+          "font-weight": "400",
+          "font-family": "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(124, 77, 155)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "392px",
+          "height": "48px",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "center",
+          "line-height": "24px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+            "secondaryValue": "__Rubik_f5f00e, __Rubik_Fallback_f5f00e, system-ui, -apple-system, sans-serif, -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "color",
+            "primaryValue": "rgb(69, 53, 62)",
+            "secondaryValue": "rgb(124, 77, 155)"
+          },
+          {
+            "property": "display",
+            "primaryValue": "inline",
+            "secondaryValue": "block"
+          },
+          {
+            "property": "width",
+            "primaryValue": "auto",
+            "secondaryValue": "392px"
+          },
+          {
+            "property": "height",
+            "primaryValue": "auto",
+            "secondaryValue": "48px"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(69, 53, 62)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "left",
+            "secondaryValue": "center"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "20px",
+            "secondaryValue": "24px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Parent Favourites",
+        "role": "link",
+        "name": "Parent Favourites",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Nutrition",
+        "role": "link",
+        "name": "Nutrition",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Personal Care",
+        "role": "link",
+        "name": "Personal Care",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Build Your Box",
+        "role": "link",
+        "name": "Build Your Box",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:💝 Gifting",
+        "role": "link",
+        "name": "💝 Gifting",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "link:Blogs",
+        "role": "link",
+        "name": "Blogs",
+        "primaryStyles": {
+          "font-size": "14px",
+          "font-weight": "400",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "relative",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "center",
+          "line-height": "16.8px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "14px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "inline",
+          "position": "static",
+          "width": "auto",
+          "height": "auto",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "21px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "400",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "position",
+            "primaryValue": "relative",
+            "secondaryValue": "static"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          },
+          {
+            "property": "text-align",
+            "primaryValue": "center",
+            "secondaryValue": "start"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16.8px",
+            "secondaryValue": "21px"
+          }
+        ]
+      },
+      {
+        "ref": "button:ADD",
+        "role": "button",
+        "name": "ADD",
+        "primaryStyles": {
+          "font-size": "16px",
+          "font-weight": "800",
+          "font-family": "\"CocoSharp XL\"",
+          "color": "rgb(254, 255, 237)",
+          "background-color": "rgb(126, 74, 157)",
+          "margin": "5px 0px 0px",
+          "padding": "11px 0px 8px",
+          "display": "flex",
+          "position": "static",
+          "width": "400px",
+          "height": "48px",
+          "border": "1px solid rgb(105, 234, 114)",
+          "text-align": "center",
+          "line-height": "16px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "16px",
+          "font-weight": "500",
+          "font-family": "\"CocoSharp XL Bold\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(254, 255, 237)",
+          "background-color": "rgb(126, 74, 157)",
+          "margin": "5px 0px 0px",
+          "padding": "12px 0px",
+          "display": "inline-block",
+          "position": "static",
+          "width": "400px",
+          "height": "50px",
+          "border": "1px solid rgb(105, 234, 114)",
+          "text-align": "center",
+          "line-height": "24px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "800",
+            "secondaryValue": "500"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "\"CocoSharp XL\"",
+            "secondaryValue": "\"CocoSharp XL Bold\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "padding",
+            "primaryValue": "11px 0px 8px",
+            "secondaryValue": "12px 0px"
+          },
+          {
+            "property": "display",
+            "primaryValue": "flex",
+            "secondaryValue": "inline-block"
+          },
+          {
+            "property": "height",
+            "primaryValue": "48px",
+            "secondaryValue": "50px"
+          },
+          {
+            "property": "line-height",
+            "primaryValue": "16px",
+            "secondaryValue": "24px"
+          }
+        ]
+      },
+      {
+        "ref": "heading:Parent Favourites",
+        "role": "heading",
+        "name": "Parent Favourites",
+        "primaryStyles": {
+          "font-size": "48px",
+          "font-weight": "800",
+          "font-family": "cocosharp_xlextrabold",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "1606.62px",
+          "height": "40px",
+          "border": "0px none rgb(9, 89, 51)",
+          "text-align": "start",
+          "line-height": "40px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "secondaryStyles": {
+          "font-size": "48px",
+          "font-weight": "700",
+          "font-family": "\"CocoSharp XL Heavy Italic\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif",
+          "color": "rgb(9, 89, 51)",
+          "background-color": "rgba(0, 0, 0, 0)",
+          "margin": "0px",
+          "padding": "0px",
+          "display": "block",
+          "position": "static",
+          "width": "448.906px",
+          "height": "40px",
+          "border": "0px solid rgb(229, 231, 235)",
+          "text-align": "start",
+          "line-height": "40px",
+          "opacity": "1",
+          "visibility": "visible"
+        },
+        "diffs": [
+          {
+            "property": "font-weight",
+            "primaryValue": "800",
+            "secondaryValue": "700"
+          },
+          {
+            "property": "font-family",
+            "primaryValue": "cocosharp_xlextrabold",
+            "secondaryValue": "\"CocoSharp XL Heavy Italic\", -apple-system, \"system-ui\", \"Segoe UI\", system-ui, sans-serif"
+          },
+          {
+            "property": "width",
+            "primaryValue": "1606.62px",
+            "secondaryValue": "448.906px"
+          },
+          {
+            "property": "border",
+            "primaryValue": "0px none rgb(9, 89, 51)",
+            "secondaryValue": "0px solid rgb(229, 231, 235)"
+          }
+        ]
+      }
+    ],
+    "networkComparison": {
+      "primaryOnly": [],
+      "secondaryOnly": [],
+      "shared": [],
+      "totalPrimary": 0,
+      "totalSecondary": 0
+    },
+    "semanticScore": 0.23,
+    "visualScore": 47.56,
+    "overallScore": 40,
+    "summary": [
+      "Overall parity score: 40%",
+      "Accessibility tree diff: 288 added, 147 removed, 0 changed elements",
+      "Visual diff: 52.44% pixel difference (significant)",
+      "CSS differences: 97 property differences across 14 elements",
+      "  - link \"SuperTots & ChyawanBoost Gummies Duo\": font-size, font-family, color, margin, display, position, width, height, border, text-align, line-height",
+      "  - link \"Shop Now\": font-family, background-color, padding, display, width, height, border, text-align",
+      "  - link \"Shop All\": font-weight, font-family, display, width, height, border, text-align, line-height"
+    ]
+  }
+]

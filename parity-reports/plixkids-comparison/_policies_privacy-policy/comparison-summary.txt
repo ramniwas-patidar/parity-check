@@ -1,0 +1,92 @@
+═══════════════════════════════════════════════════════════════
+  PARITY COMPARISON REPORT (agent-browser PoC)
+═══════════════════════════════════════════════════════════════
+
+Primary:   https://www.plixkids.com/policies/privacy-policy
+Secondary: https://store.plixkids.com/policies/privacy-policy
+Timestamp: 2026-03-19T07:37:23.693Z
+
+── Viewport: desktop ──────────────────────────────
+
+  Semantic Score:  20%
+  Visual Score:    93.73%
+  Overall Score:   61%
+
+  Overall parity score: 61%
+  Accessibility tree diff: 79 added, 53 removed, 0 changed elements
+  Visual diff: 6.27% pixel difference (significant)
+  CSS differences: 123 property differences across 19 elements
+    - link "Shop All": font-weight, font-family, display, width, height, border, text-align, line-height
+    - link "Our Story": font-family, display, width, height, border, line-height, opacity
+    - link "Cashback": font-family, display, width, height, border, line-height, opacity
+
+  Added elements (on secondary only):
+    + - button "Menu":
+    + - img "Menu"
+    + - button "Switch to PLIX":
+    + - img "Plix Logo"
+    + - link "Switch to PLIX Kids":
+    + - img "PlixKids Logo"
+    + - img "Search"
+    + - textbox "Search for Nutri"
+    + - link "Delivery":
+    + - img "Delivery"
+    ... and 69 more
+
+  Removed elements (on primary only):
+    - - banner:
+    - - paragraph: Search for P|
+    - - link:
+    - - /url: /collection/parents-favourite/314
+    - - link "B2G2 Live🎉":
+    - - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy
+    - - /url: https://www.plixkids.com/collection/parents-favourite/314
+    - - /url: https://www.plixkids.com/collection/kids-nutra/312
+    - - /url: https://www.plixkids.com/collection/kids-personal-care/313/
+    - - /url: /collection/kids-shop-all/317
+    ... and 43 more
+
+  CSS Differences:
+    link "Shop All":
+      font-weight: "800" → "500"
+      font-family: ""CocoSharp XL"" → ""CocoSharp XL", -apple-system, "system-ui", "Segoe UI", system-ui, sans-serif"
+      display: "flex" → "inline"
+      width: "73.5312px" → "auto"
+      height: "14px" → "auto"
+      border: "0px none rgb(9, 89, 51)" → "0px solid rgb(229, 231, 235)"
+      text-align: "center" → "start"
+      line-height: "14px" → "21px"
+    link "Our Story":
+      font-family: ""CocoSharp XL"" → ""CocoSharp XL", -apple-system, "system-ui", "Segoe UI", system-ui, sans-serif"
+      display: "block" → "inline"
+      width: "67.3594px" → "auto"
+      height: "22.7969px" → "auto"
+      border: "0px none rgb(231, 231, 231)" → "0px solid rgb(229, 231, 235)"
+      line-height: "22.8px" → "21px"
+      opacity: "1" → "0.9"
+    link "Cashback":
+      font-family: ""CocoSharp XL"" → ""CocoSharp XL", -apple-system, "system-ui", "Segoe UI", system-ui, sans-serif"
+      display: "block" → "inline"
+      width: "72.3594px" → "auto"
+      height: "22.7969px" → "auto"
+      border: "0px none rgb(231, 231, 231)" → "0px solid rgb(229, 231, 235)"
+      line-height: "22.8px" → "21px"
+      opacity: "1" → "0.9"
+    link "Pledge a Tree":
+      font-family: ""CocoSharp XL"" → ""CocoSharp XL", -apple-system, "system-ui", "Segoe UI", system-ui, sans-serif"
+      display: "block" → "inline"
+      width: "97.125px" → "auto"
+      height: "22.7969px" → "auto"
+      border: "0px none rgb(231, 231, 231)" → "0px solid rgb(229, 231, 235)"
+      line-height: "22.8px" → "21px"
+      opacity: "1" → "0.9"
+    link "Sitemap":
+      font-family: ""CocoSharp XL"" → ""CocoSharp XL", -apple-system, "system-ui", "Segoe UI", system-ui, sans-serif"
+      display: "block" → "inline"
+      width: "59px" → "auto"
+      height: "22.7969px" → "auto"
+      border: "0px none rgb(231, 231, 231)" → "0px solid rgb(229, 231, 235)"
+      line-height: "22.8px" → "21px"
+      opacity: "1" → "0.9"
+
+═══════════════════════════════════════════════════════════════

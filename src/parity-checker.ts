@@ -1,4 +1,4 @@
-import { ParityCheckerConfig, ComparisonResult, ReportOutput, APIComparison, InteractionResult } from './models/types';
+import { ParityCheckerConfig, ComparisonResult, ReportOutput, APIComparison, InteractionResult, VisualRegressionReport, ComponentBoundingBox } from './models/types';
 import { validateConfig } from './utils/config-validator';
 import { URLCollector } from './components/url-collector';
 import { Crawler } from './components/crawler';
@@ -12,6 +12,8 @@ import { FunctionalValidator } from './components/functional-validator';
 import { CSSExtractor } from './components/css-extractor';
 import { PageClassifier } from './components/page-classifier';
 import { NetworkInterceptor } from './components/network-interceptor';
+import { VisualRegressionAnalyzer } from './components/visual-regression-analyzer';
+import { SectionDetector } from './components/section-detector';
 
 export class ParityChecker {
   private config: ParityCheckerConfig;
@@ -34,7 +36,7 @@ export class ParityChecker {
     const crawler = new Crawler({
       ...this.config.crawlOptions,
       fullPageScroll: this.config.deepDashboard,
-      waitUntil: this.config.deepDashboard ? 'networkidle' : 'domcontentloaded'
+      waitUntil: this.config.deepDashboard ? 'load' : 'domcontentloaded'
     });
     const dataExtractor = new DataExtractor();
     const dataComparator = new DataComparator(this.config.comparisonOptions);
@@ -43,11 +45,15 @@ export class ParityChecker {
     const pageClassifier = new PageClassifier();
     const networkInterceptor = new NetworkInterceptor();
 
+    const sectionDetector = new SectionDetector();
+
     // Optional Components
     let visualComparator: VisualComparator | undefined;
+    let visualRegressionAnalyzer: VisualRegressionAnalyzer | undefined;
     if (this.config.comparisonOptions.enableVisualComparison) {
       this.log('Visual comparison enabled.', true);
       visualComparator = new VisualComparator();
+      visualRegressionAnalyzer = new VisualRegressionAnalyzer();
     }
 
     const aiAnalyzer = new AIAnalyzer(this.config.aiOptions);
@@ -64,6 +70,7 @@ export class ParityChecker {
     const allComparisons: ComparisonResult[] = [];
     const allApiComparisons: APIComparison[] = [];
     const allInteractionResults: InteractionResult[] = [];
+    const allVisualRegressionReports: VisualRegressionReport[] = [];
 
     try {
       // Step 1: Collect URLs
@@ -94,7 +101,7 @@ export class ParityChecker {
         }
 
         // Limit URLs per page type for efficiency
-        const maxUrlsPerType = pageType === 'home' ? 1 : 3;
+        const maxUrlsPerType = pageType === 'home' ? 10 : 15;
         const selectedUrls = typeUrls.slice(0, maxUrlsPerType);
 
         this.log(`Processing ${selectedUrls.length} ${pageType.toUpperCase()} URLs...`);
@@ -116,6 +123,7 @@ export class ParityChecker {
             let secondaryApiCalls: any[] = [];
             let primaryInteractions: InteractionResult[] = [];
             let secondaryInteractions: InteractionResult[] = [];
+            let primaryBoundingBoxes: ComponentBoundingBox[] = [];
 
             const onPage = this.config.deepDashboard ? {
               primary: async (page: any) => {
@@ -129,6 +137,12 @@ export class ParityChecker {
                 await functionalValidator.validate(page, domain1Data.sections || []);
                 this.log(`CSS extraction for Primary: ${p}`, true);
                 await cssExtractor.extractStyles(page, domain1Data.sections || []);
+
+                // Extract bounding boxes for visual regression analysis
+                if (visualRegressionAnalyzer) {
+                  this.log(`Extracting component bounding boxes for ${p}...`, true);
+                  primaryBoundingBoxes = await sectionDetector.extractBoundingBoxes(page);
+                }
 
                 // Run interaction tests
                 this.log(`Interaction testing for Primary ${pageType}: ${p}`, true);
@@ -175,6 +189,38 @@ export class ParityChecker {
             if (visualComparator && pairResult.primary.screenshot && pairResult.secondary.screenshot) {
                this.log(`Performing visual comparison for ${p}...`, true);
                comparison.visualDiff = visualComparator.compare(pairResult.primary.screenshot, pairResult.secondary.screenshot);
+
+               // Visual Regression Analysis (Step 1-6)
+               if (visualRegressionAnalyzer) {
+                 this.log(`Running visual regression analysis for ${p}...`, true);
+                 let componentBoxes: ComponentBoundingBox[] = primaryBoundingBoxes;
+
+                 if (componentBoxes.length === 0 && domain1Data?.sections) {
+                   try {
+                     // Use section data to create approximate bounding boxes
+                     componentBoxes = (domain1Data.sections || []).map((s: any, idx: number) => ({
+                       name: s.name,
+                       selector: s.selector,
+                       x: 0,
+                       y: idx * 200,
+                       width: 1920,
+                       height: 200
+                     }));
+                   } catch (e) {
+                     this.log(`Warning: Could not extract bounding boxes for ${p}: ${(e as Error).message}`, true);
+                   }
+                 }
+
+                 const vrReport = visualRegressionAnalyzer.analyze(
+                   pairResult.primary.screenshot,
+                   pairResult.secondary.screenshot,
+                   componentBoxes,
+                   p
+                 );
+
+                 this.log(`Visual regression risk level for ${p}: ${vrReport.riskLevel.toUpperCase()}`, true);
+                 allVisualRegressionReports.push(vrReport);
+               }
             }
 
             this.log(`Parity score for ${p}: ${comparison.parityScore.toFixed(2)}%`, true);
@@ -207,7 +253,8 @@ export class ParityChecker {
         allComparisons,
         analyses,
         allApiComparisons,
-        allInteractionResults
+        allInteractionResults,
+        allVisualRegressionReports
       );
 
       outputs.forEach(o => {

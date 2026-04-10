@@ -1,0 +1,448 @@
+- document:
+  - heading "Get Our Exclusive Best Sellers !" [level=2]
+  - button "Shop Now":
+    - link "Shop Now":
+      - /url: https://www.plixkids.com/collection/parents-favourite/314
+  - banner:
+    - navigation:
+      - img
+      - img
+      - img
+      - list:
+        - listitem:
+          - img
+          - paragraph: Search for Nutrition|
+      - list:
+        - listitem:
+          - link:
+            - /url: /page/track-your-order
+            - img
+        - listitem:
+          - img
+        - listitem:
+          - img
+        - listitem:
+          - link "Shop All":
+            - /url: /collection/parents-favourite/314
+      - list:
+        - listitem:
+          - list:
+            - listitem:
+              - link "B2G2 Live🎉":
+                - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy
+        - listitem:
+          - list:
+            - listitem:
+              - link "Parent Favourites":
+                - /url: https://www.plixkids.com/collection/parents-favourite/314
+        - listitem:
+          - list:
+            - listitem:
+              - link "Nutrition":
+                - /url: https://www.plixkids.com/collection/kids-nutra/312
+        - listitem:
+          - list:
+            - listitem:
+              - link "Personal Care":
+                - /url: https://www.plixkids.com/collection/kids-personal-care/313/
+        - listitem:
+          - list:
+            - listitem:
+              - link "Shop All":
+                - /url: /collection/kids-shop-all/317
+        - listitem:
+          - list:
+            - listitem:
+              - link "Build Your Box":
+                - /url: https://plixkids.com/page/build-your-box-kids-gallery
+        - listitem:
+          - list:
+            - listitem:
+              - link "💝 Gifting":
+                - /url: /page/kids-gifting
+        - listitem:
+          - list:
+            - listitem:
+              - link "Blogs":
+                - /url: https://www.plixkids.com/blog/
+  - button "previous slide / item"
+  - list:
+    - listitem:
+      - link "Nutrition":
+        - /url: /collection/kids-nutra/312?redirectFromBanner=Nutrition
+        - img "Nutrition"
+    - listitem:
+      - link "B2G2 Sale":
+        - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy&redirectFromBanner=B2G2%20Sale
+        - img "B2G2 Sale"
+    - listitem:
+      - link "Growbuddy 7-12 Years":
+        - /url: https://www.plixkids.com/product/plix-kids-grow-strong-powermix-7-years-up/1578/4247?redirectFromBanner=Growbuddy%207-12%20Years
+        - img "Growbuddy 7-12 Years"
+    - listitem:
+      - link "GrowBuddy & SuperTots Duo":
+        - /url: https://www.plixkids.com/product/plix-kids-grow-buddy-super-tots-duo/1361/3570?%20SuperTots%20Duo&redirectFromBanner=GrowBuddy%20
+        - img "GrowBuddy & SuperTots Duo"
+    - listitem:
+      - link "Personal care":
+        - /url: /collection/kids-personal-care/313?redirectFromBanner=Personal%20care
+        - img "Personal care"
+    - listitem:
+      - link "Nutrition":
+        - /url: /collection/kids-nutra/312?redirectFromBanner=Nutrition
+        - img "Nutrition"
+    - listitem:
+      - link "B2G2 Sale":
+        - /url: https://www.plixkids.com/page/kids-bxgy?coupon=bxgy&redirectFromBanner=B2G2%20Sale
+        - img "B2G2 Sale"
+  - button "next slide / item"
+  - list:
+    - button "slide item 1"
+    - button "slide item 2"
+    - button "slide item 3"
+    - button "slide item 4"
+    - button "slide item 5"
+  - heading "Making Nutrition fun and enjoyable with Plix Kids" [level=1]
+  - img "Clinically Tested"
+  - paragraph: Clinically Tested
+  - img "Plant Based"
+  - paragraph: Plant Based
+  - img "Cruelty Free"
+  - paragraph: Cruelty Free
+  - img
+  - img
+  - heading "Parent Favourites" [level=2]
+  - link "Shop All":
+    - /url: /collection/parents-favourite/314
+    - text: Shop All
+    - img
+  - text: Combos Nutrition Personal Care Gifting
+  - button:
+    - img
+  - text: B2G2
+  - link "Product Image":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361
+    - img "Product Image"
+  - link "Grow Buddy & SuperTots Gummies Duo":
+    - /url: /product/plix-kids-grow-buddy-super-tots-duo/1361
+    - paragraph: Grow Buddy & SuperTots Gummies Duo
+  - img "Rating Star"
+  - text: 4.8 Combos ₹1,015
+  - button "ADD":
+    - img
+    - text: ADD
+  - text: B2G2
+  - link "Product Image":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630
+    - img "Product Image"
+  - link "Grow Buddy (7-12 years) & Supertots Duo":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up-supertots-duo/1630
+    - paragraph: Grow Buddy (7-12 years) & Supertots Duo
+  - img "Rating Star"
+  - text: 4.6 Combos ₹1,300
+  - button "ADD":
+    - img
+    - text: ADD
+  - text: B2G2
+  - link "Product Image":
+    - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391
+    - img "Product Image"
+  - link "SuperTots & ChyawanBoost Gummies Duo":
+    - /url: /product/plix-kids-super-tots-chawayan-boost-combo/1391
+    - paragraph: SuperTots & ChyawanBoost Gummies Duo
+  - img "Rating Star"
+  - text: 4.7 Combos Pack of 1 ₹1,200
+  - button "ADD":
+    - img
+    - text: ADD
+  - text: B2G2
+  - link "Product Image":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346
+    - img "Product Image"
+  - link "Happy Hair Shampoo & Bubble Body Wash":
+    - /url: /product/kids-happy-hair-shampoo-and-body-wash-combo/1346
+    - paragraph: Happy Hair Shampoo & Bubble Body Wash
+  - img "Rating Star"
+  - text: 4.7 Combos ₹1,000
+  - button "ADD":
+    - img
+    - text: ADD
+  - button:
+    - img
+  - list:
+    - listitem:
+      - button "• 1"
+    - listitem:
+      - button "• 2"
+  - img
+  - heading "Take care, have fun!" [level=2]
+  - img
+  - paragraph: We’re on a mission to make healthy habits fun, safe & exciting for kids! With clean nutrition & gentle personal care made just for kids, every routine becomes a moment to grow & giggle.
+  - link "Learn more":
+    - /url: /page/plix-kids-our-story
+  - img "Pediatrician Tested"
+  - text: Pediatrician Tested
+  - img "PETA Approved"
+  - text: PETA Approved
+  - img "No Added Refined Sugar"
+  - text: No Added Refined Sugar
+  - img "Skin Friendly pH"
+  - text: Skin Friendly pH PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE PETA APPROVED NO MALTODEXTRIN NO ARTIFICAL FLAVOURS PARABEN FREE
+  - img "Pledge A Tree"
+  - heading "Pledge A Tree!" [level=2]
+  - paragraph: For every order you place, we plant a tree! With your help, we’re growing a whole lot of green and working towards planting millions of trees in the next few years.
+  - link "Learn More":
+    - /url: /page/pledge-a-tree
+  - img "Weight"
+  - link "SHOP ALL":
+    - /url: https://www.plixkids.com/collection/kids-nutra/312
+  - text: B2G2
+  - link "Product Image":
+    - /url: /product/plix-kids-grow-strong-powermix/780
+    - img "Product Image"
+  - link "Grow Buddy Powermix":
+    - /url: /product/plix-kids-grow-strong-powermix/780
+    - paragraph: Grow Buddy Powermix
+  - img "Rating Star"
+  - text: 4.6 Nutrition ₹485
+  - button "ADD":
+    - img
+    - text: ADD
+  - text: B2G2
+  - link "Product Image":
+    - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249
+    - img "Product Image"
+  - link "SuperTots Multivitamin Gummies":
+    - /url: /product/plix-kids-super-tots-multivitamin-gummies-mango/1249
+    - paragraph: SuperTots Multivitamin Gummies
+  - img "Rating Star"
+  - text: 4.6 Nutrition Pack of 1 ₹530
+  - button "ADD":
+    - img
+    - text: ADD
+  - text: B2G2
+  - link "Product Image":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578
+    - img "Product Image"
+  - link "Grow Buddy Powermix | 7-12 Years":
+    - /url: /product/plix-kids-grow-strong-powermix-7-years-up/1578
+    - paragraph: Grow Buddy Powermix | 7-12 Years
+  - img "Rating Star"
+  - text: 4.7 Nutrition ₹700
+  - button "ADD":
+    - img
+    - text: ADD
+  - button:
+    - img
+  - list:
+    - listitem:
+      - button "• 1"
+    - listitem:
+      - button "• 2"
+    - listitem:
+      - button "• 3"
+  - img "Weight"
+  - link "SHOP ALL":
+    - /url: https://www.plixkids.com/collection/kids-personal-care/313
+  - text: B2G2
+  - link "Product Image":
+    - /url: /product/kids-happier-hair-gentle-shampoo/1258
+    - img "Product Image"
+  - link "Happy Hair Gentle Shampoo":
+    - /url: /product/kids-happier-hair-gentle-shampoo/1258
+    - paragraph: Happy Hair Gentle Shampoo
+  - img "Rating Star"
+  - text: 4.6 Personal Care ₹485
+  - button "ADD":
+    - img
+    - text: ADD
+  - text: B2G2
+  - link "Product Image":
+    - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267
+    - img "Product Image"
+  - link "Bubble Splash Nourishing Body Wash":
+    - /url: /product/plix-kid-bubble-splash-nourishing-body-wash/1267
+    - paragraph: Bubble Splash Nourishing Body Wash
+  - img "Rating Star"
+  - text: 4.7 Personal Care ₹450
+  - button "ADD":
+    - img
+    - text: ADD
+  - text: B2G2
+  - link "Product Image":
+    - /url: /product/plix-kids-happy-skin-bathing-bar/1268
+    - img "Product Image"
+  - link "Happy Skin Bathing Bar":
+    - /url: /product/plix-kids-happy-skin-bathing-bar/1268
+    - paragraph: Happy Skin Bathing Bar
+  - img "Rating Star"
+  - text: 4.6 Personal Care ₹665
+  - button "ADD":
+    - img
+    - text: ADD
+  - button:
+    - img
+  - list:
+    - listitem:
+      - button "• 1"
+    - listitem:
+      - button "• 2"
+    - listitem:
+      - button "• 3"
+  - heading "Parent Diaries" [level=2]
+  - img
+  - img "Priya Menon"
+  - text: Priya Menon
+  - img
+  - text: 22nd Mar 25
+  - paragraph: Best by Plix, loving it!
+  - paragraph:
+    - paragraph: As a mom of three little whirlwinds, bath time has always been chaotic with different needs, different skin types, and honestly, just trying to get through it w...
+    - text: Read more
+  - text: 110 people found this helpful
+  - img "5 Stars"
+  - text: Mother's Score
+  - img "Neha Kapoor"
+  - text: Neha Kapoor
+  - img
+  - text: 9th Apr 25
+  - paragraph: Honestly, so good
+  - paragraph:
+    - paragraph: My daughter has always had extra sensitive skin, and as a mom, I’m just the type who triple-checks every label before I use anything on her. With the Plix Kids ...
+    - text: Read more
+  - text: 105 people found this helpful
+  - img "5 Stars"
+  - text: Mother's Score
+  - img "Anjali Reddy"
+  - text: Anjali Reddy
+  - img
+  - text: 18th Mar 25
+  - paragraph: Amazing products
+  - paragraph:
+    - paragraph: Bath time used to be a full-blown drama in our house as the moment I said “shampoo,” he’d just disappear. He’d always complain that shampoo stings his eyes & I ...
+    - text: Read more
+  - text: 100 people found this helpful
+  - img "4 Stars"
+  - text: Mother's Score
+  - img
+  - text: 1 2
+  - img
+  - img
+  - img
+  - heading "About Plix Kids" [level=2]:
+    - link "About Plix Kids":
+      - /url: https://www.plixlife.com/page/our-story
+  - text: Plix Kids is here to make nutrition yummy & personal care fun, so your little one stays happy & healthy! From delicious plant-based superfoods to gentle, skin-loving products, everything we create is made with real, science-backed ingredients that support your kids growing body & curious mind.
+  - img
+  - paragraph: Hey, you made it to the end of the page!
+  - heading "Don't forget to take care, have fun!" [level=3]
+  - img
+  - img
+  - img
+  - img
+  - text: Collections
+  - list:
+    - listitem:
+      - link "Nutrition":
+        - /url: https://plixkids.com/collection/kids-nutra/312
+    - listitem:
+      - link "Personal Care":
+        - /url: https://plixkids.com/collection/personal-care/313
+    - listitem:
+      - link "Parent’s Favourite":
+        - /url: https://plixkids.com/collection/parents-favourite/314
+    - listitem:
+      - link "Shop All":
+        - /url: /collection/kids-shop-all/317
+  - text: Learn
+  - list:
+    - listitem:
+      - link "Blogs":
+        - /url: https://www.plixkids.com/blog/
+    - listitem:
+      - link "Our Story":
+        - /url: https://plixkids.com/page/plix-kids-our-story
+    - listitem:
+      - link "Cashback":
+        - /url: https://plixkids.com/page/terms-and-conditions-cashaback
+    - listitem:
+      - link "Pledge a Tree":
+        - /url: https://plixkids.com/page/pledge-a-tree
+    - listitem:
+      - link "Sitemap":
+        - /url: https://plixkids.com/sitemap
+  - text: Connect
+  - list:
+    - listitem:
+      - link "Customer Care Details":
+        - /url: https://plixkids.com/page/contact-us
+    - listitem:
+      - link "Chat with us on Whatsapp":
+        - /url: https://api.whatsapp.com/send?phone=918108564885%20&text=Hi%2C%20I%20have%20a%20query.
+    - listitem:
+      - link "Bugs & Suggestions":
+        - /url: https://plixkids.com/page/bugs-and-suggestions
+    - listitem:
+      - link "Track your Order":
+        - /url: https://plixkids.com/page/track-your-order
+    - listitem:
+      - link "Career":
+        - /url: https://docs.google.com/forms/d/e/1FAIpQLSfuMJZpCMOeHciCvMgwI4PC72imFb5VYUrIyu33Qy1vQVR3vA/viewform
+  - text: Legal
+  - list:
+    - listitem:
+      - link "Refund & Cancellation":
+        - /url: https://plixkids.com/page/refund-and-cancellation
+    - listitem:
+      - link "Privacy Policy":
+        - /url: https://plixkids.com/page/privacy-policy
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: https://plixkids.com/page/terms-conditions
+    - listitem: hello@plixlife.com
+    - listitem: +91 93218 60981
+    - listitem: Monday to Friday -
+    - listitem: 10:00 am to 7:00 pm
+    - listitem: Saturday & Sunday -
+    - listitem: Closed
+  - text: My Account
+  - list:
+    - listitem:
+      - text: Login
+      - img
+  - link "Plixlife":
+    - /url: /
+    - img "Plixlife"
+  - text: Stalk our socials
+  - link "Instagram Icon":
+    - /url: https://www.instagram.com/plixkids/?igsh=MTJ5azY3eTJkM2F2eQ%3D%3D#
+    - img "Instagram Icon"
+  - link "Youtube Icon":
+    - /url: https://www.youtube.com/@plixtv5283
+    - img "Youtube Icon"
+  - paragraph:
+    - text: Sign up for the
+    - strong: Plix Pocket
+    - text: rewards program and unlock cool benefits instantly!
+  - text: Sign up
+  - paragraph: By signing up, you agree to our Privacy Policy
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED PEDIATRICIAN TESTED PETA APPROVED PLANT BASED CLINICALLY TESTED
+  - paragraph: © Plix The Plant Fix
+  - paragraph: Affiliated Certificates
+  - img
+  - paragraph: Safe & Secure Payment Processing
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - alert

@@ -226,6 +226,8 @@ export interface AIOptions {
   batchSize: number
   /** Parity score threshold (0-100) below which to perform AI analysis (default: 80) */
   analysisThreshold: number
+  /** Skip AI analysis entirely (useful when no API key or CLI is available) */
+  skipAI?: boolean
 }
 
 /**
@@ -408,6 +410,8 @@ export interface DashboardElement {
   label: string
   /** Computed CSS styles for this element (populated by CSSExtractor) */
   cssStyles?: CSSStyleData
+  /** Page region where this element was found (header, main, footer) */
+  pageRegion?: 'header' | 'main' | 'footer'
 }
 
 /**
@@ -599,6 +603,12 @@ export interface ElementComparison {
   secondarySelector?: string
   /** Element index within the section (1-based, helps distinguish multiple same-type elements) */
   elementIndex?: number
+  /** Page region where the primary element was found */
+  primaryRegion?: 'header' | 'main' | 'footer'
+  /** Page region where the secondary element was found */
+  secondaryRegion?: 'header' | 'main' | 'footer'
+  /** Whether elements were matched across different page regions */
+  crossRegionMatch?: boolean
 }
 
 /**
@@ -1134,6 +1144,129 @@ export interface ViewportConfig {
 export interface ViewportVisualDiff {
   viewport: ViewportConfig
   diff: VisualDiff
+}
+
+// ============================================================================
+// Visual Regression Analysis Types
+// ============================================================================
+
+/** Bounding box for a UI component on the page */
+export interface ComponentBoundingBox {
+  /** Component name (e.g., 'Header', 'Hero Section', 'Footer') */
+  name: string
+  /** CSS selector used to identify this component */
+  selector: string
+  /** X coordinate (left edge) */
+  x: number
+  /** Y coordinate (top edge) */
+  y: number
+  /** Width in pixels */
+  width: number
+  /** Height in pixels */
+  height: number
+}
+
+/** A rectangular region of mismatched pixels */
+export interface MismatchRegion {
+  /** X coordinate of the region's top-left corner */
+  x: number
+  /** Y coordinate of the region's top-left corner */
+  y: number
+  /** Width of the region */
+  width: number
+  /** Height of the region */
+  height: number
+  /** Number of mismatched pixels in this region */
+  mismatchedPixels: number
+}
+
+/** Type of visual difference detected */
+export type VisualDifferenceType =
+  | 'layout_shift'
+  | 'spacing_change'
+  | 'color_change'
+  | 'font_change'
+  | 'missing_element'
+  | 'extra_element'
+  | 'size_change'
+  | 'unknown'
+
+/** Pixel analysis for a single UI component */
+export interface ComponentPixelAnalysis {
+  /** Component name */
+  componentName: string
+  /** CSS selector */
+  selector: string
+  /** Bounding box of the component */
+  boundingBox: ComponentBoundingBox
+  /** Total pixels in this component's area */
+  totalPixels: number
+  /** Number of mismatched pixels within this component */
+  mismatchedPixels: number
+  /** Mismatch percentage for this component (0-100) */
+  mismatchPercentage: number
+  /** Detected type(s) of visual difference */
+  differenceTypes: VisualDifferenceType[]
+  /** Human-readable description of the difference */
+  differenceDescription: string
+}
+
+/** Severity classification for visual regression issues */
+export type RegressionSeverity = 'critical' | 'high' | 'medium' | 'low'
+
+/** A classified visual regression issue */
+export interface RegressionIssue {
+  /** Severity level */
+  severity: RegressionSeverity
+  /** Component affected */
+  componentName: string
+  /** Description of the issue */
+  description: string
+  /** Type of visual difference */
+  differenceType: VisualDifferenceType
+  /** Mismatched pixel count */
+  mismatchedPixels: number
+  /** Mismatch percentage */
+  mismatchPercentage: number
+}
+
+/** Possible root cause for a visual regression */
+export interface RootCauseHypothesis {
+  /** The suspected cause */
+  cause: 'css_change' | 'font_rendering' | 'backend_data_variation' | 'responsive_layout_change' | 'frontend_build_difference' | 'image_change' | 'content_change'
+  /** Human-readable explanation */
+  explanation: string
+  /** Confidence level (0-1) */
+  confidence: number
+  /** Components affected by this root cause */
+  affectedComponents: string[]
+}
+
+/** Complete visual regression report for a page */
+export interface VisualRegressionReport {
+  /** Page URL */
+  url: string
+  /** Timestamp of analysis */
+  analyzedAt: Date
+  /** Overall pixel difference stats */
+  overallDiff: {
+    totalPixels: number
+    mismatchedPixels: number
+    mismatchPercentage: number
+    regionsDetected: number
+  }
+  /** Mismatch regions detected in the diff image */
+  mismatchRegions: MismatchRegion[]
+  /** Per-component pixel analysis */
+  componentAnalyses: ComponentPixelAnalysis[]
+  /** Classified regression issues sorted by severity */
+  issues: RegressionIssue[]
+  /** Overall risk level */
+  riskLevel: RegressionSeverity
+  /** Root cause hypotheses */
+  rootCauses: RootCauseHypothesis[]
+  /** Recommended actions for engineers */
+  recommendedActions: string[]
 }
 
 // ============================================================================
